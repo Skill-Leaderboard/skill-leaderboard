@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" shape-rendering="crispEdges" id="night">
+  <style>
+    .sky{fill:#c6e0ff}.cloud{fill:#f8fbff}.far{fill:#a4caff}.mid{fill:#779fed}.near{fill:#517bcf}.lit{fill:#dcefff}
+    .wave{fill:#4268d6}.tower{fill:#365495}.sun{fill:#ffca6f}.shine{fill:#ffeaad}.stars{display:none}
+    :target .sky{fill:#263f75}:target .cloud{fill:#435f96}:target .far{fill:#314f83}:target .mid{fill:#233e78}:target .near{fill:#192d59}
+    :target .lit{fill:#ffd487}:target .wave{fill:#9cceff}:target .tower{fill:#89a9df}:target .sun{fill:#fff1bc}:target .shine{fill:#fff9db}
+    :target .stars{display:block}:target .moon{fill:#263f75}:target .desk{fill:#b77c66}:target .light{fill:#e2aa80}
+  </style>
+  <defs>
+    <g id="antenna">
+      <path class="wave" d="M3 1h2v2H3zM5 3h2v8H5zM3 11h2v2H3zM7-3h2v2H7zM9-1h2v3H9zM11 2h2v10h-2zM9 12h2v3H9zM7 15h2v2H7zM11-7h2v2h-2zM13-5h2v2h-2zM15-3h2v4h-2zM17 1h2v12h-2zM15 13h2v4h-2zM13 17h2v2h-2zM11 19h2v2h-2z"/>
+    </g>
+    <path id="windows" class="lit" d="M0 0h2v3H0zM4 0h2v3H4zM8 0h2v3H8zM0 6h2v3H0zM8 6h2v3H8zM4 12h2v3H4zM8 12h2v3H8z"/>
+    <g id="hand">
+      <path fill="#142750" d="M0 0h7v1h2v3h1v5H8v2H1V9h-2V2h1z"/>
+      <path fill="#99b6f2" d="M1 1h5v1h2v6H6v1H1z"/>
+      <path fill="#f7fbff" d="M1 1h5v2H1zM0 4h6v2H0zM1 7h4v1H1z"/>
+    </g>
+  </defs>
+  <!-- The morning edition -->
+  <path class="sky" d="M59 18h28v-5h55v-3h85V6h93v63H59z"/>
+  <path class="sun" d="M107 24h10v2h4v3h2v3h2v10H99V32h2v-4h3v-2h3z"/>
+  <path class="shine" d="M108 25h8v1h-8zM103 29h4v1h-4z"/>
+  <path class="moon" fill="none" d="M113 23h6v2h4v3h2v6h-6v-2h-4v-3h-2z"/>
+  <path class="cloud" d="M49 36h23v-4h6v-4h10v2h4v4h15v3H49zM82 21h12v2H82zM132 23h7v-3h6v-3h11v3h4v2h9v3h-37zM224 21h16v-3h7v-3h10v3h5v3h6v2h-44zM292 30h5v-4h7v-3h8v3h5v2h3v4h-28z"/>
+  <path class="stars" fill="#fff6c9" d="M100 17h1v3h-1zM99 18h3v1h-3zM174 12h2v2h-2zM236 10h1v3h-1zM235 11h3v1h-3zM265 29h2v2h-2zM310 12h1v3h-1zM309 13h3v1h-3zM121 17h1v1h-1z"/>
+  <path class="far" d="M45 51h22v-8h12v5h9V39h9v7h6v-5h17v4h7V34h11v11h7V33h7v-6h2v6h7v9h74v-8h13v6h12v-8h8v6h19v4h8v-5h12v4h13v27H45z"/>
+  <path class="mid" d="M25 63h29v-8h18v-7h11v6h7V43h10v7h12v-4h11v7h12V41h15v7h10v-8h79v-3h7v-9h2v9h5v7h12v-3h12v8h16V37h4v-2h7v2h3v9h13v22H25z"/>
+  <use href="#windows" x="92" y="46"/><use href="#windows" x="137" y="44"/><use href="#windows" x="242" y="40"/><use href="#windows" x="295" y="40"/>
+  <path class="near" d="M36 65h25v-5h19v-5h17v6h23v-9h12v4h24v-6h97v-3h10v7h18v-4h11v3h16v-3h12v18H36z"/>
+  <g transform="translate(280 10)">
+    <use href="#antenna"/><use href="#antenna" transform="scale(-1 1)"/>
+    <path class="tower" d="M-1 8h2v15h2v10h2v9h2v7h2v8H6v-7H4v-7H2v-9h-4v9h-2v7h-2v7h-3v-8h2v-7h2v-9h2V23h2zM-5 26H5v2H-5zM-6 40H6v2H-6zM-8 50H8v2H-8z"/>
+    <path fill="#ff8057" d="M-2 5h4v4h-4zM-4 28h8v2h-8zM-5 42H5v2H-5z"/>
+    <path fill="#fff1bb" d="M-1 5h2v2h-2z"/>
+  </g>
+  <path fill="#20396a" d="M0 67h320v21H0z"/>
+  <path class="desk" fill="#ffc888" d="M0 68h320v14H0z"/>
+  <path class="light" fill="#ffdfa3" d="M0 68h320v2H0zM0 81h320v1H0z"/>
+  <path fill="#e89b61" d="M0 82h320v2H0zM58 73h28v1H58zM78 78h42v1H78zM112 72h54v2h-54zM135 77h20v1h-20zM237 79h34v1h-34zM259 74h48v2h-48zM295 79h25v1h-25z"/>
+  <path fill="#314983" d="M0 85h320v2H0z"/>
+  <!-- Stacked back issues -->
+  <path fill="#20396a" d="M119 61h39v5h-3v3h6v5h-44v-6h3v-2h-3v-5z"/>
+  <path fill="#f6faff" d="M119 62h37v2h-37zM122 66h31v2h-31zM119 70h40v2h-40z"/>
+  <path fill="#9bb7ef" d="M119 64h34v1h-34zM119 72h40v1h-40zM122 67h6v1h-6zM136 67h16v1h-16z"/>
+  <path fill="#3d68d3" d="M121 62h4v3h-4zM127 62h5v3h-5zM143 70h8v3h-8z"/>
+  <!-- Robot reader and headphones -->
+  <path fill="#142750" d="M198 14h3v9h-3zM196 10h7v6h-7zM183 20h33v2h4v3h3v6h4v14h-4v4h-5v16h-39V49h-4v-4h-4V31h4v-6h3v-3h5z"/>
+  <path fill="#f7fbff" d="M197 11h5v4h-5zM183 22h32v2h4v3h2v17h-3v3h-37v-3h-4V27h3v-3h3z"/>
+  <path fill="#a9c7f9" d="M216 25h3v3h2v16h-3v3h-37v-3h35zM173 33h2v10h-2zM223 33h2v10h-2z"/>
+  <path fill="#254391" d="M184 27h30v2h3v14h-35V29h2z"/>
+  <path fill="#142750" d="M185 29h29v2h1v11h-31V31h1z"/>
+  <path fill="#4ef5ec" d="M190 34h4v6h-4zM205 34h4v6h-4z"/>
+  <path fill="#fff" d="M190 34h2v2h-2zM205 34h2v2h-2z"/>
+  <path fill="#c88358" d="M161 73h83v2h-4v2h-74v-1h-5z"/>
+  <!-- Folded paper -->
+  <path fill="#142750" d="M164 42h24v1h9v2h5v-2h9v-1h25v8h3v13h-3v9h-24v1h-9v2h-7v-2h-9v-1h-23z"/>
+  <path fill="#f9fcff" d="M166 44h22v1h8v1h2v26h-2v-1h-9v-1h-21zM201 46h2v-1h8v-1h23v26h-22v1h-9v1h-2z"/>
+  <path fill="#afc6f4" d="M195 46h3v26h-3zM201 46h2v26h-2zM231 44h3v26h-3zM166 68h21v2h-21zM203 68h28v2h-28z"/>
+  <path fill="#224391" d="M170 47h1v1h1v1h1v-2h1v5h-1v-1h-1v-1h-1v2h-1zM176 47h4v1h-3v1h2v1h-2v1h3v1h-4zM182 47h1v4h1v-2h1v2h1v-4h1v5h-5zM189 47h4v1h-3v1h3v3h-4v-1h3v-1h-3zM170 53h23v1h-23zM205 48h23v2h-23zM205 51h17v1h-17z"/>
+  <path fill="#6588c6" d="M170 56h11v1h-11zM170 59h9v1h-9zM170 62h11v1h-11zM170 65h21v1h-21zM205 55h10v1h-10zM205 58h10v1h-10zM205 61h8v1h-8zM218 55h10v1h-10zM218 58h9v1h-9zM218 61h10v1h-10zM205 64h20v1h-20z"/>
+  <path fill="#385fd5" d="M183 56h10v7h-10z"/>
+  <path fill="#ffcd65" d="M186 57h4v3h-1v2h-2v-2h-1z"/>
+  <use href="#hand" x="160" y="54"/><use href="#hand" transform="translate(239 54) scale(-1 1)"/>
+  <!-- Coffee -->
+  <path fill="#20396a" d="M250 56h15v3h4v2h2v6h-2v2h-4v3h-2v2h-11v-2h-2z"/>
+  <path fill="#ffaf54" d="M252 58h11v13h-11zM265 61h4v6h-4z"/>
+  <path fill="#fff2c7" d="M252 58h11v1h-11zM253 60h2v9h-2zM265 62h2v4h-2z"/>
+  <path fill="#f6fbff" d="M254 54v-4h2v-4h-2v-4h2v4h2v4h-2v4zM261 53v-4h2v4z"/>
+</svg>
