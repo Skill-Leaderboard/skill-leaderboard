@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Leaderboard"
+  short_description: "Find and compare agent skills using a live catalog"
+  default_prompt: "Use $find-skills to compare agent skills for my task with source links and setup requirements."

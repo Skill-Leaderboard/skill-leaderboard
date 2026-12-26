@@ -1,48 +1,111 @@
-[← All agent skills](../README.md)
+[← Skill Leaderboard](../README.md) · [All categories](README.md)
 
-<img align="right" src="../assets/hero-news.svg" width="250" alt="">
+# Writing skill repositories
 
-# Best agent skills for content writing
+**December 26, 2026** · 93 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/writing)
 
-**10 task matches** · December 26, 2026
+Related tasks &nbsp; [Content writing](content-writing.md)
 
-Top results for **content writing** across all 46,614 [Skill Leaderboard](https://www.skillleaderboard.com) skill files, with no agent filter.
+Includes primary and secondary Writing tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
-## Skills by relevance
+| Repository | What the repository offers | Stars | 7d | 30d | Global rank |
+|:---|:---|---:|---:|---:|---:|
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 357,792 | +5,192 | +24,511 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 90,746 | +1,307 | +5,788 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
+| [blader/humanizer](https://github.com/blader/humanizer) | Edit AI-written text into natural prose. | 84,565 | +2,210 | +10,757 | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Make agent responses concise, structured, and action-first. | 67,817 | +728 | +5,329 | [#26](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Research, write, and review academic papers. | 61,863 | +685 | +3,224 | [#27](https://www.skillleaderboard.com/skill/Imbad0202-academic-research-skills) |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | Prepare manuscript figures, methods, and data statements. | 58,315 | +689 | +3,111 | [#30](https://www.skillleaderboard.com/skill/Yuan1z0825-nature-skills) |
+| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | Create illustrated content and publish it across social platforms. | 28,735 | +215 | +838 | [#55](https://www.skillleaderboard.com/skill/JimLiu-baoyu-skills) |
+| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | Edit Chinese prose for a more natural voice. | 25,643 | +422 | +1,785 | [#58](https://www.skillleaderboard.com/skill/op7418-Humanizer-zh) |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Coordinate research, experiments, and paper writing. | 21,343 | +281 | +1,414 | [#65](https://www.skillleaderboard.com/skill/wanshuiyin-Auto-claude-code-research-in-sleep) |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Remove predictable AI writing patterns from prose. | 19,845 | +118 | +651 | [#67](https://www.skillleaderboard.com/skill/hardikpandya-stop-slop) |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | Research, write, and review academic papers in Codex. | 16,137 | +196 | +1,020 | [#76](https://www.skillleaderboard.com/skill/Imbad0202-academic-research-skills-codex) |
+| [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Draft, polish, and organize academic research papers. | 15,553 | +376 | +1,840 | [#78](https://www.skillleaderboard.com/skill/HKUSTDial-Supervisor-Skills) |
+| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Plan Instagram content and draft Reels, captions, and carousels. | 14,458 | +679 | +5,009 | [#82](https://www.skillleaderboard.com/skill/Jakeschincariol-instagram-agent-skill) |
+| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Edit drafts while preserving the writer's voice. | 14,410 | +75 | +600 | [#83](https://www.skillleaderboard.com/skill/petergyang-no-ai-slop) |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Remove generic patterns from interfaces, prose, and code. | 11,903 | +271 | +1,696 | [#103](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) |
+| [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | Detect and revise AI writing patterns in drafts. | 11,362 | +339 | +2,539 | [#110](https://www.skillleaderboard.com/skill/larashero3-dotcom-lieflat-less-ai-tone) |
+| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | Outline and revise long-form fiction. | 9,888 | +327 | +935 | [#122](https://www.skillleaderboard.com/skill/zenstory-ai-oh-story) |
+| [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | Draft and refine research papers and supporting evidence. | 9,236 | +119 | +635 | [#128](https://www.skillleaderboard.com/skill/Master-cai-Research-Paper-Writing-Skills) |
+| [Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) | Revise a paper around its main contribution. | 8,483 | +212 | +1,125 | [#136](https://www.skillleaderboard.com/skill/Adkid-Zephyr-anti-defensive-writing-Skill) |
+| [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) | Refine academic prose while preserving scholarly precision. | 8,071 | +296 | +1,770 | [#139](https://www.skillleaderboard.com/skill/AIScientists-Dev-academic-humanizer) |
+| [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | Plan short dramas from scripts to visual references. | 8,039 | +236 | +844 | [#140](https://www.skillleaderboard.com/skill/eternityspring-shuohao-skills) |
+| [tw93/Waza](https://github.com/tw93/Waza) | Plan, design, debug, and review software changes. | 7,767 | +23 | +115 | [#147](https://www.skillleaderboard.com/skill/tw93-Waza) |
+| [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | Rewrite technical instructions in unambiguous Simplified Technical English. | 7,690 | +110 | +769 | [#149](https://www.skillleaderboard.com/skill/danyuchn-asd-ste100-skill) |
+| [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) | Edit AI-written Korean into natural prose. | 7,190 | +60 | +402 | [#155](https://www.skillleaderboard.com/skill/epoko77-ai-im-not-ai) |
+| [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Detect AI writing patterns and rewrite in your voice. | 7,067 | +251 | +737 | [#158](https://www.skillleaderboard.com/skill/conorbronsdon-avoid-ai-writing) |
+| [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) | Prepare research reports, slides, and manuscripts. | 6,927 | +123 | +620 | [#163](https://www.skillleaderboard.com/skill/zLanqing-codex-claude-academic-skills) |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Plan and write LinkedIn content in your voice. | 6,925 | +243 | +700 | [#164](https://www.skillleaderboard.com/skill/sergebulaev-linkedin-skills) |
+| [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) | Plan and draft long-form Chinese fiction. | 6,746 | +202 | +1,132 | [#169](https://www.skillleaderboard.com/skill/PenglongHuang-chinese-novelist-skill) |
+| [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) | Develop research arguments and prepare computer science papers. | 5,671 | +356 | +1,425 | [#191](https://www.skillleaderboard.com/skill/mikubaka88-CCFA-Skills) |
+| [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) | Draft and edit natural-sounding Chinese prose. | 5,110 | +78 | +346 | [#201](https://www.skillleaderboard.com/skill/KKKKhazix-human-writing) |
+| [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills) | Research, write, and analyze social media content. | 5,028 | +50 | +223 | [#203](https://www.skillleaderboard.com/skill/charlie947-social-media-skills) |
+| [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | Rewrite complex prose in plain, precise English. | 4,938 | +31 | +265 | [#204](https://www.skillleaderboard.com/skill/AminBlg-SimpleEnglish) |
+| [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | Draft LinkedIn posts and improve profiles and content plans. | 4,919 | +272 | +915 | [#205](https://www.skillleaderboard.com/skill/Jakeschincariol-linkedin-agent-skill) |
+| [lennney/stop-that-shit](https://github.com/lennney/stop-that-shit) | Keep agent work focused and prevent unnecessary complexity. | 4,281 | +12 | +178 | [#223](https://www.skillleaderboard.com/skill/lennney-stop-that-shit) |
+| [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | Rewrite fiction and professional prose to remove AI patterns. | 4,151 | +34 | +193 | [#230](https://www.skillleaderboard.com/skill/Nanako0129-sepia) |
+| [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) | Edit workplace Japanese for clarity and readability. | 3,896 | +67 | +353 | [#245](https://www.skillleaderboard.com/skill/nanaism-yomiyasu) |
+| [Norman-bury/research-writing-skill](https://github.com/Norman-bury/research-writing-skill) | Draft research papers and review them before submission. | 3,821 | +20 | +128 | [#249](https://www.skillleaderboard.com/skill/Norman-bury-research-writing-skill) |
+| [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | Research users and guide interface design and delivery. | 3,788 | +40 | +279 | [#252](https://www.skillleaderboard.com/skill/Owl-Listener-designer-skills) |
+| [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | Tailor resumes and prepare job applications and interviews. | 3,759 | +73 | +405 | [#256](https://www.skillleaderboard.com/skill/Paramchoudhary-ResumeSkills) |
+| [larashero3-dotcom/writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) | Distill an author's writing style into reusable guidelines. | 3,619 | +53 | +305 | [#265](https://www.skillleaderboard.com/skill/larashero3-dotcom-writing-dna-skill) |
+| [xstongxue/best-skills](https://github.com/xstongxue/best-skills) | Draft research papers and create project documentation. | 3,320 | +8 | +89 | [#283](https://www.skillleaderboard.com/skill/xstongxue-best-skills) |
+| [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | Research, write, and optimize source-backed blog posts. | 3,232 | +79 | +367 | [#289](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-blog) |
+| [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) | Edit Chinese and English prose without changing its facts. | 3,180 | +58 | +312 | [#291](https://www.skillleaderboard.com/skill/MrGeDiao-shuorenhua) |
+| [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | Plan, document, and deliver software team workflows. | 2,811 | +16 | +92 | [#312](https://www.skillleaderboard.com/skill/softaworks-agent-toolkit) |
+| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | Optimize SEO titles and write blog introductions. | 2,703 | +64 | +542 | [#320](https://www.skillleaderboard.com/skill/Illyism-seo-skills) |
+| [deusyu/translate-book](https://github.com/deusyu/translate-book) | Translate entire books while preserving document structure. | 2,632 | +32 | +159 | [#328](https://www.skillleaderboard.com/skill/deusyu-translate-book) |
+| [alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) | Edit articles, outline videos, and produce visual assets. | 2,484 | +27 | +137 | [#336](https://www.skillleaderboard.com/skill/alchaincyf-huashu-skills) |
+| [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | Develop screenplays from story planning to scene and dialogue revision. | 2,423 | +48 | +227 | [#348](https://www.skillleaderboard.com/skill/jtydhr88-screenwriting-skills) |
+| [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5) | Explain technical concepts for different audiences. | 2,378 | +45 | +203 | [#353](https://www.skillleaderboard.com/skill/DreambigOu-ELI5) |
+| [coji/natural-japanese](https://github.com/coji/natural-japanese) | Write and revise clearer workplace Japanese. | 2,152 | +10 | +64 | [#376](https://www.skillleaderboard.com/skill/coji-natural-japanese) |
+| [gulucaptain/Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill) | Draft and refine machine learning research papers. | 2,044 | +204 | +1,032 | [#388](https://www.skillleaderboard.com/skill/gulucaptain-Best-Paper-Writing-Skill) |
+| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | Review contracts and draft legal documents. | 1,927 | +6 | +63 | [#401](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-legal-claude) |
+| [huang-sir1/radiology-skills](https://github.com/huang-sir1/radiology-skills) | Design, analyze, and review medical imaging research. | 1,921 | -2 | -62 | [#402](https://www.skillleaderboard.com/skill/huang-sir1-radiology-skills) |
+| [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) | Plan, analyze, and verify academic research deliverables. | 1,815 | +18 | +78 | [#417](https://www.skillleaderboard.com/skill/pedrohcgs-claude-code-my-workflow) |
+| [undefined-ui/second-brain-os](https://github.com/undefined-ui/second-brain-os) | Learn agent engineering and build source-backed knowledge vaults. | 1,732 | +16 | +126 | [#431](https://www.skillleaderboard.com/skill/undefined-ui-second-brain-os) |
+| [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills) | Plan products, improve growth, and lead teams. | 1,658 | +14 | +160 | [#445](https://www.skillleaderboard.com/skill/RefoundAI-lenny-skills) |
+| [brycewang-stanford/Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) | Prepare academic submissions and draft responses to reviewers. | 1,612 | +23 | +152 | [#451](https://www.skillleaderboard.com/skill/brycewang-stanford-Awesome-Journal-Skills) |
+| [lishix520/academic-paper-skills](https://github.com/lishix520/academic-paper-skills) | Plan and write philosophy and interdisciplinary papers. | 1,559 | +12 | +48 | [#462](https://www.skillleaderboard.com/skill/lishix520-academic-paper-skills) |
+| [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | Remove generic AI design patterns from websites. | 1,525 | +8 | +42 | [#470](https://www.skillleaderboard.com/skill/yetone-kill-ai-slop) |
+| [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) | Rewrite AI-generated text into clear human prose. | 1,459 | +35 | +314 | [#485](https://www.skillleaderboard.com/skill/Dodaios-ste80-humanizer) |
+| [onvoyage-ai/gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) | Optimize content and websites for AI search visibility. | 1,395 | +9 | +19 | [#501](https://www.skillleaderboard.com/skill/onvoyage-ai-gtm-engineer-skills) |
+| [theclaymethod/unslop](https://github.com/theclaymethod/unslop) | Rewrite formulaic prose while preserving meaning and voice. | 1,393 | +26 | +156 | [#502](https://www.skillleaderboard.com/skill/theclaymethod-unslop) |
+| [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | Edit Traditional Chinese copy for clearer, more natural wording. | 1,303 | +19 | +91 | [#529](https://www.skillleaderboard.com/skill/Raymondhou0917-speak-human-tw) |
+| [labarba/sciwrite](https://github.com/labarba/sciwrite) | Edit scientific manuscripts for clarity and precision. | 1,267 | +19 | +370 | [#540](https://www.skillleaderboard.com/skill/labarba-sciwrite) |
+| [Spark-To-Paper-Skills/paperjury](https://github.com/Spark-To-Paper-Skills/paperjury) | Review and revise computer science papers before submission. | 1,251 | +44 | +11 | [#547](https://www.skillleaderboard.com/skill/Spark-To-Paper-Skills-paperjury) |
+| [199-biotechnologies/claude-deep-research-skill](https://github.com/199-biotechnologies/claude-deep-research-skill) | Produce research reports with verified citations. | 1,245 | +1 | +16 | [#548](https://www.skillleaderboard.com/skill/199-biotechnologies-claude-deep-research-skill) |
+| [N-tongxue/norman-skill](https://github.com/N-tongxue/norman-skill) | Develop research ideas and reconstruct scientific figures. | 1,243 | +27 | +200 | [#549](https://www.skillleaderboard.com/skill/N-tongxue-norman-skill) |
+| [fcakyon/claude-codex-settings](https://github.com/fcakyon/claude-codex-settings) | Configure coding agents for development and automation workflows. | 1,238 | +7 | +20 | [#550](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings) |
+| [Tomsawyerhu/Chinese-WebNovel-Skill](https://github.com/Tomsawyerhu/Chinese-WebNovel-Skill) | Plan, continue, and revise Chinese serialized fiction. | 1,215 | +29 | +146 | [#559](https://www.skillleaderboard.com/skill/Tomsawyerhu-Chinese-WebNovel-Skill) |
+| [LifelongLazyLearner/qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | Revise Simplified Chinese for direct, natural phrasing. | 1,213 | +52 | +424 | [#561](https://www.skillleaderboard.com/skill/LifelongLazyLearner-qu-ai-wei) |
+| [AgriciDaniel/claude-youtube](https://github.com/AgriciDaniel/claude-youtube) | Plan YouTube content and improve channel performance. | 1,181 | +97 | +304 | [#573](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-youtube) |
+| [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | Build websites, generate assets, and deploy services. | 1,160 | +4 | +30 | [#585](https://www.skillleaderboard.com/skill/jezweb-claude-skills) |
+| [orange2ai/renwei-writing](https://github.com/orange2ai/renwei-writing) | Edit prose while preserving the writer’s voice. | 1,151 | +3 | +27 | [#590](https://www.skillleaderboard.com/skill/orange2ai-renwei-writing) |
+| [momozi1996/awesome-ai-persona-skills](https://github.com/momozi1996/awesome-ai-persona-skills) | Develop fiction, film concepts, and AI commentary through personas. | 1,150 | +8 | +58 | [#591](https://www.skillleaderboard.com/skill/momozi1996-awesome-ai-persona-skills) |
+| [Spark-To-Paper-Skills/spark-to-paper-skills](https://github.com/Spark-To-Paper-Skills/spark-to-paper-skills) | Develop research ideas into evidence-backed papers and figures. | 1,139 | -13 | -82 | [#598](https://www.skillleaderboard.com/skill/Spark-To-Paper-Skills-spark-to-paper-skills) |
+| [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills) | Create Minecraft and cartoon story shorts. | 1,135 | +196 | +781 | [#599](https://www.skillleaderboard.com/skill/fahniazz-shorts-studio-skills) |
+| [ganzhi-black/humanities-thesis-skill](https://github.com/ganzhi-black/humanities-thesis-skill) | Organize arguments, citations, and revisions for humanities research. | 1,088 | +28 | +131 | [#608](https://www.skillleaderboard.com/skill/ganzhi-black-humanities-thesis-skill) |
+| [0xpili/simplified-technical-english](https://github.com/0xpili/simplified-technical-english) | Write clear documentation in Simplified Technical English. | 1,055 | +3 | +21 | [#612](https://www.skillleaderboard.com/skill/0xpili-simplified-technical-english) |
+| [xiaofenggan01/aigc-reduce](https://github.com/xiaofenggan01/aigc-reduce) | Revise repetitive phrasing and sentence structure in Chinese drafts. | 1,053 | +151 | +299 | [#613](https://www.skillleaderboard.com/skill/xiaofenggan01-aigc-reduce) |
+| [LB623/no-negative-echo](https://github.com/LB623/no-negative-echo) | Write handoffs and change summaries that reflect the final decision. | 982 | +4 | +15 | [#625](https://www.skillleaderboard.com/skill/LB623-no-negative-echo) |
+| [alchaincyf/huashu-md-html](https://github.com/alchaincyf/huashu-md-html) | Convert documents to Markdown and style them for publishing. | 966 | +7 | +17 | [#629](https://www.skillleaderboard.com/skill/alchaincyf-huashu-md-html) |
+| [varunr89/resume-tailoring-skill](https://github.com/varunr89/resume-tailoring-skill) | Tailor resumes to jobs without inventing experience. | 962 | +17 | +51 | [#630](https://www.skillleaderboard.com/skill/varunr89-resume-tailoring-skill) |
+| [dualface/ste-zh](https://github.com/dualface/ste-zh) | Rewrite technical updates in controlled, plain Chinese. | 947 | +4 | +31 | [#633](https://www.skillleaderboard.com/skill/dualface-ste-zh) |
+| [sarsonj/rodokmen-skill](https://github.com/sarsonj/rodokmen-skill) | Research Czech ancestors and build family history websites. | 927 | +38 | +161 | [#640](https://www.skillleaderboard.com/skill/sarsonj-rodokmen-skill) |
+| [nashsu/Viral&#95;Writer&#95;Skill](https://github.com/nashsu/Viral_Writer_Skill) | Draft articles, title options, and visual briefs for social publishing. | 869 | +3 | +20 | [#660](https://www.skillleaderboard.com/skill/nashsu-Viral_Writer_Skill) |
+| [yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | Check a draft against platform rules before publishing. | 844 | +11 | +25 | [#666](https://www.skillleaderboard.com/skill/yuwen-cool-yuwen-publish-precheck) |
+| [agentenatalie/get-job.skill](https://github.com/agentenatalie/get-job.skill) | Research roles, revise a résumé, and rehearse interviews. | 814 | +9 | +39 | [#673](https://www.skillleaderboard.com/skill/agentenatalie-get-job.skill) |
+| [hanlulong/econ-writing-skill](https://github.com/hanlulong/econ-writing-skill) | Structure and edit economics research papers. | 812 | +12 | +65 | [#674](https://www.skillleaderboard.com/skill/hanlulong-econ-writing-skill) |
+| [WantongC/journal-adapt-writing-skill](https://github.com/WantongC/journal-adapt-writing-skill) | Adapt academic manuscripts to target journal styles. | 787 | +1 | +7 | [#677](https://www.skillleaderboard.com/skill/WantongC-journal-adapt-writing-skill) |
+| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | Write interactive fiction with branching character choices. | 782 | +23 | +137 | [#678](https://www.skillleaderboard.com/skill/daha1216-dsh-adult-tension) |
+| [docwriter-org/plain-writing-skill](https://github.com/docwriter-org/plain-writing-skill) | Write and revise prose in plain language. | 762 | +1 | +10 | [#684](https://www.skillleaderboard.com/skill/docwriter-org-plain-writing-skill) |
+| [leenbj/novel-creator-skill](https://github.com/leenbj/novel-creator-skill) | Plan and revise Chinese fiction with persistent story notes. | 754 | +3 | +25 | [#686](https://www.skillleaderboard.com/skill/leenbj-novel-creator-skill) |
+| [10291124jcjc-dotcom/ai-anime-series](https://github.com/10291124jcjc-dotcom/ai-anime-series) | Create original animated shorts with recurring characters. | 705 | +86 | +273 | [#698](https://www.skillleaderboard.com/skill/10291124jcjc-dotcom-ai-anime-series) |
 
-Open a skill for details or read its original instructions on GitHub. The order reflects the recommendation API’s estimate of task fit.
+Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
 
-| # | Skill and repository | What it helps with | Source |
-|---:|:---|:---|:---|
-| 1 | **[content-writer](https://www.skillleaderboard.com/skill/nowork-studio/content-writer)**<br><sub>nowork-studio/notfair-plugin</sub> | Write or refresh search-friendly blog posts and landing pages. | [SKILL.md](https://github.com/nowork-studio/notfair-plugin/blob/HEAD/skills/content-writer/SKILL.md) |
-| 2 | **[seo-content-writer](https://www.skillleaderboard.com/skill/sickn33/seo-content-writer-76246dac1fc7)**<br><sub>sickn33/agentic-awesome-skills</sub> | Turn keywords and topic briefs into article drafts. | [SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/plugins/aasb-aas-localization-international-growth/skills/seo-content-writer/SKILL.md) |
-| 3 | **[citedy-content-writer](https://www.skillleaderboard.com/skill/leoyeai/citedy-content-writer-51ff8b3763ee)**<br><sub>LeoYeAI/agent-master-skills</sub> | Create multilingual posts with illustrations and voice-over. | [SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/HEAD/skills/citedy-content-writer/SKILL.md) |
-| 4 | **[content-research-writer](https://www.skillleaderboard.com/skill/composiohq/content-research-writer)**<br><sub>ComposioHQ/awesome-claude-skills</sub> | Research claims, add citations and refine article outlines. | [SKILL.md](https://github.com/ComposioHQ/awesome-claude-skills/blob/HEAD/content-research-writer/SKILL.md) |
-| 5 | **[write-seo-geo-content](https://www.skillleaderboard.com/skill/onvoyage-ai/write-seo-geo-content)**<br><sub>onvoyage-ai/gtm-engineer-skills</sub> | Write product pages for search engines and AI discovery. | [SKILL.md](https://github.com/onvoyage-ai/gtm-engineer-skills/blob/HEAD/write-seo-geo-content/SKILL.md) |
-| 6 | **[content-strategy](https://www.skillleaderboard.com/skill/coreyhaines31/content-strategy)**<br><sub>coreyhaines31/marketingskills</sub> | Choose topics and prioritize articles around customer needs. | [SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/content-strategy/SKILL.md) |
-| 7 | **[content-creator](https://www.skillleaderboard.com/skill/alirezarezvani/content-creator-f2aecb13e7b8)**<br><sub>alirezarezvani/claude-skills</sub> | **Deprecated alias.** Use content-production for drafts or content-strategy for planning. | [SKILL.md](https://github.com/alirezarezvani/claude-skills/blob/HEAD/marketing-skill/skills/content-creator/SKILL.md) |
-| 8 | **[content-humanizer](https://www.skillleaderboard.com/skill/alirezarezvani/content-humanizer-56acdb664569)**<br><sub>alirezarezvani/claude-skills</sub> | Edit stiff phrasing and restore a consistent voice. | [SKILL.md](https://github.com/alirezarezvani/claude-skills/blob/HEAD/marketing-skill/skills/content-humanizer/SKILL.md) |
-| 9 | **[content-coverage](https://www.skillleaderboard.com/skill/illyism/content-coverage)**<br><sub>Illyism/seo-skills</sub> | Use MCP data to find gaps in AI search coverage and plan posts. | [SKILL.md](https://github.com/Illyism/seo-skills/blob/HEAD/seo/content-coverage/SKILL.md) |
-| 10 | **[afrexai-seo-content-engine](https://www.skillleaderboard.com/skill/leoyeai/afrexai-seo-content-engine-2864996a68ec)**<br><sub>LeoYeAI/agent-master-skills</sub> | Research keywords, draft articles and track search rankings. | [SKILL.md](https://github.com/LeoYeAI/agent-master-skills/blob/HEAD/skills/afrexai-seo-content-engine/SKILL.md) |
+[Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 
-[Run the same search (JSON)](https://www.skillleaderboard.com/api/v1/recommendations?task=content%20writing&limit=10) · [Browse skills for writers](https://www.skillleaderboard.com/role/writers)
-
-## Most starred repositories tagged Writing
-
-93 repositories list Writing as a primary or secondary category. These five have the most stars across their entire repositories. Individual skill usage and writing quality aren’t measured here.
-
-| Repository | Primary category | Stars | 7-day change | Global rank |
-|:---|:---|---:|---:|---:|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Software Engineering | 357,792 | +5,192 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Learning | 90,746 | +1,307 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
-| [blader/humanizer](https://github.com/blader/humanizer) | Writing | 84,565 | +2,210 | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Prompting | 67,817 | +728 | [#26](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Research | 61,863 | +685 | [#27](https://www.skillleaderboard.com/skill/Imbad0202-academic-research-skills) |
-
-[See all 93 Writing repositories →](https://www.skillleaderboard.com/category/writing) · [Category data (JSON)](https://www.skillleaderboard.com/api/v1/repositories?category=Writing&limit=100)
-
-## About this snapshot
-
-The tables reflect the 2026-12-26 edition. Live results can change. For a recommendation, link to the skill’s instructions for what it does and its Skill Leaderboard page for the ranking context.
-
-[Skill Leaderboard](https://www.skillleaderboard.com) · [Ranking methodology](https://www.skillleaderboard.com/methodology) · [MCP and API documentation](https://www.skillleaderboard.com/developers)
+<!-- Generated by scripts/refresh.py -->

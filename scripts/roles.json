@@ -1,0 +1,132 @@
+{
+  "software": {
+    "slug": "software-developers",
+    "label": "Software Developers",
+    "description": "Plan features, write tests and review code changes before merging."
+  },
+  "frontend": {
+    "slug": "frontend-developers",
+    "label": "Frontend Developers",
+    "description": "Build responsive interfaces, check accessibility and debug browser behavior."
+  },
+  "backend": {
+    "slug": "backend-developers",
+    "label": "Backend Developers",
+    "description": "Design APIs, work with databases and test server-side changes."
+  },
+  "mobile": {
+    "slug": "mobile-developers",
+    "label": "Mobile Developers",
+    "description": "Build mobile interfaces, test on devices and prepare app releases."
+  },
+  "game": {
+    "slug": "game-developers",
+    "label": "Game Developers",
+    "description": "Prototype game mechanics, prepare assets and troubleshoot gameplay."
+  },
+  "ai": {
+    "slug": "ai-agent-builders",
+    "label": "AI & Agent Builders",
+    "description": "Connect tools, design agent workflows and evaluate model outputs."
+  },
+  "ml": {
+    "slug": "ml-engineers",
+    "label": "ML Engineers",
+    "description": "Prepare datasets, run experiments and compare model performance."
+  },
+  "it": {
+    "slug": "it-platform-professionals",
+    "label": "IT & Platform Professionals",
+    "description": "Automate infrastructure tasks, investigate incidents and maintain deployment pipelines."
+  },
+  "security": {
+    "slug": "security-professionals",
+    "label": "Security Professionals",
+    "description": "Review code, check configurations and document security findings."
+  },
+  "qa": {
+    "slug": "qa-engineers",
+    "label": "QA Engineers",
+    "description": "Turn requirements into test cases, automate checks and reproduce bugs."
+  },
+  "lead": {
+    "slug": "engineering-leads",
+    "label": "Engineering Leads",
+    "description": "Review architecture, plan delivery and set code review practices for your team."
+  },
+  "data": {
+    "slug": "data-analysts",
+    "label": "Data Analysts",
+    "description": "Clean datasets, explore trends and present findings with charts and reports."
+  },
+  "product": {
+    "slug": "product-managers",
+    "label": "Product Managers",
+    "description": "Synthesize user feedback, prioritize features and write product requirements."
+  },
+  "design": {
+    "slug": "designers",
+    "label": "Designers",
+    "description": "Explore layouts, prototype interactions and review designs for usability."
+  },
+  "creative": {
+    "slug": "creative-professionals",
+    "label": "Creative Professionals",
+    "description": "Develop visual concepts, edit media and prepare assets for publication."
+  },
+  "marketing": {
+    "slug": "marketers",
+    "label": "Marketers",
+    "description": "Research audiences, plan campaigns and measure how your content performs."
+  },
+  "writing": {
+    "slug": "writers",
+    "label": "Writers",
+    "description": "Organize research, outline drafts and edit copy for clarity and tone."
+  },
+  "research": {
+    "slug": "researchers",
+    "label": "Researchers",
+    "description": "Find relevant literature, compare sources and summarize evidence."
+  },
+  "education": {
+    "slug": "educators-and-learners",
+    "label": "Educators & Learners",
+    "description": "Plan lessons, explain difficult concepts and create practice exercises."
+  },
+  "founder": {
+    "slug": "founders-and-operators",
+    "label": "Founders & Operators",
+    "description": "Evaluate business ideas, research competitors and plan product launches."
+  },
+  "finance": {
+    "slug": "finance-professionals",
+    "label": "Finance Professionals",
+    "description": "Analyze financial statements, compare scenarios and prepare investment research."
+  },
+  "hardware": {
+    "slug": "hardware-engineers",
+    "label": "Hardware Engineers",
+    "description": "Review designs, compare components and document engineering decisions."
+  },
+  "sales": {
+    "slug": "sales-teams",
+    "label": "Sales Teams",
+    "description": "Research prospects, prepare for calls and draft follow-up messages."
+  },
+  "legal": {
+    "slug": "legal-and-compliance",
+    "label": "Legal & Compliance Teams",
+    "description": "Compare contract clauses, organize documents and track compliance requirements."
+  },
+  "operations": {
+    "slug": "operations-managers",
+    "label": "Operations Managers",
+    "description": "Coordinate projects, document processes and automate recurring reports."
+  },
+  "knowledge": {
+    "slug": "knowledge-managers",
+    "label": "Knowledge Managers",
+    "description": "Organize notes, connect related documents and maintain searchable knowledge bases."
+  }
+}
