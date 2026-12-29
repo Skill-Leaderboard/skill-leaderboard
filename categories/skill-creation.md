@@ -9,7 +9,7 @@ Includes primary and secondary Skill Creation tags. Repositories are ordered by 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 360,089 | +4,962 | +24,900 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Plan, review, test, and ship software with specialist agents. | 146,333 | +970 | +3,367 | [#8](https://www.skillleaderboard.com/skill/garrytan-gstack) |
 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | Turn public research into reusable agent perspectives. | 41,562 | +565 | +2,234 | [#35](https://www.skillleaderboard.com/skill/alchaincyf-nuwa-skill) |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn books and documents into reusable agent skills. | 41,237 | +530 | +1,970 | [#37](https://www.skillleaderboard.com/skill/virgiliojr94-book-to-skill) |

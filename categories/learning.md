@@ -8,7 +8,7 @@ Includes primary and secondary Learning tags. Repositories are ordered by GitHub
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 91,488 | +1,469 | +6,041 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn books and documents into reusable agent skills. | 41,237 | +530 | +1,970 | [#37](https://www.skillleaderboard.com/skill/virgiliojr94-book-to-skill) |
 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | Research customer needs and plan product strategy. | 29,103 | +199 | +724 | [#53](https://www.skillleaderboard.com/skill/phuryn-pm-skills) |

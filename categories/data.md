@@ -10,7 +10,7 @@ Includes primary and secondary Data tags. Repositories are ordered by GitHub sta
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Plan marketing campaigns and improve conversions. | 69,274 | +1,531 | +5,993 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,114 | +767 | +3,214 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,539 | +192 | +875 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |

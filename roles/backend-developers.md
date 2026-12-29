@@ -8,9 +8,9 @@ Design APIs, work with databases and test server-side changes. Repository audien
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Specify, build, verify, and ship software incrementally. | 127,325 | +1,132 | +6,161 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) |
-| [openai/skills](https://github.com/openai/skills) | Build applications, process documents, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
+| [openai/skills](https://github.com/openai/skills) | Build apps, process docs, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,837 | +71 | +285 | [#94](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
 | [dotnet/skills](https://github.com/dotnet/skills) | Build, modernize, and troubleshoot .NET applications. | 6,652 | +41 | +252 | [#174](https://www.skillleaderboard.com/skill/dotnet-skills) |
 | [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,509 | +36 | +62 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |

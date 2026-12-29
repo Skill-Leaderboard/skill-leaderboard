@@ -8,7 +8,7 @@ Includes primary and secondary Docs tags. Repositories are ordered by GitHub sta
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Plan, review, test, and ship software with specialist agents. | 146,333 | +970 | +3,367 | [#8](https://www.skillleaderboard.com/skill/garrytan-gstack) |
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,446 | +380 | +1,888 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Research, write, and review academic papers. | 62,103 | +635 | +3,116 | [#28](https://www.skillleaderboard.com/skill/Imbad0202-academic-research-skills) |

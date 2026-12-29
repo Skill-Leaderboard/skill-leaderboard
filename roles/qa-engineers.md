@@ -9,7 +9,7 @@ Turn requirements into test cases, automate checks and reproduce bugs. Repositor
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Audit repository quality and track technical debt. | 221,561 | +3,473 | +20,453 | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Visualize system architecture and technical workflows. | 115,230 | +2,008 | +13,886 | [#14](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 55,879 | +1,856 | +5,344 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,210 | +467 | +2,264 | [#91](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |

@@ -50,7 +50,7 @@ These 31 repositories have a primary or secondary Presentations tag. They are so
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design interfaces and generate tailored design systems. | 175,399 | +8,626 | +19,646 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | Create and refine editable PowerPoint presentations. | 87,627 | +1,397 | +6,526 | [#19](https://www.skillleaderboard.com/skill/hugohe3-ppt-master) |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create animated HTML presentations for the browser. | 35,266 | +323 | +2,074 | [#41](https://www.skillleaderboard.com/skill/zarazhangrui-frontend-slides) |

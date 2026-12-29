@@ -9,8 +9,8 @@ Includes primary and secondary DevOps tags. Repositories are ordered by GitHub s
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Specify, build, verify, and ship software incrementally. | 127,325 | +1,132 | +6,161 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) |
-| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | Investigate threats, test defenses, and assess security compliance. | 38,337 | +361 | +1,424 | [#38](https://www.skillleaderboard.com/skill/mukul975-Anthropic-Cybersecurity-Skills) |
-| [openai/skills](https://github.com/openai/skills) | Build applications, process documents, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | Investigate threats, test defenses, and check compliance. | 38,337 | +361 | +1,424 | [#38](https://www.skillleaderboard.com/skill/mukul975-Anthropic-Cybersecurity-Skills) |
+| [openai/skills](https://github.com/openai/skills) | Build apps, process docs, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
 | [google/skills](https://github.com/google/skills) | Build and operate applications with Google technologies. | 27,927 | +1,384 | +2,691 | [#56](https://www.skillleaderboard.com/skill/google-skills) |
 | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Build and debug games across engines and genres. | 19,111 | +1,859 | +6,784 | [#69](https://www.skillleaderboard.com/skill/gamedev-skills-awesome-gamedev-agent-skills) |
 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,210 | +467 | +2,264 | [#91](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |

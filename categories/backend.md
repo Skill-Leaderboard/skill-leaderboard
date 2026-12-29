@@ -9,7 +9,7 @@ Includes primary and secondary Backend tags. Repositories are ordered by GitHub 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Specify, build, verify, and ship software incrementally. | 127,325 | +1,132 | +6,161 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) |
-| [openai/skills](https://github.com/openai/skills) | Build applications, process documents, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
+| [openai/skills](https://github.com/openai/skills) | Build apps, process docs, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,210 | +467 | +2,264 | [#91](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,837 | +71 | +285 | [#94](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
 | [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | Structure coding workflows with testing, memory, and verification. | 7,992 | +302 | +1,034 | [#145](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code) |

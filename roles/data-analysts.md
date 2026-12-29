@@ -8,7 +8,7 @@ Clean datasets, explore trends and present findings with charts and reports. Rep
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,114 | +767 | +3,214 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | Research customer needs and plan product strategy. | 29,103 | +199 | +724 | [#53](https://www.skillleaderboard.com/skill/phuryn-pm-skills) |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Design interfaces in Stitch and turn them into applications. | 19,147 | +447 | +5,078 | [#68](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills) |

@@ -8,7 +8,7 @@ Build responsive interfaces, check accessibility and debug browser behavior. Rep
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Plan, review, test, and ship software with specialist agents. | 146,333 | +970 | +3,367 | [#8](https://www.skillleaderboard.com/skill/garrytan-gstack) |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Enforce design tokens and accessibility standards. | 73,552 | +1,545 | +10,832 | [#23](https://www.skillleaderboard.com/skill/Nutlope-hallmark) |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Optimize React applications and Vercel deployments. | 36,501 | +283 | +1,372 | [#40](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills) |

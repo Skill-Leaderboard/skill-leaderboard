@@ -8,7 +8,7 @@ Develop visual concepts, edit media and prepare assets for publication. Reposito
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design interfaces and generate tailored design systems. | 175,399 | +8,626 | +19,646 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Build company websites with cohesive visual design. | 134,844 | +2,555 | +12,025 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Compose and render branded motion graphics videos. | 116,033 | +4,033 | +23,664 | [#13](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |

@@ -9,7 +9,7 @@ Organize research, outline drafts and edit copy for clarity and tone. Repository
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 360,089 | +4,962 | +24,900 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [anthropics/skills](https://github.com/anthropics/skills) | Create documents, design interfaces, and automate business workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 213,354 | +2,591 | +11,231 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Map codebases into navigable knowledge graphs. | 166,240 | +2,441 | +11,445 | [#7](https://www.skillleaderboard.com/skill/Graphify-Labs-graphify) |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Build company websites with cohesive visual design. | 134,844 | +2,555 | +12,025 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
 | [blader/humanizer](https://github.com/blader/humanizer) | Edit AI-written text into natural prose. | 85,594 | +2,154 | +10,769 | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) |
