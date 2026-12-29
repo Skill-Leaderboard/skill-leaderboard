@@ -2,29 +2,29 @@
 
 # Browser Automation skill repositories
 
-**December 26, 2026** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/browser-automation)
+**December 29, 2026** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/browser-automation)
 
 Includes primary and secondary Browser Automation tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 90,746 | +1,307 | +5,788 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
-| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | Outline and revise long-form fiction. | 9,888 | +327 | +935 | [#122](https://www.skillleaderboard.com/skill/zenstory-ai-oh-story) |
-| [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | Automate browser tasks with persistent Chrome sessions. | 6,794 | +9 | +36 | [#168](https://www.skillleaderboard.com/skill/SawyerHood-dev-browser) |
-| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,492 | +31 | +62 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |
-| [BuilderIO/skills](https://github.com/BuilderIO/skills) | Coordinate software delivery and improve agent workflows. | 4,723 | +5 | +40 | [#211](https://www.skillleaderboard.com/skill/BuilderIO-skills) |
-| [browserbase/skills](https://github.com/browserbase/skills) | Automate, trace, and test browser workflows with Browserbase. | 3,772 | +3 | +13 | [#254](https://www.skillleaderboard.com/skill/browserbase-skills) |
-| [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | Write and run browser automation with Playwright. | 3,383 | +6 | +58 | [#277](https://www.skillleaderboard.com/skill/lackeyjb-playwright-skill) |
-| [pasky/chrome-cdp-skill](https://github.com/pasky/chrome-cdp-skill) | Inspect and control existing Chrome sessions. | 3,292 | +3 | -1 | [#287](https://www.skillleaderboard.com/skill/pasky-chrome-cdp-skill) |
-| [badlogic/pi-skills](https://github.com/badlogic/pi-skills) | Search the web and automate everyday CLI tasks. | 2,716 | +15 | +42 | [#319](https://www.skillleaderboard.com/skill/badlogic-pi-skills) |
-| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | Optimize SEO titles and write blog introductions. | 2,703 | +64 | +542 | [#320](https://www.skillleaderboard.com/skill/Illyism-seo-skills) |
-| [apify/agent-skills](https://github.com/apify/agent-skills) | Build web scrapers and automation with Apify. | 2,553 | +8 | +34 | [#332](https://www.skillleaderboard.com/skill/apify-agent-skills) |
-| [eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) | Collect and summarize BOSS Zhipin job listings. | 1,915 | +23 | +100 | [#405](https://www.skillleaderboard.com/skill/eatmoreduck-boss-zhipin-scraper) |
-| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,410 | +11 | +42 | [#498](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
-| [nashsu/autocli-skill](https://github.com/nashsu/autocli-skill) | Search, publish, and extract content across websites. | 940 | 0 | +2 | [#637](https://www.skillleaderboard.com/skill/nashsu-autocli-skill) |
-| [wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill) | Convert Markdown into formatted X Article drafts. | 882 | 0 | +7 | [#659](https://www.skillleaderboard.com/skill/wshuyi-x-article-publisher-skill) |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 91,488 | +1,469 | +6,041 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
+| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | Outline and revise long-form fiction. | 10,025 | +357 | +1,020 | [#125](https://www.skillleaderboard.com/skill/zenstory-ai-oh-story) |
+| [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | Automate browser tasks with persistent Chrome sessions. | 6,796 | +7 | +30 | [#170](https://www.skillleaderboard.com/skill/SawyerHood-dev-browser) |
+| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,509 | +36 | +62 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |
+| [BuilderIO/skills](https://github.com/BuilderIO/skills) | Coordinate software delivery and improve agent workflows. | 4,723 | +3 | +35 | [#213](https://www.skillleaderboard.com/skill/BuilderIO-skills) |
+| [browserbase/skills](https://github.com/browserbase/skills) | Automate, trace, and test browser workflows with Browserbase. | 3,775 | +6 | +14 | [#260](https://www.skillleaderboard.com/skill/browserbase-skills) |
+| [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | Write and run browser automation with Playwright. | 3,388 | +11 | +54 | [#278](https://www.skillleaderboard.com/skill/lackeyjb-playwright-skill) |
+| [pasky/chrome-cdp-skill](https://github.com/pasky/chrome-cdp-skill) | Inspect and control existing Chrome sessions. | 3,291 | +2 | -2 | [#289](https://www.skillleaderboard.com/skill/pasky-chrome-cdp-skill) |
+| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | Optimize SEO titles and write blog introductions. | 2,729 | +65 | +503 | [#321](https://www.skillleaderboard.com/skill/Illyism-seo-skills) |
+| [badlogic/pi-skills](https://github.com/badlogic/pi-skills) | Search the web and automate everyday CLI tasks. | 2,718 | +8 | +37 | [#322](https://www.skillleaderboard.com/skill/badlogic-pi-skills) |
+| [apify/agent-skills](https://github.com/apify/agent-skills) | Build web scrapers and automation with Apify. | 2,560 | +11 | +36 | [#334](https://www.skillleaderboard.com/skill/apify-agent-skills) |
+| [eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) | Collect and summarize BOSS Zhipin job listings. | 1,924 | +21 | +97 | [#407](https://www.skillleaderboard.com/skill/eatmoreduck-boss-zhipin-scraper) |
+| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,413 | +4 | +39 | [#500](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
+| [nashsu/autocli-skill](https://github.com/nashsu/autocli-skill) | Search, publish, and extract content across websites. | 940 | +1 | +2 | [#637](https://www.skillleaderboard.com/skill/nashsu-autocli-skill) |
+| [wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill) | Convert Markdown into formatted X Article drafts. | 882 | -1 | +6 | [#659](https://www.skillleaderboard.com/skill/wshuyi-x-article-publisher-skill) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

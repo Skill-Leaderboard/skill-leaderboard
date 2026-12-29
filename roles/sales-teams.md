@@ -2,24 +2,26 @@
 
 # Agent skill repositories for Sales Teams
 
-**December 26, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/sales-teams)
+**December 29, 2026** · 12 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/sales-teams)
 
 Research prospects, prepare for calls and draft follow-up messages. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,269 | +378 | +1,914 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Plan marketing campaigns and improve conversions. | 68,554 | +1,393 | +5,803 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create animated HTML presentations for the browser. | 35,141 | +347 | +2,220 | [#41](https://www.skillleaderboard.com/skill/zarazhangrui-frontend-slides) |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,651 | +224 | +1,131 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
-| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,086 | +135 | +874 | [#99](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
-| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,671 | +13 | +96 | [#443](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
-| [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | Turn an authorized slide reference into a new image-led deck. | 1,569 | +11 | +51 | [#459](https://www.skillleaderboard.com/skill/JuneYaooo-gpt-image2-ppt-skills) |
-| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,496 | +29 | +116 | [#474](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
-| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,423 | +41 | +205 | [#493](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
-| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,179 | +4 | +29 | [#576](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,446 | +380 | +1,888 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create animated HTML presentations for the browser. | 35,266 | +323 | +2,074 | [#41](https://www.skillleaderboard.com/skill/zarazhangrui-frontend-slides) |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,739 | +204 | +1,106 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
+| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,138 | +125 | +801 | [#102](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Run marketing, content, and sales workflows. | 4,040 | +56 | +150 | [#238](https://www.skillleaderboard.com/skill/ericosiu-ai-marketing-skills) |
+| [cbrock84/headcount](https://github.com/cbrock84/headcount) | A strategic framework for multi-year portfolio choices and capital allocation | 2,666 | +16 | +87 | [#327](https://www.skillleaderboard.com/skill/cbrock84-headcount) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,751 | +35 | +135 | [#430](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
+| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,677 | +14 | +83 | [#447](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
+| [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | Turn an authorized slide reference into a new image-led deck. | 1,572 | +10 | +74 | [#462](https://www.skillleaderboard.com/skill/JuneYaooo-gpt-image2-ppt-skills) |
+| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,504 | +26 | +115 | [#474](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
+| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,440 | +41 | +200 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
+| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,182 | +7 | +29 | [#585](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

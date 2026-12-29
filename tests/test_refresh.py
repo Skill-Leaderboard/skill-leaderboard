@@ -97,6 +97,36 @@ class RankingTests(unittest.TestCase):
             ):
                 self.validate()
 
+    def test_new_role_does_not_freeze_known_rankings(self):
+        self.repo["discoveryRoles"].append("new-role")
+        with patch("builtins.print") as log:
+            self.validate()
+            self.assertIn("new-role", log.call_args.args[0])
+        pages = self.pages()
+        self.assertIn("pending review", pages["roles/README.md"])
+        self.assertIn("roles/software-developers.md", pages)
+        self.assertNotIn("roles/new-role.md", pages)
+        self.repo["discoveryRoles"].append("../unsafe")
+        with self.assertRaises(ValueError):
+            self.validate()
+
+    def test_discovery_links_and_weekly_selection(self):
+        pages = self.pages()
+        self.assertNotIn("badges.md", pages)
+        self.assertNotIn("badges.md", "".join(pages.values()))
+        self.assertIn("guides/pull-request-review.md", pages["categories/code-review.md"])
+        self.assertNotIn("outside the top 50", pages["README.md"])
+        for rank, gain in [(50, 100), (51, 0), (52, None), (53, -1),
+                           (54, 3), (55, 5), (56, 3), (57, 1)]:
+            self.catalog["catalog"].append(
+                dict(self.repo, repo=f"Owner/item{rank}", rank=rank, stars7d=gain)
+            )
+        spotlight = self.pages()["README.md"].split("outside the top 50")[1].split("##")[0]
+        self.assertEqual(spotlight.count("**[Owner/"), 3)
+        self.assertLess(spotlight.index("item55"), spotlight.index("item54"))
+        self.assertLess(spotlight.index("item54"), spotlight.index("item56"))
+        self.assertNotIn("@someone", spotlight)
+
     def test_version_change_during_fetch(self):
         def respond(path):
             if path == "/api/health":
@@ -228,6 +258,7 @@ class RankingTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             for f in [
+                "guides/pull-request-review.md",
                 "assets/hero-news.svg",
                 "assets/hero-podium.svg",
                 "skills/find-skills/SKILL.md",

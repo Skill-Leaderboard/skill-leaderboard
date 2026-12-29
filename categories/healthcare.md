@@ -2,18 +2,18 @@
 
 # Healthcare skill repositories
 
-**December 26, 2026** · 4 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/healthcare)
+**December 29, 2026** · 4 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/healthcare)
 
 Includes primary and secondary Healthcare tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 61,790 | +794 | +3,255 | [#28](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
-| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | Analyze biomedical data and support clinical research workflows. | 3,155 | +9 | +26 | [#294](https://www.skillleaderboard.com/skill/FreedomIntelligence-OpenClaw-Medical-Skills) |
-| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | Design biomedical studies, analyze data, and prepare manuscripts. | 2,174 | +16 | +82 | [#374](https://www.skillleaderboard.com/skill/aipoch-medical-research-skills) |
-| [huang-sir1/radiology-skills](https://github.com/huang-sir1/radiology-skills) | Design, analyze, and review medical imaging research. | 1,921 | -2 | -62 | [#402](https://www.skillleaderboard.com/skill/huang-sir1-radiology-skills) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,114 | +767 | +3,214 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
+| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | Analyze biomedical data and support clinical research workflows. | 3,159 | +12 | +28 | [#296](https://www.skillleaderboard.com/skill/FreedomIntelligence-OpenClaw-Medical-Skills) |
+| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | Design biomedical studies, analyze data, and prepare manuscripts. | 2,179 | +12 | +81 | [#378](https://www.skillleaderboard.com/skill/aipoch-medical-research-skills) |
+| [huang-sir1/radiology-skills](https://github.com/huang-sir1/radiology-skills) | Design, analyze, and review medical imaging research. | 1,922 | -1 | -65 | [#408](https://www.skillleaderboard.com/skill/huang-sir1-radiology-skills) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

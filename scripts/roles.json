@@ -128,5 +128,45 @@
     "slug": "knowledge-managers",
     "label": "Knowledge Managers",
     "description": "Organize notes, connect related documents and maintain searchable knowledge bases."
+  },
+  "ai-power-user": {
+    "slug": "ai-power-users",
+    "label": "AI Power Users",
+    "description": "Organize prompts, connect tools and build repeatable agent workflows."
+  },
+  "release": {
+    "slug": "release-engineers-and-managers",
+    "label": "Release Engineers & Managers",
+    "description": "Prepare changelogs, check release readiness and plan rollouts."
+  },
+  "skill-author": {
+    "slug": "skill-authors",
+    "label": "Skill Authors",
+    "description": "Write SKILL.md instructions, package resources and evaluate skills."
+  },
+  "business": {
+    "slug": "business-analysts-and-consultants",
+    "label": "Business Analysts & Consultants",
+    "description": "Map processes, analyze markets and prepare client recommendations."
+  },
+  "code-reviewer": {
+    "slug": "code-reviewers-and-maintainers",
+    "label": "Code Reviewers & Maintainers",
+    "description": "Review pull requests, triage issues and check proposed fixes."
+  },
+  "jobs": {
+    "slug": "job-seekers",
+    "label": "Job Seekers",
+    "description": "Tailor a résumé, prepare for interviews and track applications."
+  },
+  "travel": {
+    "slug": "travel-planners",
+    "label": "Travel Planners",
+    "description": "Compare routes, plan itineraries and organize bookings."
+  },
+  "shopper": {
+    "slug": "shoppers",
+    "label": "Shoppers",
+    "description": "Compare products, check prices and weigh tradeoffs."
   }
 }

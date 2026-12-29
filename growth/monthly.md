@@ -2,61 +2,63 @@
 
 # Monthly growth of agent skill repositories
 
-**December 26, 2026** · Rolling 30 days · 700 of 700 repositories with measured changes
+**December 29, 2026** · Rolling 30 days · 700 of 700 repositories with reported changes
+
+[Explore weekly percentage growth](https://www.skillleaderboard.com/trending) · [Browse recently created repositories](https://www.skillleaderboard.com/new)
 
 ## Most stars gained
 
-Net stars gained after accounting for stars removed. The leading repository is [mattpocock/skills](https://github.com/mattpocock/skills) with **+24,511** over 30 days.
+Net stars gained after accounting for stars removed. The leading repository is [mattpocock/skills](https://github.com/mattpocock/skills) with **+24,900** over 30 days.
 
 | # | Repository | Stars | Net change | Growth | Global rank |
 |---:|:---|---:|---:|---:|---:|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 357,792 | +24,511 | +7.35% | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 114,152 | +23,643 | +26.12% | [#14](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 219,904 | +20,810 | +10.45% | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
-| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 172,361 | +17,901 | +11.59% | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
-| 5 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 41,001 | +17,182 | +72.14% | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | 343,928 | +16,862 | +5.16% | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
-| 7 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 114,252 | +13,963 | +13.92% | [#13](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
-| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 131,073 | +13,839 | +11.80% | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
-| 9 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 15,598 | +13,206 | +552.09% | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 87,740 | +12,279 | +16.27% | [#18](https://www.skillleaderboard.com/skill/mvanhorn-last30days-skill) |
-| 11 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 33,460 | +12,058 | +56.34% | [#43](https://www.skillleaderboard.com/skill/lemomo-ai-lemo-opuscar) |
-| 12 | [heydamir/unslop](https://github.com/heydamir/unslop) | 33,964 | +11,986 | +54.54% | [#42](https://www.skillleaderboard.com/skill/heydamir-unslop) |
-| 13 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 13,372 | +11,974 | +856.51% | [#90](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
-| 14 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 133,742 | +11,941 | +9.80% | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
-| 15 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 90,329 | +11,761 | +14.97% | [#17](https://www.skillleaderboard.com/skill/cloudflare-security-audit-skill) |
-| 16 | [anthropics/skills](https://github.com/anthropics/skills) | 212,383 | +11,591 | +5.77% | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
-| 17 | [PopostAI/popost](https://github.com/PopostAI/popost) | 11,482 | +11,480 | +574000.00% | [#108](https://www.skillleaderboard.com/skill/PopostAI-popost) |
-| 18 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 165,098 | +11,475 | +7.47% | [#7](https://www.skillleaderboard.com/skill/Graphify-Labs-graphify) |
-| 19 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 72,845 | +11,462 | +18.67% | [#23](https://www.skillleaderboard.com/skill/Nutlope-hallmark) |
-| 20 | [blader/humanizer](https://github.com/blader/humanizer) | 84,565 | +10,757 | +14.57% | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 360,089 | +24,900 | +7.43% | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 116,033 | +23,664 | +25.62% | [#13](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 221,561 | +20,453 | +10.17% | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
+| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 175,399 | +19,646 | +12.61% | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
+| 5 | [obra/superpowers](https://github.com/obra/superpowers) | 345,355 | +15,883 | +4.82% | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
+| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 15,553 | +14,132 | +994.51% | [#79](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
+| 7 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,230 | +13,886 | +13.70% | [#14](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
+| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 132,507 | +13,758 | +11.59% | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
+| 9 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 16,090 | +13,687 | +569.58% | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
+| 10 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 41,285 | +13,392 | +48.01% | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
+| 11 | [PopostAI/popost](https://github.com/PopostAI/popost) | 12,833 | +12,831 | +641550.00% | [#95](https://www.skillleaderboard.com/skill/PopostAI-popost) |
+| 12 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134,844 | +12,025 | +9.79% | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
+| 13 | [heydamir/unslop](https://github.com/heydamir/unslop) | 35,057 | +11,706 | +50.13% | [#42](https://www.skillleaderboard.com/skill/heydamir-unslop) |
+| 14 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 34,320 | +11,681 | +51.60% | [#43](https://www.skillleaderboard.com/skill/lemomo-ai-lemo-opuscar) |
+| 15 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,611 | +11,468 | +14.87% | [#18](https://www.skillleaderboard.com/skill/mvanhorn-last30days-skill) |
+| 16 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 166,240 | +11,445 | +7.39% | [#7](https://www.skillleaderboard.com/skill/Graphify-Labs-graphify) |
+| 17 | [anthropics/skills](https://github.com/anthropics/skills) | 213,354 | +11,231 | +5.56% | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| 18 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 90,980 | +11,131 | +13.94% | [#17](https://www.skillleaderboard.com/skill/cloudflare-security-audit-skill) |
+| 19 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73,552 | +10,832 | +17.27% | [#23](https://www.skillleaderboard.com/skill/Nutlope-hallmark) |
+| 20 | [blader/humanizer](https://github.com/blader/humanizer) | 85,594 | +10,769 | +14.39% | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) |
 
 ## Fastest percentage growth
 
-A small starting count can produce a large percentage increase. 684 repositories have a reported rate.
+A small starting count can produce a large percentage increase. 683 repositories have a reported rate.
 
 | # | Repository | Stars | Net change | Growth | Global rank |
 |---:|:---|---:|---:|---:|---:|
-| 1 | [PopostAI/popost](https://github.com/PopostAI/popost) | 11,482 | +11,480 | +574000.00% | [#108](https://www.skillleaderboard.com/skill/PopostAI-popost) |
-| 2 | [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | 2,220 | +2,219 | +221900.00% | [#370](https://www.skillleaderboard.com/skill/brianlee0113-hire-your-mck) |
-| 3 | [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | 3,089 | +3,063 | +11780.77% | [#297](https://www.skillleaderboard.com/skill/Aaryan1524-Visualize) |
-| 4 | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | 1,180 | +1,169 | +10627.27% | [#575](https://www.skillleaderboard.com/skill/AgentPhone-AI-skills) |
-| 5 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 9,996 | +9,901 | +10422.11% | [#121](https://www.skillleaderboard.com/skill/DeadInternetStudios-100x-engineer-skill) |
-| 6 | [komako-workshop/stringers](https://github.com/komako-workshop/stringers) | 2,288 | +2,263 | +9052.00% | [#364](https://www.skillleaderboard.com/skill/komako-workshop-stringers) |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10,539 | +9,993 | +1830.22% | [#115](https://www.skillleaderboard.com/skill/google-gemini-demolab) |
-| 8 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 1,959 | +1,848 | +1664.86% | [#398](https://www.skillleaderboard.com/skill/scrolltide-ai-studio-skill) |
-| 9 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5,264 | +4,890 | +1307.49% | [#199](https://www.skillleaderboard.com/skill/erkamyaman-unslop-anything) |
-| 10 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 13,372 | +11,974 | +856.51% | [#90](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
-| 11 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 5,290 | +4,521 | +587.91% | [#198](https://www.skillleaderboard.com/skill/xikhar-papercraft) |
-| 12 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 15,598 | +13,206 | +552.09% | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
-| 13 | [blotato/contentskills](https://github.com/blotato/contentskills) | 1,186 | +993 | +514.51% | [#572](https://www.skillleaderboard.com/skill/blotato-contentskills) |
-| 14 | [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | 1,835 | +1,484 | +422.79% | [#414](https://www.skillleaderboard.com/skill/TubeLabHQ-youtube-research-skills) |
-| 15 | [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) | 2,341 | +1,667 | +247.33% | [#359](https://www.skillleaderboard.com/skill/everyinfra-seo-skills) |
-| 16 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 1,107 | +770 | +228.49% | [#606](https://www.skillleaderboard.com/skill/masonmosen-muse-video-prompt-skill) |
-| 17 | [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills) | 1,135 | +781 | +220.62% | [#599](https://www.skillleaderboard.com/skill/fahniazz-shorts-studio-skills) |
-| 18 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 3,978 | +2,679 | +206.24% | [#241](https://www.skillleaderboard.com/skill/artemnovitckii-claude-animation-skills) |
-| 19 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 947 | +621 | +190.49% | [#632](https://www.skillleaderboard.com/skill/erkamyaman-rea-games) |
-| 20 | [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | 1,562 | +988 | +172.13% | [#460](https://www.skillleaderboard.com/skill/gokayfem-shader-skills) |
+| 1 | [PopostAI/popost](https://github.com/PopostAI/popost) | 12,833 | +12,831 | +641550.00% | [#95](https://www.skillleaderboard.com/skill/PopostAI-popost) |
+| 2 | [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | 2,501 | +2,500 | +250000.00% | [#341](https://www.skillleaderboard.com/skill/brianlee0113-hire-your-mck) |
+| 3 | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | 1,264 | +1,253 | +11390.91% | [#546](https://www.skillleaderboard.com/skill/AgentPhone-AI-skills) |
+| 4 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | 1,086 | +1,071 | +7140.00% | [#609](https://www.skillleaderboard.com/skill/JamesDimachkie-make-the-film) |
+| 5 | [komako-workshop/stringers](https://github.com/komako-workshop/stringers) | 2,535 | +2,456 | +3108.86% | [#337](https://www.skillleaderboard.com/skill/komako-workshop-stringers) |
+| 6 | [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | 3,323 | +3,142 | +1735.91% | [#285](https://www.skillleaderboard.com/skill/Aaryan1524-Visualize) |
+| 7 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 15,553 | +14,132 | +994.51% | [#79](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
+| 8 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 5,387 | +4,864 | +930.02% | [#199](https://www.skillleaderboard.com/skill/erkamyaman-unslop-anything) |
+| 9 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 2,201 | +1,921 | +686.07% | [#374](https://www.skillleaderboard.com/skill/scrolltide-ai-studio-skill) |
+| 10 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 16,090 | +13,687 | +569.58% | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
+| 11 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 11,652 | +9,544 | +452.75% | [#109](https://www.skillleaderboard.com/skill/DeadInternetStudios-100x-engineer-skill) |
+| 12 | [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | 1,864 | +1,484 | +390.53% | [#414](https://www.skillleaderboard.com/skill/TubeLabHQ-youtube-research-skills) |
+| 13 | [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) | 783 | +605 | +339.89% | [#682](https://www.skillleaderboard.com/skill/Dsadd4-AgentFigureGallery) |
+| 14 | [blotato/contentskills](https://github.com/blotato/contentskills) | 1,310 | +987 | +305.57% | [#533](https://www.skillleaderboard.com/skill/blotato-contentskills) |
+| 15 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11,784 | +8,505 | +259.38% | [#108](https://www.skillleaderboard.com/skill/google-gemini-demolab) |
+| 16 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 5,424 | +3,835 | +241.35% | [#197](https://www.skillleaderboard.com/skill/xikhar-papercraft) |
+| 17 | [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) | 2,527 | +1,725 | +215.09% | [#338](https://www.skillleaderboard.com/skill/everyinfra-seo-skills) |
+| 18 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 1,224 | +824 | +206.00% | [#569](https://www.skillleaderboard.com/skill/masonmosen-muse-video-prompt-skill) |
+| 19 | [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills) | 1,248 | +834 | +201.45% | [#554](https://www.skillleaderboard.com/skill/fahniazz-shorts-studio-skills) |
+| 20 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,403 | +2,927 | +198.31% | [#224](https://www.skillleaderboard.com/skill/artemnovitckii-claude-animation-skills) |
 
 ## Compare both time windows
 
@@ -64,16 +66,16 @@ The same 10 leaders by net gain, with their seven-day and 30-day figures side by
 
 | Repository | Primary category | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Software Engineering | 357,792 | +5,192 | +24,511 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Media | 114,152 | +3,784 | +23,643 | [#14](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Code Quality | 219,904 | +3,588 | +20,810 | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design | 172,361 | +6,834 | +17,901 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Security | 41,001 | +1,414 | +17,182 | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
-| [obra/superpowers](https://github.com/obra/superpowers) | Software Engineering | 343,928 | +3,245 | +16,862 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagramming | 114,252 | +1,987 | +13,963 | [#13](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design | 131,073 | +2,745 | +13,839 | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent Orchestration | 15,598 | +2,076 | +13,206 | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Research | 87,740 | +1,950 | +12,279 | [#18](https://www.skillleaderboard.com/skill/mvanhorn-last30days-skill) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Software Engineering | 360,089 | +4,962 | +24,900 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Media | 116,033 | +4,033 | +23,664 | [#13](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Code Quality | 221,561 | +3,473 | +20,453 | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design | 175,399 | +8,626 | +19,646 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
+| [obra/superpowers](https://github.com/obra/superpowers) | Software Engineering | 345,355 | +3,220 | +15,883 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Media | 15,553 | +5,669 | +14,132 | [#79](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagramming | 115,230 | +2,008 | +13,886 | [#14](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design | 132,507 | +2,968 | +13,758 | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent Orchestration | 16,090 | +1,442 | +13,687 | [#77](https://www.skillleaderboard.com/skill/RinDig-icm-architect) |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Security | 41,285 | +989 | +13,392 | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
 
 Missing values appear as — and are excluded from the corresponding ranking. Ties use global star rank. [Source data](https://www.skillleaderboard.com/api/catalog) · [Earlier editions](https://github.com/Skill-Leaderboard/skill-leaderboard/commits/main/growth/monthly.md)
 

@@ -2,20 +2,20 @@
 
 # Blockchain skill repositories
 
-**December 26, 2026** · 6 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/blockchain)
+**December 29, 2026** · 6 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/blockchain)
 
 Includes primary and secondary Blockchain tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Hunt vulnerabilities and document security assessment findings. | 41,001 | +1,414 | +17,182 | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
-| [internet-court/internet-court-skill](https://github.com/internet-court/internet-court-skill) | Structure agent contracts, payments, and dispute resolution. | 7,390 | +20 | +177 | [#152](https://www.skillleaderboard.com/skill/internet-court-internet-court-skill) |
-| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,285 | +10 | +60 | [#365](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
-| [pashov/skills](https://github.com/pashov/skills) | Audit Solidity contracts and generate invariant fuzz tests. | 1,361 | +9 | +36 | [#510](https://www.skillleaderboard.com/skill/pashov-skills) |
-| [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) | Research crypto markets and manage on-chain workflows. | 1,258 | +6 | +24 | [#543](https://www.skillleaderboard.com/skill/binance-binance-skills-hub) |
-| [BankrBot/skills](https://github.com/BankrBot/skills) | Build agents for crypto research and on-chain operations. | 1,224 | -1 | +4 | [#554](https://www.skillleaderboard.com/skill/BankrBot-skills) |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Hunt vulnerabilities and document security assessment findings. | 41,285 | +989 | +13,392 | [#36](https://www.skillleaderboard.com/skill/elementalsouls-Claude-BugHunter) |
+| [internet-court/internet-court-skill](https://github.com/internet-court/internet-court-skill) | Structure agent contracts, payments, and dispute resolution. | 7,395 | +15 | +176 | [#154](https://www.skillleaderboard.com/skill/internet-court-internet-court-skill) |
+| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,293 | +17 | +64 | [#366](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
+| [pashov/skills](https://github.com/pashov/skills) | Audit Solidity contracts and generate invariant fuzz tests. | 1,371 | +17 | +41 | [#512](https://www.skillleaderboard.com/skill/pashov-skills) |
+| [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) | Research crypto markets and manage on-chain workflows. | 1,260 | +5 | +27 | [#548](https://www.skillleaderboard.com/skill/binance-binance-skills-hub) |
+| [BankrBot/skills](https://github.com/BankrBot/skills) | Build agents for crypto research and on-chain operations. | 1,225 | -1 | +4 | [#568](https://www.skillleaderboard.com/skill/BankrBot-skills) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

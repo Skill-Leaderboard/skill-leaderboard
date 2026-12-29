@@ -2,31 +2,31 @@
 
 # Backend skill repositories
 
-**December 26, 2026** · 17 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/backend)
+**December 29, 2026** · 17 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/backend)
 
 Includes primary and secondary Backend tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Specify, build, verify, and ship software incrementally. | 126,818 | +1,109 | +6,290 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) |
-| [openai/skills](https://github.com/openai/skills) | Build applications, process documents, and automate Codex workflows. | 30,804 | +312 | +1,651 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
-| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,002 | +418 | +2,295 | [#92](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |
-| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,802 | +53 | +279 | [#94](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
-| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | Structure coding workflows with testing, memory, and verification. | 7,883 | +282 | +1,001 | [#143](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code) |
-| [dotnet/skills](https://github.com/dotnet/skills) | Build, modernize, and troubleshoot .NET applications. | 6,637 | +44 | +264 | [#173](https://www.skillleaderboard.com/skill/dotnet-skills) |
-| [antfu/skills](https://github.com/antfu/skills) | Develop Vue applications and maintain JavaScript tooling. | 6,177 | +21 | +79 | [#181](https://www.skillleaderboard.com/skill/antfu-skills) |
-| [cloudflare/skills](https://github.com/cloudflare/skills) | Build and operate applications on Cloudflare. | 3,788 | +49 | +324 | [#251](https://www.skillleaderboard.com/skill/cloudflare-skills) |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase applications and optimize PostgreSQL databases. | 3,288 | +33 | +146 | [#288](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
-| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | Develop software and automate operations with Antigravity. | 2,408 | +55 | +306 | [#349](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) |
-| [mcollina/skills](https://github.com/mcollina/skills) | Build Node.js applications with TypeScript and Fastify. | 2,008 | +9 | +26 | [#391](https://www.skillleaderboard.com/skill/mcollina-skills) |
-| [WhiteNightShadow/hello&#95;js&#95;reverse&#95;skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Collect authorized API data and diagnose request failures. | 1,478 | +2 | +38 | [#478](https://www.skillleaderboard.com/skill/WhiteNightShadow-hello_js_reverse_skill) |
-| [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills) | Build and test .NET applications and distributed systems. | 1,309 | +10 | +31 | [#528](https://www.skillleaderboard.com/skill/Aaronontheweb-dotnet-skills) |
-| [microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills) | Build business apps and workflows on Power Platform. | 1,265 | +14 | +73 | [#541](https://www.skillleaderboard.com/skill/microsoft-power-platform-skills) |
-| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | Migrate Kotlin projects and improve build tooling. | 1,195 | +12 | +49 | [#569](https://www.skillleaderboard.com/skill/Kotlin-kotlin-agent-skills) |
-| [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | Design and troubleshoot infrastructure across AWS services. | 1,176 | +2 | +3 | [#578](https://www.skillleaderboard.com/skill/itsmostafa-aws-agent-skills) |
-| [dmmulroy/cloudflare-skill](https://github.com/dmmulroy/cloudflare-skill) | Build and deploy applications on Cloudflare. | 725 | -1 | -2 | [#692](https://www.skillleaderboard.com/skill/dmmulroy-cloudflare-skill) |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Specify, build, verify, and ship software incrementally. | 127,325 | +1,132 | +6,161 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) |
+| [openai/skills](https://github.com/openai/skills) | Build applications, process documents, and automate Codex workflows. | 30,886 | +188 | +1,685 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
+| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,210 | +467 | +2,264 | [#91](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |
+| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,837 | +71 | +285 | [#94](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
+| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | Structure coding workflows with testing, memory, and verification. | 7,992 | +302 | +1,034 | [#145](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code) |
+| [dotnet/skills](https://github.com/dotnet/skills) | Build, modernize, and troubleshoot .NET applications. | 6,652 | +41 | +252 | [#174](https://www.skillleaderboard.com/skill/dotnet-skills) |
+| [antfu/skills](https://github.com/antfu/skills) | Develop Vue applications and maintain JavaScript tooling. | 6,178 | +12 | +71 | [#182](https://www.skillleaderboard.com/skill/antfu-skills) |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | Build and operate applications on Cloudflare. | 3,815 | +59 | +303 | [#256](https://www.skillleaderboard.com/skill/cloudflare-skills) |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase applications and optimize PostgreSQL databases. | 3,308 | +40 | +149 | [#287](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
+| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | Develop software and automate operations with Antigravity. | 2,425 | +50 | +284 | [#355](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) |
+| [mcollina/skills](https://github.com/mcollina/skills) | Build Node.js applications with TypeScript and Fastify. | 2,008 | +4 | +27 | [#394](https://www.skillleaderboard.com/skill/mcollina-skills) |
+| [WhiteNightShadow/hello&#95;js&#95;reverse&#95;skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Collect authorized API data and diagnose request failures. | 1,480 | +1 | +38 | [#481](https://www.skillleaderboard.com/skill/WhiteNightShadow-hello_js_reverse_skill) |
+| [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills) | Build and test .NET applications and distributed systems. | 1,312 | +9 | +30 | [#531](https://www.skillleaderboard.com/skill/Aaronontheweb-dotnet-skills) |
+| [microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills) | Build business apps and workflows on Power Platform. | 1,269 | +14 | +69 | [#544](https://www.skillleaderboard.com/skill/microsoft-power-platform-skills) |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | Migrate Kotlin projects and improve build tooling. | 1,200 | +12 | +50 | [#577](https://www.skillleaderboard.com/skill/Kotlin-kotlin-agent-skills) |
+| [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | Design and troubleshoot infrastructure across AWS services. | 1,175 | +1 | +1 | [#587](https://www.skillleaderboard.com/skill/itsmostafa-aws-agent-skills) |
+| [dmmulroy/cloudflare-skill](https://github.com/dmmulroy/cloudflare-skill) | Build and deploy applications on Cloudflare. | 726 | 0 | -1 | [#695](https://www.skillleaderboard.com/skill/dmmulroy-cloudflare-skill) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

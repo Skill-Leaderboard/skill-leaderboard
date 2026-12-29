@@ -9,7 +9,7 @@ from render import GENERATED, render
 
 GROUPS = ("categories", "roles", "growth")
 ALLOWED = re.compile(
-    r"(?:README|badges|(?:categories|roles|growth)/(?:[a-z0-9-]+|README))\.md"
+    r"(?:README|(?:categories|roles|growth)/(?:[a-z0-9-]+|README))\.md"
 )
 
 
@@ -62,7 +62,6 @@ def publish(pages, root=ROOT):
     readme = root / "README.md"
     check(
         "README.md" in pages
-        and "badges.md" in pages
         and all(
             any(name.startswith(group + "/") for name in pages) for group in GROUPS
         ),

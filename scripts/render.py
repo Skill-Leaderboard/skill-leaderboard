@@ -5,7 +5,6 @@ import unicodedata
 from collections import defaultdict
 from datetime import date
 from html import escape
-from urllib.parse import quote
 
 from catalog import BASE, ROLES, TASKS, check, recommendations, repo_link
 
@@ -108,7 +107,9 @@ def growth(rows, days, edition):
 
 # {title} growth of agent skill repositories
 
-**{edition}** · Rolling {days} days · {len(ranked):,} of {len(rows):,} repositories with measured changes
+**{edition}** · Rolling {days} days · {len(ranked):,} of {len(rows):,} repositories with reported changes
+
+[Explore weekly percentage growth]({BASE}/trending) · [Browse recently created repositories]({BASE}/new)
 
 ## Most stars gained
 
@@ -172,6 +173,12 @@ TASK_BOARDS = {
 }
 
 
+def review_links(key):
+    if key == "code-review":
+        return "[Which review skill fits your pull request?](../guides/pull-request-review.md)\n\n"
+    return ""
+
+
 def task_page(key, skills, edition, total):
     label, query, category, description = TASKS[key]
     board, route = category, "category/" + slug(category)
@@ -191,7 +198,7 @@ def task_page(key, skills, edition, total):
 
 {description} [Explore the {board} leaderboard]({BASE}/{route}).
 
-## Skills by task fit
+{review_links(key)}## Skills by task fit
 
 Open a skill for details or follow its SKILL.md link to read the original instructions. Descriptions are catalog excerpts.
 
@@ -232,7 +239,7 @@ def group_table(label, rows, kind, route, edition, description="", related=()):
 
 {leaderboard(rows, True)}
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 {FOOTER}"""
 
@@ -320,7 +327,8 @@ These {len(members)} repositories have a primary or secondary {label} tag. They 
         ),
     )
     audience = []
-    for key, members in sorted(roles.items()):
+    for key in sorted(roles.keys() & ROLES.keys()):
+        members = roles[key]
         role = ROLES[key]
         path = role["slug"]
         add(
@@ -332,18 +340,20 @@ These {len(members)} repositories have a primary or secondary {label} tag. They 
         audience.append(
             (role["label"], path + ".md", len(members), BASE + "/role/" + path)
         )
+    note = ""
+    if roles.keys() - ROLES.keys():
+        note = f" Some new roles are pending review. [Browse all roles on the site]({BASE}/best)."
     add(
         "roles/README.md",
         index_page(
             "Agent skills by role",
             edition,
-            "Choose a role to compare repositories by stars and growth. Repositories can serve several audiences.",
+            "Choose a role to compare repositories by stars and growth. Repositories can serve several audiences." + note,
             audience,
         ),
     )
     for days, name in [(7, "weekly"), (30, "monthly")]:
         add(f"growth/{name}.md", growth(rows, days, edition))
-    add("badges.md", badges(rows[0]))
     add("README.md", home(rows, total, edition, groups, audience, agents))
     return pages
 
@@ -368,13 +378,36 @@ def home(rows, total, edition, groups, audience, agents):
         )
         for i in [0, 5]
     ]
-    return f"""<img align="right" src="assets/hero-podium.svg" width="230" alt="">
+    rising = [r for r in movement(rows, 7) if r["rank"] > 50 and r["stars7d"] > 0][:3]
+    spotlight = ""
+    if rising:
+        picks = "\n".join(
+            f"- **[{clean(r['repo'])}]({repo_link(r['repo'])})** "
+            f"({signed(r['stars7d'])} stars) · {clean(r['tagline'])}"
+            for r in rising
+        )
+        spotlight = f"""## Gaining stars outside the top 50
 
-# Best AI Agent Skills for Codex, Claude Code and More
+{picks}
 
-**{len(rows):,} repositories** · **{total:,} skill files** · {edition}
+These are the largest seven-day gains among repositories ranked 51 and beyond by total stars. Stars measure interest in the whole repository.
 
-Find skills for a task, read the original instructions and compare GitHub activity. [Skill Leaderboard]({BASE}) refreshes these rankings daily.
+[Compare weekly gains](growth/weekly.md) · [See percentage growth]({BASE}/trending) · [Browse new repositories]({BASE}/new)
+
+"""
+    return f"""<img align="right" src="assets/hero-podium.svg" width="175" alt="">
+
+# Skill Leaderboard
+
+Find AI agent skills for Claude Code, Codex, GitHub Copilot and more. Read the original SKILL.md and check setup requirements before installing.
+
+**{total:,} skill files** across **{len(rows):,} repositories** · {edition}
+
+[Search Skill Leaderboard]({BASE}/) · [Browse by task or agent]({BASE}/best) · [See demos and examples]({BASE}/showroom)
+
+{spotlight}## Working on a pull request?
+
+[Choose a review skill](guides/pull-request-review.md) for a branch diff, SQL changes or feedback from a maintainer. [Compare code review repositories]({BASE}/best/code-review).
 
 ## Find skills by task
 
@@ -404,9 +437,9 @@ Choose your client and check for an existing skill named `find-skills` before in
 
 Stars measure interest in a repository. Open a global rank to see its individual skills, history and installation guide. The 7d and 30d columns show net changes.
 
-{leaderboard(rows[:10])}
+{leaderboard(rows[:10], True)}
 
-[See all {len(rows):,} repositories →]({BASE}) · [Add your rank badge](badges.md)
+[Browse all {len(rows):,} repositories by category]({BASE}/repositories)
 
 ## Most stars gained this week
 
@@ -419,34 +452,3 @@ Stars measure interest in a repository. Open a global rank to see its individual
 Search by task in [JSON]({BASE}{recommendations("content writing")}) or use the [read-only MCP tools]({BASE}/developers). To cite a match, include the snapshot date, the original SKILL.md and the catalog page. [OpenAPI]({BASE}/openapi.json)
 
 {FOOTER}"""
-
-
-def badges(example):
-    repo = example["repo"]
-    page = repo_link(repo)
-    image = page.replace("/skill/", "/api/badge/skill/")
-
-    def embed(suffix):
-        return f"[![{clean(repo)} rank on Skill Leaderboard]({image}{suffix})]({page})"
-
-    return f"""[← Skill Leaderboard](README.md)
-
-# Add a live GitHub rank badge
-
-[Open the badge generator]({BASE}/badges) and enter your exact `owner/repository`. Choose a style, then copy the Markdown into your README. Anyone can preview a tracked repository without signing in.
-
-## Preview
-
-The example uses the highest-ranked repository in this edition, {github(example)}. [Open its prefilled badge]({BASE}/badges?repo={quote(repo, safe="")}).
-
-| Flat | Flat square |
-|:---|:---|
-| {embed("")} | {embed("?style=flat-square")} |
-
-```md
-{embed("")}
-```
-
-The image shows the repository’s global position by GitHub stars. It links to the public history and setup page. Image caches can lag behind a daily update. If a repository leaves the leaderboard, its badge may become unavailable.
-
-[Find your repository]({BASE}/repositories) · [Ranking method](METHODOLOGY.md)"""

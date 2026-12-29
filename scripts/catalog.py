@@ -193,10 +193,20 @@ def validate(health, catalog, skills, tasks):
         for key in ("stars7d", "stars30d", "delta7dPct", "delta30dPct"):
             check(r[key] is None or math.isfinite(r[key]), "Invalid metric")
         check(
-            set(r.get("discoveryRoles", [])) <= ROLES.keys(),
-            "New role needs a verified URL in roles.json",
+            isinstance(r.get("discoveryRoles", []), list)
+            and all(
+                isinstance(key, str) and re.fullmatch(r"[a-z0-9-]+", key)
+                for key in r.get("discoveryRoles", [])
+            ),
+            "Invalid role key",
         )
-    check(any(r.get("discoveryRoles") for r in entries), "Empty roles")
+    keys = {key for r in entries for key in r.get("discoveryRoles", [])}
+    check(keys & ROLES.keys(), "No recognized roles")
+    if unknown := keys - ROLES.keys():
+        print(
+            "::warning::Verify new roles in scripts/roles.json: "
+            + ", ".join(sorted(unknown))
+        )
     for key, result in tasks.items():
         rows = result["data"]
         check(

@@ -2,22 +2,22 @@
 
 # Token Optimization skill repositories
 
-**December 26, 2026** · 8 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/token-optimization)
+**December 29, 2026** · 8 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/token-optimization)
 
 Includes primary and secondary Token Optimization tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Reduce agent verbosity and context consumption. | 128,823 | +1,247 | +5,839 | [#11](https://www.skillleaderboard.com/skill/JuliusBrussee-caveman) |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Make agent responses concise, structured, and action-first. | 67,817 | +728 | +5,329 | [#26](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
-| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,584 | +38 | +152 | [#69](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
-| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and document engineering decisions. | 3,304 | -1 | +11 | [#286](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
-| [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices) | Write and validate well-structured agent skills. | 2,336 | 0 | +37 | [#360](https://www.skillleaderboard.com/skill/mgechev-skills-best-practices) |
-| [caldoai/skills](https://github.com/caldoai/skills) | Refactor codebases for easier agent navigation and changes. | 1,722 | +11 | +159 | [#437](https://www.skillleaderboard.com/skill/caldoai-skills) |
-| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,410 | +11 | +42 | [#498](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
-| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,399 | +17 | +125 | [#500](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Reduce agent verbosity and context consumption. | 129,361 | +1,176 | +5,745 | [#11](https://www.skillleaderboard.com/skill/JuliusBrussee-caveman) |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Make agent responses concise, structured, and action-first. | 68,122 | +711 | +5,154 | [#26](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
+| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,592 | +28 | +145 | [#70](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
+| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and document engineering decisions. | 3,308 | +3 | +13 | [#288](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
+| [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices) | Write and validate well-structured agent skills. | 2,338 | +3 | +37 | [#363](https://www.skillleaderboard.com/skill/mgechev-skills-best-practices) |
+| [caldoai/skills](https://github.com/caldoai/skills) | Refactor codebases for easier agent navigation and changes. | 1,720 | +1 | +134 | [#440](https://www.skillleaderboard.com/skill/caldoai-skills) |
+| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,413 | +4 | +39 | [#500](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
+| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,404 | +13 | +111 | [#502](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
 
-Follow a global rank to see the repository’s skills, setup and history. [Get a rank badge](../badges.md) · [How rankings work](../METHODOLOGY.md)
+Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 
