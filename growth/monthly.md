@@ -8,7 +8,9 @@
 
 ## Most stars gained
 
-Net stars gained after accounting for stars removed. The leading repository is [mattpocock/skills](https://github.com/mattpocock/skills) with **+24,900** over 30 days.
+**3 of the 20** biggest gainers rank outside the top 50 by total stars.
+
+The leading repository by net stars gained is [mattpocock/skills](https://github.com/mattpocock/skills) with **+24,900** over 30 days.
 
 | # | Repository | Stars | Net change | Growth | Global rank |
 |---:|:---|---:|---:|---:|---:|

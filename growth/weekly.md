@@ -8,7 +8,9 @@
 
 ## Most stars gained
 
-Net stars gained after accounting for stars removed. The leading repository is [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) with **+8,626** over 7 days.
+**8 of the 20** biggest gainers rank outside the top 50 by total stars.
+
+The leading repository by net stars gained is [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) with **+8,626** over 7 days.
 
 | # | Repository | Stars | Net change | Growth | Global rank |
 |---:|:---|---:|---:|---:|---:|

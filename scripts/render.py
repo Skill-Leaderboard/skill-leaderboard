@@ -79,6 +79,11 @@ def movement(rows, days):
     )
 
 
+def outside_top_50(ranked):
+    """Use the same order and cutoff readers can check in the growth table."""
+    return sum(r["rank"] > 50 for r in ranked[:20])
+
+
 def growth(rows, days, edition):
     key = f"stars{days}d"
     rate = f"delta{days}dPct"
@@ -87,6 +92,12 @@ def growth(rows, days, edition):
         "[Monthly growth](monthly.md)" if days == 7 else "[Weekly growth](weekly.md)"
     )
     ranked = movement(rows, days)
+    comparison = ""
+    if len(ranked) >= 20 and len(rows) > 50 and ranked[19][key] > 0:
+        comparison = (
+            f"**{outside_top_50(ranked)} of the 20** biggest gainers "
+            "rank outside the top 50 by total stars.\n\n"
+        )
     check(ranked, "No measured growth data")
     relative = sorted(
         (r for r in ranked if r[rate] is not None), key=lambda r: (-r[rate], r["rank"])
@@ -113,7 +124,7 @@ def growth(rows, days, edition):
 
 ## Most stars gained
 
-Net stars gained after accounting for stars removed. The leading repository is {github(ranked[0])} with **{signed(ranked[0][key])}** over {days} days.
+{comparison}The leading repository by net stars gained is {github(ranked[0])} with **{signed(ranked[0][key])}** over {days} days.
 
 {table(ranked)}
 
@@ -378,7 +389,8 @@ def home(rows, total, edition, groups, audience, agents):
         )
         for i in [0, 5]
     ]
-    rising = [r for r in movement(rows, 7) if r["rank"] > 50 and r["stars7d"] > 0][:3]
+    weekly = movement(rows, 7)
+    rising = [r for r in weekly if r["rank"] > 50 and r["stars7d"] > 0][:3]
     spotlight = ""
     if rising:
         picks = "\n".join(
@@ -386,11 +398,18 @@ def home(rows, total, edition, groups, audience, agents):
             f"({signed(r['stars7d'])} stars) · {clean(r['tagline'])}"
             for r in rising
         )
+        intro = "Largest seven-day star gains among repositories ranked 51 and beyond."
+        outsiders = outside_top_50(weekly)
+        if len(weekly) >= 20 and weekly[19]["stars7d"] > 0 and outsiders >= 3:
+            intro = (
+                f"**{outsiders} of the 20** biggest seven-day gainers "
+                "rank outside the top 50 by total stars. Here are the leaders from that group."
+            )
         spotlight = f"""## Gaining stars outside the top 50
 
-{picks}
+{intro}
 
-These are the largest seven-day gains among repositories ranked 51 and beyond by total stars. Stars measure interest in the whole repository.
+{picks}
 
 [Compare weekly gains](growth/weekly.md) · [See percentage growth]({BASE}/trending) · [Browse new repositories]({BASE}/new)
 

@@ -127,6 +127,20 @@ class RankingTests(unittest.TestCase):
         self.assertLess(spotlight.index("item54"), spotlight.index("item56"))
         self.assertNotIn("@someone", spotlight)
 
+    def test_growth_comparison_matches_visible_twenty(self):
+        for rank in range(2, 54):
+            self.catalog["catalog"].append(
+                dict(self.repo, repo=f"Owner/item{rank}", rank=rank,
+                     stars7d=rank, stars30d=100-rank)
+            )
+        pages = self.pages()
+        for page in ["README.md", "growth/weekly.md"]:
+            self.assertIn("**3 of the 20**", pages[page])
+        self.assertIn("**0 of the 20**", pages["growth/monthly.md"])
+        for row in self.catalog["catalog"][:40]:
+            row["stars7d"] = None
+        self.assertNotIn("of the 20", self.pages()["README.md"])
+
     def test_version_change_during_fetch(self):
         def respond(path):
             if path == "/api/health":

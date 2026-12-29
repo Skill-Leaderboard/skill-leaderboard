@@ -10,11 +10,11 @@ Find AI agent skills for Claude Code, Codex, GitHub Copilot and more. Read the o
 
 ## Gaining stars outside the top 50
 
+**8 of the 20** biggest seven-day gainers rank outside the top 50 by total stars. Here are the leaders from that group.
+
 - **[Leonxlnx/cinetic](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic)** (+5,669 stars) · Create cinematic product launches and update videos.
 - **[0x0funky/agent-sprite-forge](https://www.skillleaderboard.com/skill/0x0funky-agent-sprite-forge)** (+5,155 stars) · Turn character images into animated game sprites.
 - **[PopostAI/popost](https://www.skillleaderboard.com/skill/PopostAI-popost)** (+4,278 stars) · Remake videos and create editable social image posts.
-
-These are the largest seven-day gains among repositories ranked 51 and beyond by total stars. Stars measure interest in the whole repository.
 
 [Compare weekly gains](growth/weekly.md) · [See percentage growth](https://www.skillleaderboard.com/trending) · [Browse new repositories](https://www.skillleaderboard.com/new)
 
