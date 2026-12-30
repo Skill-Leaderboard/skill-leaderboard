@@ -2,27 +2,27 @@
 
 # Sales skill repositories
 
-**December 29, 2026** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/sales)
+**December 30, 2026** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/sales)
 
 Includes primary and secondary Sales tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,446 | +380 | +1,888 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
-| [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | Automate app integrations and productivity workflows in Codex. | 17,700 | +50 | +237 | [#72](https://www.skillleaderboard.com/skill/composio-community-awesome-codex-skills) |
-| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Plan Instagram content and draft Reels, captions, and carousels. | 14,784 | +736 | +4,531 | [#82](https://www.skillleaderboard.com/skill/Jakeschincariol-instagram-agent-skill) |
-| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | Improve website visibility in AI search engines. | 12,581 | +145 | +666 | [#96](https://www.skillleaderboard.com/skill/zubair-trabzada-geo-seo-claude) |
-| [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | Research social content, audiences, and competitors. | 10,345 | +388 | +2,083 | [#120](https://www.skillleaderboard.com/skill/ScrapeCreators-social-media-research-skills) |
-| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,509 | +36 | +62 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |
-| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Run marketing, content, and sales workflows. | 4,040 | +56 | +150 | [#238](https://www.skillleaderboard.com/skill/ericosiu-ai-marketing-skills) |
-| [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | Research YouTube niches and plan channel content. | 1,864 | +145 | +1,484 | [#414](https://www.skillleaderboard.com/skill/TubeLabHQ-youtube-research-skills) |
-| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,677 | +14 | +83 | [#447](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
-| [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills) | Plan products, improve growth, and lead teams. | 1,664 | +13 | +160 | [#448](https://www.skillleaderboard.com/skill/RefoundAI-lenny-skills) |
-| [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) | Capture knowledge and coordinate work through Obsidian. | 1,628 | +22 | +92 | [#454](https://www.skillleaderboard.com/skill/huytieu-COG-second-brain) |
-| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,504 | +26 | +115 | [#474](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
-| [gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) | Research markets and produce brand growth campaigns. | 1,433 | +10 | +91 | [#495](https://www.skillleaderboard.com/skill/gooseworks-ai-goose-skills) |
-| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,182 | +7 | +29 | [#585](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
-| [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | Negotiate vehicle purchases through competing dealer email quotes. | 958 | +73 | +958 | [#632](https://www.skillleaderboard.com/skill/IdentityCop-car-negotiation-skill) |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,502 | +381 | +1,822 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
+| [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | Automate app integrations and productivity workflows in Codex. | 17,710 | +56 | +236 | [#72](https://www.skillleaderboard.com/skill/composio-community-awesome-codex-skills) |
+| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Plan Instagram content and draft Reels, captions, and carousels. | 14,880 | +741 | +4,335 | [#82](https://www.skillleaderboard.com/skill/Jakeschincariol-instagram-agent-skill) |
+| [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | Improve website visibility in AI search engines. | 12,604 | +152 | +584 | [#97](https://www.skillleaderboard.com/skill/zubair-trabzada-geo-seo-claude) |
+| [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | Research social content, audiences, and competitors. | 10,423 | +408 | +2,062 | [#119](https://www.skillleaderboard.com/skill/ScrapeCreators-social-media-research-skills) |
+| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,511 | +34 | +64 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Run marketing, content, and sales workflows. | 4,053 | +67 | +159 | [#238](https://www.skillleaderboard.com/skill/ericosiu-ai-marketing-skills) |
+| [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | Research YouTube niches and plan channel content. | 1,873 | +139 | +1,460 | [#415](https://www.skillleaderboard.com/skill/TubeLabHQ-youtube-research-skills) |
+| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,680 | +15 | +77 | [#448](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
+| [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills) | Plan products, improve growth, and lead teams. | 1,667 | +14 | +161 | [#450](https://www.skillleaderboard.com/skill/RefoundAI-lenny-skills) |
+| [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) | Capture knowledge and coordinate work through Obsidian. | 1,631 | +21 | +81 | [#455](https://www.skillleaderboard.com/skill/huytieu-COG-second-brain) |
+| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,506 | +23 | +102 | [#475](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
+| [gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) | Research markets and produce brand growth campaigns. | 1,433 | +10 | +76 | [#496](https://www.skillleaderboard.com/skill/gooseworks-ai-goose-skills) |
+| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,181 | +5 | +26 | [#585](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
+| [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | Negotiate car prices using competing dealer quotes. | 970 | +81 | +970 | [#629](https://www.skillleaderboard.com/skill/IdentityCop-car-negotiation-skill) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

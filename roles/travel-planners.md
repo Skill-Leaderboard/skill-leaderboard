@@ -2,19 +2,19 @@
 
 # Agent skill repositories for Travel Planners
 
-**December 29, 2026** · 7 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/travel-planners)
+**December 30, 2026** · 7 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/travel-planners)
 
 Compare routes, plan itineraries and organize bookings. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 55,879 | +1,856 | +5,344 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
-| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,781 | +31 | +218 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
-| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,293 | +17 | +64 | [#366](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
-| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,751 | +35 | +135 | [#430](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
-| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Search travel options and booking links through Fliggy. | 1,322 | +4 | +25 | [#530](https://www.skillleaderboard.com/skill/alibaba-flyai-flyai-skill) |
-| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | Build a day-by-day itinerary and map-based travel journal. | 1,218 | +3 | +27 | [#573](https://www.skillleaderboard.com/skill/JourniOne-ai-JourniOne-Planning-Skills) |
-| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | Find flights and hotels using points and miles. | 1,150 | +21 | +84 | [#599](https://www.skillleaderboard.com/skill/borski-travel-hacking-toolkit) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 55,963 | +1,437 | +5,375 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
+| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,787 | +32 | +205 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
+| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,294 | +14 | +62 | [#367](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,761 | +42 | +140 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Search travel options and booking links through Fliggy. | 1,322 | +4 | +22 | [#531](https://www.skillleaderboard.com/skill/alibaba-flyai-flyai-skill) |
+| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | Build a day-by-day itinerary and map-based travel journal. | 1,218 | +2 | +26 | [#574](https://www.skillleaderboard.com/skill/JourniOne-ai-JourniOne-Planning-Skills) |
+| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | Find flights and hotels using points and miles. | 1,152 | +21 | +79 | [#598](https://www.skillleaderboard.com/skill/borski-travel-hacking-toolkit) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

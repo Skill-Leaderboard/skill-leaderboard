@@ -2,28 +2,30 @@
 
 # Agent skill repositories for Code Reviewers & Maintainers
 
-**December 29, 2026** · 16 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/code-reviewers-and-maintainers)
+**December 30, 2026** · 18 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/code-reviewers-and-maintainers)
 
 Review pull requests, triage issues and check proposed fixes. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 360,089 | +4,962 | +24,900 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Visualize system architecture and technical workflows. | 115,230 | +2,008 | +13,886 | [#14](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Explore codebases and knowledge through interactive graphs. | 98,186 | +837 | +3,317 | [#15](https://www.skillleaderboard.com/skill/KnowifyLab-Understand-Anything) |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,539 | +192 | +875 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Remove generic patterns from interfaces, prose, and code. | 12,037 | +290 | +1,658 | [#105](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) |
-| [tw93/Waza](https://github.com/tw93/Waza) | Plan, design, debug, and review software changes. | 7,785 | +27 | +119 | [#150](https://www.skillleaderboard.com/skill/tw93-Waza) |
-| [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | Plan, implement, and verify software changes. | 5,929 | +144 | +931 | [#186](https://www.skillleaderboard.com/skill/michael-denyer-pstack-claude) |
-| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | Build interactive, narrated visual explanations. | 3,323 | +769 | +3,142 | [#285](https://www.skillleaderboard.com/skill/Aaryan1524-Visualize) |
-| [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) | Delegate coding tasks across agents and review results. | 2,969 | +46 | +294 | [#305](https://www.skillleaderboard.com/skill/amElnagdy-delegate-skills) |
-| [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) | Write safe Swift concurrency and migrate asynchronous code. | 1,747 | +2 | +8 | [#431](https://www.skillleaderboard.com/skill/AvdLee-Swift-Concurrency-Agent-Skill) |
-| [LilMGenius/paperthin](https://github.com/LilMGenius/paperthin) | Design self-improving agent workflows with reusable patterns. | 1,517 | +9 | +37 | [#473](https://www.skillleaderboard.com/skill/LilMGenius-paperthin) |
-| [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) | Find and repair errors in existing Godot code. | 1,350 | 0 | +1,350 | [#517](https://www.skillleaderboard.com/skill/DeadInternetStudios-unslop-godot) |
-| [Bhanunamikaze/Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) | Audit SEO and prioritize evidence-based improvements. | 1,206 | +35 | +105 | [#575](https://www.skillleaderboard.com/skill/Bhanunamikaze-Agentic-SEO-Skill) |
-| [openclaw/agent-skills](https://github.com/openclaw/agent-skills) | Coordinate coding-agent handoffs, reviews, and remote validation. | 1,143 | +1 | +14 | [#602](https://www.skillleaderboard.com/skill/openclaw-agent-skills) |
-| [leonardomso/rust-skills](https://github.com/leonardomso/rust-skills) | Write and review idiomatic, efficient Rust code. | 905 | +25 | +131 | [#649](https://www.skillleaderboard.com/skill/leonardomso-rust-skills) |
-| [blader/napkin](https://github.com/blader/napkin) | Remember agent mistakes and corrections across coding sessions. | 897 | +21 | +183 | [#654](https://www.skillleaderboard.com/skill/blader-napkin) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 361,735 | +5,869 | +25,694 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Visualize system architecture and technical workflows. | 115,699 | +2,138 | +14,057 | [#14](https://www.skillleaderboard.com/skill/tt-a1i-archify) |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Explore codebases and knowledge through interactive graphs. | 98,337 | +895 | +3,365 | [#15](https://www.skillleaderboard.com/skill/KnowifyLab-Understand-Anything) |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,559 | +181 | +874 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Remove generic patterns from interfaces, prose, and code. | 12,085 | +291 | +1,611 | [#105](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) |
+| [tw93/Waza](https://github.com/tw93/Waza) | Plan, design, debug, and review software changes. | 7,798 | +37 | +128 | [#151](https://www.skillleaderboard.com/skill/tw93-Waza) |
+| [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | Plan, implement, and verify software changes. | 5,953 | +141 | +917 | [#185](https://www.skillleaderboard.com/skill/michael-denyer-pstack-claude) |
+| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | Build interactive, narrated visual explanations. | 3,385 | +770 | +3,193 | [#280](https://www.skillleaderboard.com/skill/Aaryan1524-Visualize) |
+| [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) | Delegate coding tasks across agents and review results. | 2,982 | +53 | +303 | [#304](https://www.skillleaderboard.com/skill/amElnagdy-delegate-skills) |
+| [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) | Write safe Swift concurrency and migrate asynchronous code. | 1,747 | +1 | +7 | [#432](https://www.skillleaderboard.com/skill/AvdLee-Swift-Concurrency-Agent-Skill) |
+| [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) | Automate development, research, and content workflows. | 1,585 | +6 | +31 | [#461](https://www.skillleaderboard.com/skill/daymade-claude-code-skills) |
+| [LilMGenius/paperthin](https://github.com/LilMGenius/paperthin) | Design self-improving agent workflows with reusable patterns. | 1,519 | +11 | +34 | [#474](https://www.skillleaderboard.com/skill/LilMGenius-paperthin) |
+| [fossasia/arnstack](https://github.com/fossasia/arnstack) | Plan, implement, and review software changes. | 1,505 | +10 | +19 | [#477](https://www.skillleaderboard.com/skill/fossasia-arnstack) |
+| [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) | Find and repair errors in existing Godot code. | 1,351 | +1 | +1,351 | [#517](https://www.skillleaderboard.com/skill/DeadInternetStudios-unslop-godot) |
+| [Bhanunamikaze/Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) | Audit SEO and prioritize evidence-based improvements. | 1,209 | +21 | +107 | [#578](https://www.skillleaderboard.com/skill/Bhanunamikaze-Agentic-SEO-Skill) |
+| [openclaw/agent-skills](https://github.com/openclaw/agent-skills) | Coordinate coding agents, reviews, and remote checks. | 1,143 | +2 | +14 | [#602](https://www.skillleaderboard.com/skill/openclaw-agent-skills) |
+| [leonardomso/rust-skills](https://github.com/leonardomso/rust-skills) | Write and review idiomatic, efficient Rust code. | 906 | +24 | +125 | [#651](https://www.skillleaderboard.com/skill/leonardomso-rust-skills) |
+| [blader/napkin](https://github.com/blader/napkin) | Track coding mistakes and fixes across sessions. | 900 | +19 | +176 | [#653](https://www.skillleaderboard.com/skill/blader-napkin) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

@@ -2,7 +2,7 @@
 
 # Agent skills by task and category
 
-**December 29, 2026**
+**December 30, 2026**
 
 ## Individual skills by task
 

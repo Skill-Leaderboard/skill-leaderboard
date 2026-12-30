@@ -2,7 +2,7 @@
 
 # Best AI agent skills for SEO
 
-**December 29, 2026** · 10 matches from 46,804 indexed skill files
+**December 30, 2026** · 10 matches from 47,344 indexed skill files
 
 Audit a site, research search terms and check technical SEO or structured data. [Explore the SEO and AI search leaderboard](https://www.skillleaderboard.com/best/seo).
 
@@ -31,16 +31,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| seo | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,212 | +657 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
-| programmatic-seo | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 69,274 | +1,531 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
-| ai-seo | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,293 | +17 | [#366](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| seo-keyword | Claude, Codex, Pi | 1,229 | +27 | [#565](https://www.skillleaderboard.com/skill/rampstackco-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/rampstackco-claude-skills#setup-heading) |
-| seo-audit | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 69,274 | +1,531 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
-| seo-shopify | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,212 | +657 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
-| seo-local | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,212 | +657 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
-| seo-technical | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,212 | +657 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
-| search-console | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | 4,461 | +31 | [#221](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | [Guide](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin#setup-heading) |
-| blitz-seo | Claude, Codex, Grok Build [+5](https://www.skillleaderboard.com/skill/Illyism-seo-skills) | 2,729 | +65 | [#321](https://www.skillleaderboard.com/skill/Illyism-seo-skills) | [Guide](https://www.skillleaderboard.com/skill/Illyism-seo-skills#setup-heading) |
+| seo | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,305 | +640 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
+| programmatic-seo | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 69,608 | +1,661 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
+| ai-seo | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,294 | +14 | [#367](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| seo-keyword | Claude, Codex, Pi | 1,231 | +24 | [#569](https://www.skillleaderboard.com/skill/rampstackco-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/rampstackco-claude-skills#setup-heading) |
+| seo-audit | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 69,608 | +1,661 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
+| seo-shopify | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,305 | +640 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
+| seo-local | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,305 | +640 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
+| seo-technical | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | 37,305 | +640 | [#39](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo) | [Guide](https://www.skillleaderboard.com/skill/AgriciDaniel-claude-seo#setup-heading) |
+| search-console | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | 4,462 | +28 | [#223](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | [Guide](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin#setup-heading) |
+| blitz-seo | Claude, Codex, Grok Build [+5](https://www.skillleaderboard.com/skill/Illyism-seo-skills) | 2,742 | +62 | [#321](https://www.skillleaderboard.com/skill/Illyism-seo-skills) | [Guide](https://www.skillleaderboard.com/skill/Illyism-seo-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 
