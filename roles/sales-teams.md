@@ -2,24 +2,23 @@
 
 # Agent skill repositories for Sales Teams
 
-**December 30, 2026** · 12 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/sales-teams)
+**December 31, 2026** · 11 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/sales-teams)
 
 Research prospects, prepare for calls and draft follow-up messages. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,502 | +381 | +1,822 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create animated HTML presentations for the browser. | 35,307 | +297 | +2,032 | [#42](https://www.skillleaderboard.com/skill/zarazhangrui-frontend-slides) |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,777 | +207 | +1,093 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
-| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,152 | +122 | +745 | [#104](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
-| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Run marketing, content, and sales workflows. | 4,053 | +67 | +159 | [#238](https://www.skillleaderboard.com/skill/ericosiu-ai-marketing-skills) |
-| [cbrock84/headcount](https://github.com/cbrock84/headcount) | Plan portfolio strategy and allocate capital. | 2,669 | +18 | +86 | [#328](https://www.skillleaderboard.com/skill/cbrock84-headcount) |
-| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,761 | +42 | +140 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
-| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,680 | +15 | +77 | [#448](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
-| [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | Turn an authorized slide reference into a new image-led deck. | 1,576 | +14 | +74 | [#462](https://www.skillleaderboard.com/skill/JuneYaooo-gpt-image2-ppt-skills) |
-| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,506 | +23 | +102 | [#475](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
-| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,446 | +41 | +202 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
-| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,181 | +5 | +26 | [#585](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Automate business workflows across connected apps. | 82,564 | +398 | +1,800 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create animated HTML presentations for the browser. | 35,349 | +291 | +1,977 | [#42](https://www.skillleaderboard.com/skill/zarazhangrui-frontend-slides) |
+| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,172 | +118 | +736 | [#105](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
+| [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Run marketing, content, and sales workflows. | 4,061 | +68 | +162 | [#238](https://www.skillleaderboard.com/skill/ericosiu-ai-marketing-skills) |
+| [cbrock84/headcount](https://github.com/cbrock84/headcount) | Plan portfolio strategy and allocate capital. | 2,671 | +19 | +88 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,768 | +45 | +142 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
+| [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | Research prospects, qualify leads, and prepare sales outreach. | 1,687 | +20 | +81 | [#448](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-sales-team-claude) |
+| [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | Turn an authorized slide reference into a new image-led deck. | 1,578 | +15 | +73 | [#464](https://www.skillleaderboard.com/skill/JuneYaooo-gpt-image2-ppt-skills) |
+| [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) | Find potential customers from public demand signals. | 1,508 | +20 | +98 | [#477](https://www.skillleaderboard.com/skill/Kappaemme-git-codex-first-customer-finder-skill) |
+| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,453 | +38 | +204 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
+| [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | Validate business ideas and automate growth operations. | 1,183 | +6 | +27 | [#587](https://www.skillleaderboard.com/skill/iamzifei-show-me-the-money) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

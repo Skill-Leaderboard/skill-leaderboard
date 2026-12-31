@@ -2,46 +2,46 @@
 
 # Agent skills by role
 
-**December 30, 2026**
+**December 31, 2026**
 
 Choose a role to compare repositories by stars and growth. Repositories can serve several audiences.
 
 | Browse | Repositories | Live rankings |
 |:---|---:|:---|
-| [AI &amp; Agent Builders](ai-agent-builders.md) | 111 | [Open](https://www.skillleaderboard.com/role/ai-agent-builders) |
-| [AI Power Users](ai-power-users.md) | 29 | [Open](https://www.skillleaderboard.com/role/ai-power-users) |
-| [Backend Developers](backend-developers.md) | 39 | [Open](https://www.skillleaderboard.com/role/backend-developers) |
-| [Business Analysts &amp; Consultants](business-analysts-and-consultants.md) | 17 | [Open](https://www.skillleaderboard.com/role/business-analysts-and-consultants) |
-| [Code Reviewers &amp; Maintainers](code-reviewers-and-maintainers.md) | 18 | [Open](https://www.skillleaderboard.com/role/code-reviewers-and-maintainers) |
-| [Creative Professionals](creative-professionals.md) | 193 | [Open](https://www.skillleaderboard.com/role/creative-professionals) |
-| [Data Analysts](data-analysts.md) | 37 | [Open](https://www.skillleaderboard.com/role/data-analysts) |
-| [Designers](designers.md) | 84 | [Open](https://www.skillleaderboard.com/role/designers) |
-| [Educators &amp; Learners](educators-and-learners.md) | 57 | [Open](https://www.skillleaderboard.com/role/educators-and-learners) |
-| [Engineering Leads](engineering-leads.md) | 79 | [Open](https://www.skillleaderboard.com/role/engineering-leads) |
-| [Finance Professionals](finance-professionals.md) | 25 | [Open](https://www.skillleaderboard.com/role/finance-professionals) |
-| [Founders &amp; Operators](founders-and-operators.md) | 33 | [Open](https://www.skillleaderboard.com/role/founders-and-operators) |
-| [Frontend Developers](frontend-developers.md) | 63 | [Open](https://www.skillleaderboard.com/role/frontend-developers) |
-| [Game Developers](game-developers.md) | 16 | [Open](https://www.skillleaderboard.com/role/game-developers) |
-| [Hardware Engineers](hardware-engineers.md) | 10 | [Open](https://www.skillleaderboard.com/role/hardware-engineers) |
-| [IT &amp; Platform Professionals](it-platform-professionals.md) | 88 | [Open](https://www.skillleaderboard.com/role/it-platform-professionals) |
+| [AI &amp; Agent Builders](ai-agent-builders.md) | 109 | [Open](https://www.skillleaderboard.com/role/ai-agent-builders) |
+| [AI Power Users](ai-power-users.md) | 28 | [Open](https://www.skillleaderboard.com/role/ai-power-users) |
+| [Backend Developers](backend-developers.md) | 34 | [Open](https://www.skillleaderboard.com/role/backend-developers) |
+| [Business Analysts &amp; Consultants](business-analysts-and-consultants.md) | 16 | [Open](https://www.skillleaderboard.com/role/business-analysts-and-consultants) |
+| [Code Reviewers &amp; Maintainers](code-reviewers-and-maintainers.md) | 12 | [Open](https://www.skillleaderboard.com/role/code-reviewers-and-maintainers) |
+| [Creative Professionals](creative-professionals.md) | 177 | [Open](https://www.skillleaderboard.com/role/creative-professionals) |
+| [Data Analysts](data-analysts.md) | 34 | [Open](https://www.skillleaderboard.com/role/data-analysts) |
+| [Designers](designers.md) | 75 | [Open](https://www.skillleaderboard.com/role/designers) |
+| [Educators &amp; Learners](educators-and-learners.md) | 56 | [Open](https://www.skillleaderboard.com/role/educators-and-learners) |
+| [Engineering Leads](engineering-leads.md) | 75 | [Open](https://www.skillleaderboard.com/role/engineering-leads) |
+| [Finance Professionals](finance-professionals.md) | 22 | [Open](https://www.skillleaderboard.com/role/finance-professionals) |
+| [Founders &amp; Operators](founders-and-operators.md) | 31 | [Open](https://www.skillleaderboard.com/role/founders-and-operators) |
+| [Frontend Developers](frontend-developers.md) | 60 | [Open](https://www.skillleaderboard.com/role/frontend-developers) |
+| [Game Developers](game-developers.md) | 15 | [Open](https://www.skillleaderboard.com/role/game-developers) |
+| [Hardware Engineers](hardware-engineers.md) | 9 | [Open](https://www.skillleaderboard.com/role/hardware-engineers) |
+| [IT &amp; Platform Professionals](it-platform-professionals.md) | 82 | [Open](https://www.skillleaderboard.com/role/it-platform-professionals) |
 | [Job Seekers](job-seekers.md) | 13 | [Open](https://www.skillleaderboard.com/role/job-seekers) |
-| [Knowledge Managers](knowledge-managers.md) | 35 | [Open](https://www.skillleaderboard.com/role/knowledge-managers) |
+| [Knowledge Managers](knowledge-managers.md) | 32 | [Open](https://www.skillleaderboard.com/role/knowledge-managers) |
 | [Legal &amp; Compliance Teams](legal-and-compliance.md) | 10 | [Open](https://www.skillleaderboard.com/role/legal-and-compliance) |
-| [ML Engineers](ml-engineers.md) | 18 | [Open](https://www.skillleaderboard.com/role/ml-engineers) |
-| [Marketers](marketers.md) | 104 | [Open](https://www.skillleaderboard.com/role/marketers) |
-| [Mobile Developers](mobile-developers.md) | 26 | [Open](https://www.skillleaderboard.com/role/mobile-developers) |
-| [Operations Managers](operations-managers.md) | 22 | [Open](https://www.skillleaderboard.com/role/operations-managers) |
-| [Product Managers](product-managers.md) | 30 | [Open](https://www.skillleaderboard.com/role/product-managers) |
-| [QA Engineers](qa-engineers.md) | 49 | [Open](https://www.skillleaderboard.com/role/qa-engineers) |
-| [Release Engineers &amp; Managers](release-engineers-and-managers.md) | 21 | [Open](https://www.skillleaderboard.com/role/release-engineers-and-managers) |
-| [Researchers](researchers.md) | 84 | [Open](https://www.skillleaderboard.com/role/researchers) |
-| [Sales Teams](sales-teams.md) | 12 | [Open](https://www.skillleaderboard.com/role/sales-teams) |
+| [ML Engineers](ml-engineers.md) | 16 | [Open](https://www.skillleaderboard.com/role/ml-engineers) |
+| [Marketers](marketers.md) | 98 | [Open](https://www.skillleaderboard.com/role/marketers) |
+| [Mobile Developers](mobile-developers.md) | 25 | [Open](https://www.skillleaderboard.com/role/mobile-developers) |
+| [Operations Managers](operations-managers.md) | 21 | [Open](https://www.skillleaderboard.com/role/operations-managers) |
+| [Product Managers](product-managers.md) | 28 | [Open](https://www.skillleaderboard.com/role/product-managers) |
+| [QA Engineers](qa-engineers.md) | 42 | [Open](https://www.skillleaderboard.com/role/qa-engineers) |
+| [Release Engineers &amp; Managers](release-engineers-and-managers.md) | 20 | [Open](https://www.skillleaderboard.com/role/release-engineers-and-managers) |
+| [Researchers](researchers.md) | 78 | [Open](https://www.skillleaderboard.com/role/researchers) |
+| [Sales Teams](sales-teams.md) | 11 | [Open](https://www.skillleaderboard.com/role/sales-teams) |
 | [Security Professionals](security-professionals.md) | 27 | [Open](https://www.skillleaderboard.com/role/security-professionals) |
 | [Shoppers](shoppers.md) | 6 | [Open](https://www.skillleaderboard.com/role/shoppers) |
-| [Skill Authors](skill-authors.md) | 19 | [Open](https://www.skillleaderboard.com/role/skill-authors) |
-| [Software Developers](software-developers.md) | 79 | [Open](https://www.skillleaderboard.com/role/software-developers) |
+| [Skill Authors](skill-authors.md) | 18 | [Open](https://www.skillleaderboard.com/role/skill-authors) |
+| [Software Developers](software-developers.md) | 75 | [Open](https://www.skillleaderboard.com/role/software-developers) |
 | [Travel Planners](travel-planners.md) | 7 | [Open](https://www.skillleaderboard.com/role/travel-planners) |
-| [Writers](writers.md) | 170 | [Open](https://www.skillleaderboard.com/role/writers) |
+| [Writers](writers.md) | 169 | [Open](https://www.skillleaderboard.com/role/writers) |
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

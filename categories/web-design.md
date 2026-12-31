@@ -2,7 +2,7 @@
 
 # Best AI agent skills for web design
 
-**December 30, 2026** · 10 matches from 47,344 indexed skill files
+**December 31, 2026** · 10 matches from 47,703 indexed skill files
 
 Design a landing page, choose a visual system and review layouts for accessibility. [Explore the Frontend design leaderboard](https://www.skillleaderboard.com/best/frontend-design).
 
@@ -31,20 +31,20 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| web-design | Claude | 854 | +5 | [#666](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design) | [Guide](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design#setup-heading) |
-| design-system | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,669 | +18 | [#328](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
-| frontend-design | Claude | 213,662 | +2,528 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) | [Guide](https://www.skillleaderboard.com/skill/anthropics-skills#setup-heading) |
-| web-design-guidelines | Claude, Codex | 36,544 | +279 | [#40](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills#setup-heading) |
-| modern-web-design | Claude, Factory Droid | 1,605 | +27 | [#459](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills) | [Guide](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills#setup-heading) |
-| landing-page-design | Claude, Codex, Grok Build | 18,070 | +187 | [#71](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills) | [Guide](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills#setup-heading) |
-| gemini-frontend-design | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/google-gemini-demolab) | 12,008 | +3,651 | [#107](https://www.skillleaderboard.com/skill/google-gemini-demolab) | [Guide](https://www.skillleaderboard.com/skill/google-gemini-demolab#setup-heading) |
-| web-design-reviewer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,559 | +181 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
-| ui-design-system | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,777 | +207 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
-| frontend-design-review | Claude, Grok Build, Gemini CLI [+2](https://www.skillleaderboard.com/skill/microsoft-skills) | 3,395 | +25 | [#278](https://www.skillleaderboard.com/skill/microsoft-skills) | [Guide](https://www.skillleaderboard.com/skill/microsoft-skills#setup-heading) |
+| web-design | Claude | 855 | +4 | [#667](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design) | [Guide](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design#setup-heading) |
+| design-system | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,671 | +19 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
+| frontend-design | Claude | 213,934 | +2,399 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) | [Guide](https://www.skillleaderboard.com/skill/anthropics-skills#setup-heading) |
+| web-design-guidelines | Claude, Codex | 36,584 | +268 | [#40](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills#setup-heading) |
+| modern-web-design | Claude, Factory Droid | 1,615 | +35 | [#461](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills) | [Guide](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills#setup-heading) |
+| landing-page-design | Claude, Codex, Grok Build | 18,104 | +195 | [#71](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills) | [Guide](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills#setup-heading) |
+| gemini-frontend-design | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/google-gemini-demolab) | 12,208 | +3,245 | [#103](https://www.skillleaderboard.com/skill/google-gemini-demolab) | [Guide](https://www.skillleaderboard.com/skill/google-gemini-demolab#setup-heading) |
+| web-design-reviewer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,588 | +189 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
+| ui-design-system | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,814 | +213 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
+| frontend-design-review | Claude, Grok Build, Gemini CLI [+2](https://www.skillleaderboard.com/skill/microsoft-skills) | 3,399 | +30 | [#279](https://www.skillleaderboard.com/skill/microsoft-skills) | [Guide](https://www.skillleaderboard.com/skill/microsoft-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 
-[All 134 Design repositories](design.md)
+[All 133 Design repositories](design.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

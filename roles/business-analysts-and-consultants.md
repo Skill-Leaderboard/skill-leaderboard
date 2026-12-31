@@ -2,29 +2,28 @@
 
 # Agent skill repositories for Business Analysts & Consultants
 
-**December 30, 2026** · 17 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/business-analysts-and-consultants)
+**December 31, 2026** · 16 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/business-analysts-and-consultants)
 
 Map processes, analyze markets and prepare client recommendations. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,777 | +207 | +1,093 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
-| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,152 | +122 | +745 | [#104](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Turn system specs into draw.io architecture diagrams. | 11,538 | +81 | +483 | [#112](https://www.skillleaderboard.com/skill/Agents365-ai-drawio-skill) |
-| [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | Turn readings and ideas into structured notes. | 7,964 | +30 | +135 | [#147](https://www.skillleaderboard.com/skill/lijigang-ljg-skills) |
-| [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) | Turn data into interactive HTML charts. | 7,292 | +49 | +249 | [#156](https://www.skillleaderboard.com/skill/larashero3-dotcom-lieflat-charts) |
-| [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | Create office documents, analyze data, and produce multimedia. | 6,169 | +38 | +47 | [#183](https://www.skillleaderboard.com/skill/OpenSenseNova-SenseNova-Skills) |
-| [HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill) | Investigate evidence and turn competing viewpoints into a plan. | 4,021 | +18 | +74 | [#239](https://www.skillleaderboard.com/skill/HughYau-qiushi-skill) |
-| [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | Build a consulting deck with traceable numbers | 2,570 | +433 | +2,563 | [#335](https://www.skillleaderboard.com/skill/brianlee0113-hire-your-mck) |
-| [alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) | Edit articles, outline videos, and produce visual assets. | 2,500 | +24 | +136 | [#342](https://www.skillleaderboard.com/skill/alchaincyf-huashu-skills) |
-| [coji/natural-japanese](https://github.com/coji/natural-japanese) | Write and revise clearer workplace Japanese. | 2,157 | +10 | +64 | [#381](https://www.skillleaderboard.com/skill/coji-natural-japanese) |
-| [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill) | Build and check consulting decks from source-backed briefs. | 1,727 | +8 | +47 | [#439](https://www.skillleaderboard.com/skill/carnot-tech-jinba-consulting-pptx-skill) |
-| [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) | Capture knowledge and coordinate work through Obsidian. | 1,631 | +21 | +81 | [#455](https://www.skillleaderboard.com/skill/huytieu-COG-second-brain) |
-| [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Decide app paywall changes with revenue evidence. | 1,273 | +1,273 | +1,273 | [#546](https://www.skillleaderboard.com/skill/adaptyteam-paywall-expert) |
-| [NyxTides/ppt-image-first](https://github.com/NyxTides/ppt-image-first) | Plan presentations and generate image-based slide decks. | 1,260 | +2 | +13 | [#553](https://www.skillleaderboard.com/skill/NyxTides-ppt-image-first) |
-| [limingrui679-design/high-stakes-analytics-decision-lab](https://github.com/limingrui679-design/high-stakes-analytics-decision-lab) | Analyze consequential decisions with reproducible evidence. | 1,040 | +4 | +33 | [#617](https://www.skillleaderboard.com/skill/limingrui679-design-high-stakes-analytics-decision-lab) |
-| [sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills) | Research, structure, and render a presentation from a brief. | 937 | 0 | +5 | [#641](https://www.skillleaderboard.com/skill/sunbigfly-ppt-agent-skills) |
-| [zairuilab/consulting-deck](https://github.com/zairuilab/consulting-deck) | Create and audit editable strategy consulting presentations. | 40 | +1 | +6 | [#700](https://www.skillleaderboard.com/skill/zairuilab-consulting-deck) |
+| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Make editable HTML presentations and export them. | 12,172 | +118 | +736 | [#105](https://www.skillleaderboard.com/skill/chuspeeism-dashi-ppt-skill) |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Turn system specs into draw.io architecture diagrams. | 11,548 | +71 | +476 | [#112](https://www.skillleaderboard.com/skill/Agents365-ai-drawio-skill) |
+| [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | Turn readings and ideas into structured notes. | 7,966 | +28 | +127 | [#148](https://www.skillleaderboard.com/skill/lijigang-ljg-skills) |
+| [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) | Turn data into interactive HTML charts. | 7,301 | +48 | +246 | [#156](https://www.skillleaderboard.com/skill/larashero3-dotcom-lieflat-charts) |
+| [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | Create office documents, analyze data, and produce multimedia. | 6,174 | +34 | +52 | [#183](https://www.skillleaderboard.com/skill/OpenSenseNova-SenseNova-Skills) |
+| [HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill) | Investigate evidence and turn competing viewpoints into a plan. | 4,021 | +18 | +73 | [#240](https://www.skillleaderboard.com/skill/HughYau-qiushi-skill) |
+| [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | Build a consulting deck with traceable numbers | 2,643 | +474 | +2,634 | [#334](https://www.skillleaderboard.com/skill/brianlee0113-hire-your-mck) |
+| [alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) | Edit articles, outline videos, and produce visual assets. | 2,503 | +23 | +132 | [#344](https://www.skillleaderboard.com/skill/alchaincyf-huashu-skills) |
+| [coji/natural-japanese](https://github.com/coji/natural-japanese) | Write and revise clearer workplace Japanese. | 2,157 | +8 | +61 | [#385](https://www.skillleaderboard.com/skill/coji-natural-japanese) |
+| [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill) | Build and check consulting decks from source-backed briefs. | 1,726 | +4 | +43 | [#440](https://www.skillleaderboard.com/skill/carnot-tech-jinba-consulting-pptx-skill) |
+| [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) | Capture knowledge and coordinate work through Obsidian. | 1,634 | +20 | +78 | [#457](https://www.skillleaderboard.com/skill/huytieu-COG-second-brain) |
+| [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Decide app paywall changes with revenue evidence. | 1,282 | +135 | +1,282 | [#548](https://www.skillleaderboard.com/skill/adaptyteam-paywall-expert) |
+| [NyxTides/ppt-image-first](https://github.com/NyxTides/ppt-image-first) | Plan presentations and generate image-based slide decks. | 1,259 | +1 | +9 | [#557](https://www.skillleaderboard.com/skill/NyxTides-ppt-image-first) |
+| [limingrui679-design/high-stakes-analytics-decision-lab](https://github.com/limingrui679-design/high-stakes-analytics-decision-lab) | Analyze consequential decisions with reproducible evidence. | 1,040 | +1 | +33 | [#617](https://www.skillleaderboard.com/skill/limingrui679-design-high-stakes-analytics-decision-lab) |
+| [sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills) | Research, structure, and render a presentation from a brief. | 937 | 0 | +5 | [#642](https://www.skillleaderboard.com/skill/sunbigfly-ppt-agent-skills) |
+| [zairuilab/consulting-deck](https://github.com/zairuilab/consulting-deck) | Create and audit editable strategy consulting presentations. | 41 | +2 | +7 | [#700](https://www.skillleaderboard.com/skill/zairuilab-consulting-deck) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

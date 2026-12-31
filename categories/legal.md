@@ -2,22 +2,22 @@
 
 # Legal skill repositories
 
-**December 30, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/legal)
+**December 31, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/legal)
 
 Includes primary and secondary Legal tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | Turn invention notes into patent disclosure drafts. | 14,647 | +131 | +672 | [#85](https://www.skillleaderboard.com/skill/handsomestWei-patent-disclosure-skill) |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Audit mobile apps for store submission compliance. | 12,421 | +139 | +2,959 | [#100](https://www.skillleaderboard.com/skill/mjmirza-app-store-compliance) |
-| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,787 | +32 | +205 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
-| [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | Draft software copyright registration materials from project files. | 6,895 | +54 | +363 | [#166](https://www.skillleaderboard.com/skill/Fokkyp-SoftwareCopyright-Skill) |
-| [romainsimon/paperasse](https://github.com/romainsimon/paperasse) | Manage French accounting, taxes, and paperwork. | 2,689 | +14 | +48 | [#325](https://www.skillleaderboard.com/skill/romainsimon-paperasse) |
-| [cbrock84/headcount](https://github.com/cbrock84/headcount) | Plan portfolio strategy and allocate capital. | 2,669 | +18 | +86 | [#328](https://www.skillleaderboard.com/skill/cbrock84-headcount) |
-| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | Review contracts and draft legal documents. | 1,931 | +6 | +58 | [#408](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-legal-claude) |
-| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,446 | +41 | +202 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
-| [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) | Review governance, security, and compliance needs. | 1,238 | +19 | +115 | [#566](https://www.skillleaderboard.com/skill/Sushegaad-Claude-Skills-Governance-Risk-and-Compliance) |
-| [7toCR/paper2patent](https://github.com/7toCR/paper2patent) | Turn academic papers into Chinese patent application drafts. | 804 | +13 | +39 | [#679](https://www.skillleaderboard.com/skill/7toCR-paper2patent) |
+| [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | Turn invention notes into patent disclosure drafts. | 14,662 | +128 | +661 | [#86](https://www.skillleaderboard.com/skill/handsomestWei-patent-disclosure-skill) |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Audit mobile apps for store submission compliance. | 12,443 | +137 | +2,431 | [#100](https://www.skillleaderboard.com/skill/mjmirza-app-store-compliance) |
+| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,789 | +33 | +194 | [#136](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
+| [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | Draft software copyright registration materials from project files. | 6,901 | +52 | +350 | [#167](https://www.skillleaderboard.com/skill/Fokkyp-SoftwareCopyright-Skill) |
+| [romainsimon/paperasse](https://github.com/romainsimon/paperasse) | Manage French accounting, taxes, and paperwork. | 2,690 | +13 | +46 | [#327](https://www.skillleaderboard.com/skill/romainsimon-paperasse) |
+| [cbrock84/headcount](https://github.com/cbrock84/headcount) | Plan portfolio strategy and allocate capital. | 2,671 | +19 | +88 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) |
+| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | Review contracts and draft legal documents. | 1,934 | +8 | +61 | [#409](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-legal-claude) |
+| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | Plan business operations and deliver specialist work. | 1,453 | +38 | +204 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) |
+| [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) | Review governance, security, and compliance needs. | 1,243 | +22 | +117 | [#567](https://www.skillleaderboard.com/skill/Sushegaad-Claude-Skills-Governance-Risk-and-Compliance) |
+| [7toCR/paper2patent](https://github.com/7toCR/paper2patent) | Turn academic papers into Chinese patent application drafts. | 806 | +14 | +39 | [#680](https://www.skillleaderboard.com/skill/7toCR-paper2patent) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

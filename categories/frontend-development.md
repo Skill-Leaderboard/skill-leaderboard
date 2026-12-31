@@ -2,7 +2,7 @@
 
 # Best AI agent skills for frontend development
 
-**December 30, 2026** · 10 matches from 47,344 indexed skill files
+**December 31, 2026** · 10 matches from 47,703 indexed skill files
 
 Build UI components, improve rendering performance and test browser interactions. [Explore the Software Engineering leaderboard](https://www.skillleaderboard.com/category/software-engineering).
 
@@ -31,16 +31,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| frontend-design | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills) | 5,730 | +46 | [#191](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills) | [Guide](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills#setup-heading) |
-| senior-frontend | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,777 | +207 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
-| frontend-patterns | Claude | 8,005 | +288 | [#145](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code) | [Guide](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code#setup-heading) |
-| frontend-testing-debugging | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings) | 1,240 | +6 | [#565](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings) | [Guide](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings#setup-heading) |
-| react-patterns | Claude | 1,166 | +7 | [#590](https://www.skillleaderboard.com/skill/jezweb-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/jezweb-claude-skills#setup-heading) |
-| design-taste-frontend | Claude, Codex, Pi | 135,262 | +2,569 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) | [Guide](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill#setup-heading) |
-| stitch::react-components | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills) | 19,176 | +376 | [#69](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills) | [Guide](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills#setup-heading) |
-| web-development | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,294 | +14 | [#367](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| Frontend UX | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/BankrBot-skills) | 1,227 | +2 | [#572](https://www.skillleaderboard.com/skill/BankrBot-skills) | [Guide](https://www.skillleaderboard.com/skill/BankrBot-skills#setup-heading) |
-| frontend-security-coder | Google Antigravity | 2,431 | +44 | [#356](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) | [Guide](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills#setup-heading) |
+| frontend-design | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills) | 5,742 | +53 | [#191](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills) | [Guide](https://www.skillleaderboard.com/skill/brycewang-stanford-Auto-Empirical-Research-Skills#setup-heading) |
+| senior-frontend | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,814 | +213 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
+| frontend-patterns | Claude | 8,030 | +277 | [#146](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code) | [Guide](https://www.skillleaderboard.com/skill/WorldFlowAI-everything-claude-code#setup-heading) |
+| frontend-testing-debugging | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings) | 1,242 | +8 | [#568](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings) | [Guide](https://www.skillleaderboard.com/skill/fcakyon-claude-codex-settings#setup-heading) |
+| react-patterns | Claude | 1,167 | +8 | [#592](https://www.skillleaderboard.com/skill/jezweb-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/jezweb-claude-skills#setup-heading) |
+| design-taste-frontend | Claude, Codex, Pi | 135,744 | +2,630 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) | [Guide](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill#setup-heading) |
+| stitch::react-components | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills) | 19,217 | +328 | [#69](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills) | [Guide](https://www.skillleaderboard.com/skill/google-labs-code-stitch-skills#setup-heading) |
+| web-development | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,297 | +14 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| Frontend UX | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/BankrBot-skills) | 1,228 | +4 | [#574](https://www.skillleaderboard.com/skill/BankrBot-skills) | [Guide](https://www.skillleaderboard.com/skill/BankrBot-skills#setup-heading) |
+| frontend-security-coder | Google Antigravity | 2,438 | +44 | [#356](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) | [Guide](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 
