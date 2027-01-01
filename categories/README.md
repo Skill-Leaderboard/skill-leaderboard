@@ -2,7 +2,7 @@
 
 # Agent skills by task and category
 
-**December 31, 2026**
+**January 1, 2027**
 
 ## Individual skills by task
 
@@ -22,10 +22,10 @@ Counts include both primary and secondary categories. A repository can appear mo
 | [Code Quality](code-quality.md) | 67 | [Open](https://www.skillleaderboard.com/category/code-quality) |
 | [Data](data.md) | 59 | [Open](https://www.skillleaderboard.com/category/data) |
 | [Databases](databases.md) | 10 | [Open](https://www.skillleaderboard.com/category/databases) |
-| [Design](design.md) | 133 | [Open](https://www.skillleaderboard.com/category/design) |
+| [Design](design.md) | 135 | [Open](https://www.skillleaderboard.com/category/design) |
 | [DevOps](devops.md) | 31 | [Open](https://www.skillleaderboard.com/category/devops) |
-| [Developer Tooling](developer-tooling.md) | 35 | [Open](https://www.skillleaderboard.com/category/developer-tooling) |
-| [Diagramming](diagramming.md) | 31 | [Open](https://www.skillleaderboard.com/category/diagramming) |
+| [Developer Tooling](developer-tooling.md) | 34 | [Open](https://www.skillleaderboard.com/category/developer-tooling) |
+| [Diagramming](diagramming.md) | 30 | [Open](https://www.skillleaderboard.com/category/diagramming) |
 | [Docs](docs.md) | 50 | [Open](https://www.skillleaderboard.com/category/docs) |
 | [Finance](finance.md) | 26 | [Open](https://www.skillleaderboard.com/category/finance) |
 | [Gaming](gaming.md) | 22 | [Open](https://www.skillleaderboard.com/category/gaming) |
@@ -34,22 +34,22 @@ Counts include both primary and secondary categories. A repository can appear mo
 | [Learning](learning.md) | 33 | [Open](https://www.skillleaderboard.com/category/learning) |
 | [Legal](legal.md) | 10 | [Open](https://www.skillleaderboard.com/category/legal) |
 | [Lifestyle](lifestyle.md) | 16 | [Open](https://www.skillleaderboard.com/category/lifestyle) |
-| [Marketing](marketing.md) | 99 | [Open](https://www.skillleaderboard.com/category/marketing) |
-| [Media](media.md) | 125 | [Open](https://www.skillleaderboard.com/category/media) |
+| [Marketing](marketing.md) | 100 | [Open](https://www.skillleaderboard.com/category/marketing) |
+| [Media](media.md) | 124 | [Open](https://www.skillleaderboard.com/category/media) |
 | [Mobile](mobile.md) | 35 | [Open](https://www.skillleaderboard.com/category/mobile) |
-| [Presentations](presentations.md) | 31 | [Open](https://www.skillleaderboard.com/category/presentations) |
+| [Presentations](presentations.md) | 32 | [Open](https://www.skillleaderboard.com/category/presentations) |
 | [Product](product.md) | 28 | [Open](https://www.skillleaderboard.com/category/product) |
 | [Prompting](prompting.md) | 26 | [Open](https://www.skillleaderboard.com/category/prompting) |
 | [Research](research.md) | 94 | [Open](https://www.skillleaderboard.com/category/research) |
 | [Sales](sales.md) | 15 | [Open](https://www.skillleaderboard.com/category/sales) |
 | [Science](science.md) | 29 | [Open](https://www.skillleaderboard.com/category/science) |
-| [Security](security.md) | 30 | [Open](https://www.skillleaderboard.com/category/security) |
+| [Security](security.md) | 31 | [Open](https://www.skillleaderboard.com/category/security) |
 | [Skill Creation](skill-creation.md) | 32 | [Open](https://www.skillleaderboard.com/category/skill-creation) |
-| [Skill Management](skill-management.md) | 10 | [Open](https://www.skillleaderboard.com/category/skill-management) |
-| [Software Engineering](software-engineering.md) | 150 | [Open](https://www.skillleaderboard.com/category/software-engineering) |
+| [Skill Management](skill-management.md) | 9 | [Open](https://www.skillleaderboard.com/category/skill-management) |
+| [Software Engineering](software-engineering.md) | 149 | [Open](https://www.skillleaderboard.com/category/software-engineering) |
 | [Testing](testing.md) | 48 | [Open](https://www.skillleaderboard.com/category/testing) |
 | [Token Optimization](token-optimization.md) | 8 | [Open](https://www.skillleaderboard.com/category/token-optimization) |
-| [Writing](writing.md) | 91 | [Open](https://www.skillleaderboard.com/category/writing) |
+| [Writing](writing.md) | 92 | [Open](https://www.skillleaderboard.com/category/writing) |
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 

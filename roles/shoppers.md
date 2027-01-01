@@ -2,18 +2,18 @@
 
 # Agent skill repositories for Shoppers
 
-**December 31, 2026** · 6 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/shoppers)
+**January 1, 2027** · 6 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/shoppers)
 
 Compare products, check prices and weigh tradeoffs. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 56,101 | +1,275 | +5,446 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
-| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,789 | +33 | +194 | [#136](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
-| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,513 | +34 | +64 | [#176](https://www.skillleaderboard.com/skill/browser-act-skills) |
-| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,297 | +14 | +65 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
-| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,768 | +45 | +142 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
-| [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist) | Compare eligible coupons and menu combinations. | 1,127 | 0 | +13 | [#605](https://www.skillleaderboard.com/skill/hujjun-mcd-saver-strategist) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 56,216 | +1,162 | +5,503 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
+| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,792 | +33 | +188 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
+| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,512 | +23 | +59 | [#176](https://www.skillleaderboard.com/skill/browser-act-skills) |
+| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,296 | +13 | +62 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,773 | +41 | +143 | [#432](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
+| [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist) | Compare eligible coupons and menu combinations. | 1,201 | +74 | +87 | [#585](https://www.skillleaderboard.com/skill/hujjun-mcd-saver-strategist) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

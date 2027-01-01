@@ -2,27 +2,27 @@
 
 # Agent skill repositories for Game Developers
 
-**December 31, 2026** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/game-developers)
+**January 1, 2027** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/game-developers)
 
 Prototype game mechanics, prepare assets and troubleshoot gameplay. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Prototype, test, and develop playable games. | 45,276 | +999 | +3,621 | [#33](https://www.skillleaderboard.com/skill/Donchitos-Claude-Code-Game-Studios) |
-| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | Build and optimize interactive Three.js scenes. | 5,907 | +284 | +1,288 | [#187](https://www.skillleaderboard.com/skill/CloudAI-X-threejs-skills) |
-| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Build interactive scenes in a pop-up book style. | 5,628 | +421 | +3,326 | [#195](https://www.skillleaderboard.com/skill/xikhar-papercraft) |
-| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | Build and test playable Three.js browser games. | 4,128 | +150 | +826 | [#234](https://www.skillleaderboard.com/skill/majidmanzarpour-threejs-game-skills) |
-| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Build visual experiences through screenshot-guided iteration. | 2,958 | +89 | +339 | [#310](https://www.skillleaderboard.com/skill/achimala-dream-loop) |
-| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | Avoid generic AI outputs for creative tasks. | 2,728 | +502 | +1,649 | [#324](https://www.skillleaderboard.com/skill/mankidev-antialgorithm) |
-| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) | Automate Unity Editor tasks and scene development. | 2,021 | +11 | +41 | [#398](https://www.skillleaderboard.com/skill/Besty0728-Unity-Skills) |
-| [zenstory-ai/novel-to-game](https://github.com/zenstory-ai/novel-to-game) | Adapt a novel into a game plan, playable build, and test notes. | 1,491 | +50 | +171 | [#480](https://www.skillleaderboard.com/skill/zenstory-ai-novel-to-game) |
-| [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | Build and troubleshoot Unity games and services. | 1,454 | +25 | +112 | [#490](https://www.skillleaderboard.com/skill/Unity-Technologies-skills) |
-| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | Find GPT‑6.3 Astra projects and explore their methods. | 1,188 | +167 | +1,188 | [#585](https://www.skillleaderboard.com/skill/flowith-ai-awesome-gpt-6.3-astra) |
-| [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills) | Build games with Godot and Bevy. | 1,152 | +52 | +135 | [#600](https://www.skillleaderboard.com/skill/thedivergentai-Game-Dev-Agentic-Skills) |
-| [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai) | Rig and animate 2D characters in Spine. | 957 | +28 | +96 | [#634](https://www.skillleaderboard.com/skill/GenielabsOpenSource-spine-animation-ai) |
-| [kociden/sakurai-skill](https://github.com/kociden/sakurai-skill) | Find game design principles from Sakurai’s public videos. | 910 | +16 | +115 | [#651](https://www.skillleaderboard.com/skill/kociden-sakurai-skill) |
-| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | Write interactive fiction with branching character choices. | 803 | +28 | +132 | [#681](https://www.skillleaderboard.com/skill/daha1216-dsh-adult-tension) |
-| [brockmartin/roblox-game-skill](https://github.com/brockmartin/roblox-game-skill) | Build and optimize Roblox games with Luau. | 755 | +63 | +217 | [#693](https://www.skillleaderboard.com/skill/brockmartin-roblox-game-skill) |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Prototype, test, and develop playable games. | 45,379 | +949 | +3,628 | [#33](https://www.skillleaderboard.com/skill/Donchitos-Claude-Code-Game-Studios) |
+| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | Build and optimize interactive Three.js scenes. | 5,948 | +275 | +1,271 | [#186](https://www.skillleaderboard.com/skill/CloudAI-X-threejs-skills) |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Build interactive scenes in a pop-up book style. | 5,707 | +437 | +3,196 | [#191](https://www.skillleaderboard.com/skill/xikhar-papercraft) |
+| [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | Build and test playable Three.js browser games. | 4,148 | +152 | +823 | [#234](https://www.skillleaderboard.com/skill/majidmanzarpour-threejs-game-skills) |
+| [achimala/dream-loop](https://github.com/achimala/dream-loop) | Build visual experiences through screenshot-guided iteration. | 2,972 | +83 | +347 | [#307](https://www.skillleaderboard.com/skill/achimala-dream-loop) |
+| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | Avoid generic AI outputs for creative tasks. | 2,793 | +497 | +1,665 | [#320](https://www.skillleaderboard.com/skill/mankidev-antialgorithm) |
+| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) | Automate Unity Editor tasks and scene development. | 2,021 | +8 | +41 | [#397](https://www.skillleaderboard.com/skill/Besty0728-Unity-Skills) |
+| [zenstory-ai/novel-to-game](https://github.com/zenstory-ai/novel-to-game) | Adapt a novel into a game plan, playable build, and test notes. | 1,496 | +42 | +166 | [#478](https://www.skillleaderboard.com/skill/zenstory-ai-novel-to-game) |
+| [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | Build and troubleshoot Unity games and services. | 1,455 | +23 | +108 | [#492](https://www.skillleaderboard.com/skill/Unity-Technologies-skills) |
+| [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | Find GPT‑6.3 Astra projects and explore their methods. | 1,211 | +162 | +1,211 | [#580](https://www.skillleaderboard.com/skill/flowith-ai-awesome-gpt-6.3-astra) |
+| [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills) | Build games with Godot and Bevy. | 1,163 | +56 | +141 | [#595](https://www.skillleaderboard.com/skill/thedivergentai-Game-Dev-Agentic-Skills) |
+| [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai) | Rig and animate 2D characters in Spine. | 961 | +23 | +95 | [#636](https://www.skillleaderboard.com/skill/GenielabsOpenSource-spine-animation-ai) |
+| [kociden/sakurai-skill](https://github.com/kociden/sakurai-skill) | Find game design principles from Sakurai’s public videos. | 910 | +13 | +105 | [#652](https://www.skillleaderboard.com/skill/kociden-sakurai-skill) |
+| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | Write interactive fiction with branching character choices. | 805 | +28 | +125 | [#683](https://www.skillleaderboard.com/skill/daha1216-dsh-adult-tension) |
+| [brockmartin/roblox-game-skill](https://github.com/brockmartin/roblox-game-skill) | Build and optimize Roblox games with Luau. | 760 | +59 | +216 | [#693](https://www.skillleaderboard.com/skill/brockmartin-roblox-game-skill) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

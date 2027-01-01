@@ -2,22 +2,22 @@
 
 # Databases skill repositories
 
-**December 31, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/databases)
+**January 1, 2027** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/databases)
 
 Includes primary and secondary Databases tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,588 | +189 | +857 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
-| [google/skills](https://github.com/google/skills) | Build and operate applications with Google technologies. | 28,030 | +797 | +2,662 | [#56](https://www.skillleaderboard.com/skill/google-skills) |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Train, evaluate, and research machine learning models. | 15,563 | +136 | +608 | [#81](https://www.skillleaderboard.com/skill/Orchestra-Research-AI-Research-SKILLs) |
-| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,365 | +498 | +2,273 | [#93](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase apps and optimize PostgreSQL. | 3,322 | +47 | +150 | [#286](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
-| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,901 | +3 | +12 | [#414](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
-| [mikehasa/golive-skill](https://github.com/mikehasa/golive-skill) | Deploy applications with hosting and connected services. | 1,722 | -5 | +90 | [#443](https://www.skillleaderboard.com/skill/mikehasa-golive-skill) |
-| [microsoft/skills-for-fabric](https://github.com/microsoft/skills-for-fabric) | Build and operate Microsoft Fabric data workflows. | 1,461 | +7 | +59 | [#489](https://www.skillleaderboard.com/skill/microsoft-skills-for-fabric) |
-| [CharlesWiltgen/Axiom](https://github.com/CharlesWiltgen/Axiom) | Build, debug, and optimize Apple platform applications. | 1,293 | +3 | +16 | [#543](https://www.skillleaderboard.com/skill/CharlesWiltgen-Axiom) |
-| [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | Design and troubleshoot infrastructure across AWS services. | 1,175 | -1 | -1 | [#589](https://www.skillleaderboard.com/skill/itsmostafa-aws-agent-skills) |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,607 | +176 | +846 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
+| [google/skills](https://github.com/google/skills) | Build and operate applications with Google technologies. | 28,053 | +398 | +2,612 | [#55](https://www.skillleaderboard.com/skill/google-skills) |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Train, evaluate, and research machine learning models. | 15,570 | +119 | +595 | [#81](https://www.skillleaderboard.com/skill/Orchestra-Research-AI-Research-SKILLs) |
+| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | Recreate app functionality with original code and branding. | 13,439 | +485 | +2,262 | [#92](https://www.skillleaderboard.com/skill/Jakeschincariol-replica-skill) |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase apps and optimize PostgreSQL. | 3,330 | +44 | +151 | [#286](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
+| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,901 | +2 | +10 | [#414](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
+| [mikehasa/golive-skill](https://github.com/mikehasa/golive-skill) | Deploy applications with hosting and connected services. | 1,722 | -4 | +84 | [#442](https://www.skillleaderboard.com/skill/mikehasa-golive-skill) |
+| [microsoft/skills-for-fabric](https://github.com/microsoft/skills-for-fabric) | Build and operate Microsoft Fabric data workflows. | 1,461 | +6 | +56 | [#489](https://www.skillleaderboard.com/skill/microsoft-skills-for-fabric) |
+| [CharlesWiltgen/Axiom](https://github.com/CharlesWiltgen/Axiom) | Build, debug, and optimize Apple platform applications. | 1,293 | +3 | +14 | [#542](https://www.skillleaderboard.com/skill/CharlesWiltgen-Axiom) |
+| [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | Design and troubleshoot infrastructure across AWS services. | 1,175 | -1 | -1 | [#591](https://www.skillleaderboard.com/skill/itsmostafa-aws-agent-skills) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

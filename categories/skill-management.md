@@ -2,22 +2,21 @@
 
 # Skill Management skill repositories
 
-**December 31, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/skill-management)
+**January 1, 2027** · 9 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/skill-management)
 
 Includes primary and secondary Skill Management tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 56,101 | +1,275 | +5,446 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
-| [openai/skills](https://github.com/openai/skills) | Build apps, process docs, and automate Codex workflows. | 30,943 | +192 | +1,692 | [#50](https://www.skillleaderboard.com/skill/openai-skills) |
-| [anbeime/skill](https://github.com/anbeime/skill) | Create diagrams and automate social media tasks. | 10,914 | +189 | +820 | [#117](https://www.skillleaderboard.com/skill/anbeime-skill) |
-| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | Develop software and automate operations with Antigravity. | 2,438 | +44 | +276 | [#356](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) |
-| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,297 | +14 | +65 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
-| [feiskyer/claude-code-settings](https://github.com/feiskyer/claude-code-settings) | Hand off coding tasks, translate text, and review PRs. | 1,707 | +3 | +19 | [#445](https://www.skillleaderboard.com/skill/feiskyer-claude-code-settings) |
-| [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) | Automate development, research, and content workflows. | 1,585 | +6 | +29 | [#463](https://www.skillleaderboard.com/skill/daymade-claude-code-skills) |
-| [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills) | Run autonomous coding loops in verifiable environments. | 1,333 | +1 | +9 | [#528](https://www.skillleaderboard.com/skill/AI-Builder-Club-skills) |
-| [MoizIbnYousaf/ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) | Curate and manage reusable agent skill libraries. | 1,181 | +4 | +18 | [#588](https://www.skillleaderboard.com/skill/MoizIbnYousaf-ai-agent-skills) |
-| [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | Create, test, and maintain agent skills. | 921 | -2 | +2 | [#645](https://www.skillleaderboard.com/skill/tripleyak-SkillForge) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Find and assemble reusable agent workflows. | 56,216 | +1,162 | +5,503 | [#31](https://www.skillleaderboard.com/skill/sickn33-agentic-awesome-skills) |
+| [anbeime/skill](https://github.com/anbeime/skill) | Create diagrams and automate social media tasks. | 10,926 | +159 | +794 | [#116](https://www.skillleaderboard.com/skill/anbeime-skill) |
+| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | Develop software and automate operations with Antigravity. | 2,445 | +43 | +268 | [#355](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) |
+| [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | Find reusable workflows for development and business tasks. | 2,296 | +13 | +62 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) |
+| [feiskyer/claude-code-settings](https://github.com/feiskyer/claude-code-settings) | Hand off coding tasks, translate text, and review PRs. | 1,707 | +2 | +19 | [#445](https://www.skillleaderboard.com/skill/feiskyer-claude-code-settings) |
+| [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills) | Automate development, research, and content workflows. | 1,587 | +8 | +30 | [#462](https://www.skillleaderboard.com/skill/daymade-claude-code-skills) |
+| [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills) | Run autonomous coding loops in verifiable environments. | 1,334 | +2 | +10 | [#528](https://www.skillleaderboard.com/skill/AI-Builder-Club-skills) |
+| [MoizIbnYousaf/ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) | Curate and manage reusable agent skill libraries. | 1,183 | +6 | +20 | [#588](https://www.skillleaderboard.com/skill/MoizIbnYousaf-ai-agent-skills) |
+| [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | Create, test, and maintain agent skills. | 921 | -2 | +2 | [#647](https://www.skillleaderboard.com/skill/tripleyak-SkillForge) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

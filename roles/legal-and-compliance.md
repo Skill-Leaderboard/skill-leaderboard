@@ -2,22 +2,22 @@
 
 # Agent skill repositories for Legal & Compliance Teams
 
-**December 31, 2026** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/legal-and-compliance)
+**January 1, 2027** · 10 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/legal-and-compliance)
 
 Compare contract clauses, organize documents and track compliance requirements. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,283 | +671 | +3,141 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
-| [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | Turn invention notes into patent disclosure drafts. | 14,662 | +128 | +661 | [#86](https://www.skillleaderboard.com/skill/handsomestWei-patent-disclosure-skill) |
-| [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | Draft software copyright registration materials from project files. | 6,901 | +52 | +350 | [#167](https://www.skillleaderboard.com/skill/Fokkyp-SoftwareCopyright-Skill) |
-| [xstongxue/best-skills](https://github.com/xstongxue/best-skills) | Draft research papers and create project documentation. | 3,332 | +14 | +83 | [#285](https://www.skillleaderboard.com/skill/xstongxue-best-skills) |
-| [romainsimon/paperasse](https://github.com/romainsimon/paperasse) | Manage French accounting, taxes, and paperwork. | 2,690 | +13 | +46 | [#327](https://www.skillleaderboard.com/skill/romainsimon-paperasse) |
-| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | Review contracts and draft legal documents. | 1,934 | +8 | +61 | [#409](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-legal-claude) |
-| [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) | Automate infrastructure, security, and compliance checks. | 1,331 | +25 | +97 | [#529](https://www.skillleaderboard.com/skill/BagelHole-DevOps-Security-Agent-Skills) |
-| [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) | Review governance, security, and compliance needs. | 1,243 | +22 | +117 | [#567](https://www.skillleaderboard.com/skill/Sushegaad-Claude-Skills-Governance-Risk-and-Compliance) |
-| [yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | Check a draft against platform rules before publishing. | 854 | +16 | +30 | [#668](https://www.skillleaderboard.com/skill/yuwen-cool-yuwen-publish-precheck) |
-| [7toCR/paper2patent](https://github.com/7toCR/paper2patent) | Turn academic papers into Chinese patent application drafts. | 806 | +14 | +39 | [#680](https://www.skillleaderboard.com/skill/7toCR-paper2patent) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,344 | +621 | +3,086 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
+| [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) | Turn invention notes into patent disclosure drafts. | 14,671 | +118 | +639 | [#85](https://www.skillleaderboard.com/skill/handsomestWei-patent-disclosure-skill) |
+| [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | Draft software copyright registration materials from project files. | 6,903 | +46 | +338 | [#166](https://www.skillleaderboard.com/skill/Fokkyp-SoftwareCopyright-Skill) |
+| [xstongxue/best-skills](https://github.com/xstongxue/best-skills) | Draft research papers and create project documentation. | 3,332 | +12 | +76 | [#285](https://www.skillleaderboard.com/skill/xstongxue-best-skills) |
+| [romainsimon/paperasse](https://github.com/romainsimon/paperasse) | Manage French accounting, taxes, and paperwork. | 2,692 | +15 | +46 | [#328](https://www.skillleaderboard.com/skill/romainsimon-paperasse) |
+| [zubair-trabzada/ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude) | Review contracts and draft legal documents. | 1,936 | +9 | +61 | [#408](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-legal-claude) |
+| [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) | Automate infrastructure, security, and compliance checks. | 1,332 | +23 | +97 | [#529](https://www.skillleaderboard.com/skill/BagelHole-DevOps-Security-Agent-Skills) |
+| [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) | Review governance, security, and compliance needs. | 1,246 | +20 | +118 | [#565](https://www.skillleaderboard.com/skill/Sushegaad-Claude-Skills-Governance-Risk-and-Compliance) |
+| [yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | Check a draft against platform rules before publishing. | 854 | +14 | +29 | [#669](https://www.skillleaderboard.com/skill/yuwen-cool-yuwen-publish-precheck) |
+| [7toCR/paper2patent](https://github.com/7toCR/paper2patent) | Turn academic papers into Chinese patent application drafts. | 807 | +13 | +37 | [#682](https://www.skillleaderboard.com/skill/7toCR-paper2patent) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

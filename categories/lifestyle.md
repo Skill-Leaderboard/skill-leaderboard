@@ -2,28 +2,28 @@
 
 # Lifestyle skill repositories
 
-**December 31, 2026** · 16 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/lifestyle)
+**January 1, 2027** · 16 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/lifestyle)
 
 Includes primary and secondary Lifestyle tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,789 | +33 | +194 | [#136](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
-| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | Create ex-partner personas from relationship memories. | 6,744 | +14 | +68 | [#173](https://www.skillleaderboard.com/skill/therealXiaomanChu-ex-skill) |
-| [jinchenma94/bazi-skill](https://github.com/jinchenma94/bazi-skill) | Generate a traditional Ba Zi chart from birth details. | 4,555 | +42 | +226 | [#219](https://www.skillleaderboard.com/skill/jinchenma94-bazi-skill) |
-| [hotcoffeeshake/tong-jincheng-skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) | Reflect on relationships and social situations. | 3,044 | +1 | +30 | [#303](https://www.skillleaderboard.com/skill/hotcoffeeshake-tong-jincheng-skill) |
-| [perkfly/ex-skill](https://github.com/perkfly/ex-skill) | Create AI personas from past relationship records. | 2,717 | -1 | +27 | [#326](https://www.skillleaderboard.com/skill/perkfly-ex-skill) |
-| [tourmind-com/Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) | Search, compare, and book hotels and flights. | 2,461 | +6 | +39 | [#355](https://www.skillleaderboard.com/skill/tourmind-com-Tourmind-Booking-Skills) |
-| [FANzR-arch/Numerologist&#95;skills](https://github.com/FANzR-arch/Numerologist_skills) | Create and interpret Chinese astrology charts. | 2,430 | +28 | +172 | [#358](https://www.skillleaderboard.com/skill/FANzR-arch-Numerologist_skills) |
-| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,768 | +45 | +142 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
-| [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | Compare product offers using a hosted shopping service. | 1,665 | +603 | +1,027 | [#452](https://www.skillleaderboard.com/skill/filtalgo-Filtmall-Shopping-Skill) |
-| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Search travel options and booking links through Fliggy. | 1,324 | +6 | +22 | [#533](https://www.skillleaderboard.com/skill/alibaba-flyai-flyai-skill) |
-| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | Build a day-by-day itinerary and map-based travel journal. | 1,220 | +4 | +28 | [#576](https://www.skillleaderboard.com/skill/JourniOne-ai-JourniOne-Planning-Skills) |
-| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | Find flights and hotels using points and miles. | 1,156 | +20 | +78 | [#599](https://www.skillleaderboard.com/skill/borski-travel-hacking-toolkit) |
-| [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist) | Compare eligible coupons and menu combinations. | 1,127 | 0 | +13 | [#605](https://www.skillleaderboard.com/skill/hujjun-mcd-saver-strategist) |
-| [komal-SkyNET/claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant) | Configure, deploy, and verify Home Assistant automations. | 986 | -2 | -1 | [#625](https://www.skillleaderboard.com/skill/komal-SkyNET-claude-skill-homeassistant) |
-| [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | Negotiate car prices using competing dealer quotes. | 975 | +82 | +975 | [#629](https://www.skillleaderboard.com/skill/IdentityCop-car-negotiation-skill) |
-| [wangrongding/tv-fresh](https://github.com/wangrongding/tv-fresh) | Plan interface and app changes for supported Xiaomi TVs. | 845 | +9 | +26 | [#670](https://www.skillleaderboard.com/skill/wangrongding-tv-fresh) |
+| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,792 | +33 | +188 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
+| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | Create ex-partner personas from relationship memories. | 6,744 | +9 | +62 | [#172](https://www.skillleaderboard.com/skill/therealXiaomanChu-ex-skill) |
+| [jinchenma94/bazi-skill](https://github.com/jinchenma94/bazi-skill) | Generate a traditional Ba Zi chart from birth details. | 4,564 | +42 | +223 | [#219](https://www.skillleaderboard.com/skill/jinchenma94-bazi-skill) |
+| [hotcoffeeshake/tong-jincheng-skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) | Reflect on relationships and social situations. | 3,046 | +3 | +27 | [#302](https://www.skillleaderboard.com/skill/hotcoffeeshake-tong-jincheng-skill) |
+| [perkfly/ex-skill](https://github.com/perkfly/ex-skill) | Create AI personas from past relationship records. | 2,717 | -1 | +26 | [#326](https://www.skillleaderboard.com/skill/perkfly-ex-skill) |
+| [tourmind-com/Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) | Search, compare, and book hotels and flights. | 2,461 | +6 | +39 | [#354](https://www.skillleaderboard.com/skill/tourmind-com-Tourmind-Booking-Skills) |
+| [FANzR-arch/Numerologist&#95;skills](https://github.com/FANzR-arch/Numerologist_skills) | Create and interpret Chinese astrology charts. | 2,439 | +35 | +170 | [#356](https://www.skillleaderboard.com/skill/FANzR-arch-Numerologist_skills) |
+| [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | Compare product offers using a hosted shopping service. | 1,775 | +666 | +1,104 | [#431](https://www.skillleaderboard.com/skill/filtalgo-Filtmall-Shopping-Skill) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | Turn product research into plans and stakeholder updates. | 1,773 | +41 | +143 | [#432](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Search travel options and booking links through Fliggy. | 1,323 | +5 | +21 | [#534](https://www.skillleaderboard.com/skill/alibaba-flyai-flyai-skill) |
+| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | Build a day-by-day itinerary and map-based travel journal. | 1,221 | +5 | +28 | [#575](https://www.skillleaderboard.com/skill/JourniOne-ai-JourniOne-Planning-Skills) |
+| [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist) | Compare eligible coupons and menu combinations. | 1,201 | +74 | +87 | [#585](https://www.skillleaderboard.com/skill/hujjun-mcd-saver-strategist) |
+| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | Find flights and hotels using points and miles. | 1,156 | +18 | +78 | [#601](https://www.skillleaderboard.com/skill/borski-travel-hacking-toolkit) |
+| [komal-SkyNET/claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant) | Configure, deploy, and verify Home Assistant automations. | 987 | -1 | 0 | [#627](https://www.skillleaderboard.com/skill/komal-SkyNET-claude-skill-homeassistant) |
+| [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | Negotiate car prices using competing dealer quotes. | 981 | +83 | +981 | [#631](https://www.skillleaderboard.com/skill/IdentityCop-car-negotiation-skill) |
+| [wangrongding/tv-fresh](https://github.com/wangrongding/tv-fresh) | Plan interface and app changes for supported Xiaomi TVs. | 845 | +8 | +24 | [#672](https://www.skillleaderboard.com/skill/wangrongding-tv-fresh) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

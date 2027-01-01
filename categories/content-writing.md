@@ -4,7 +4,7 @@
 
 # Best AI agent skills for content writing
 
-**December 31, 2026** · 10 matches from 47,703 indexed skill files
+**January 1, 2027** · 10 matches from 47,690 indexed skill files
 
 Research an article, draft blog posts and newsletters, or edit for tone and clarity. [Explore the Writing leaderboard](https://www.skillleaderboard.com/category/writing).
 
@@ -33,20 +33,20 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| content-writer | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | 4,464 | +25 | [#223](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | [Guide](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin#setup-heading) |
-| humanizer | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/blader-humanizer) | 86,216 | +2,142 | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) | [Guide](https://www.skillleaderboard.com/skill/blader-humanizer#setup-heading) |
-| content-research-writer | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) | 82,564 | +398 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills#setup-heading) |
-| content-strategy | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,279 | +2,054 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
-| antislop-copywriting | Claude, Codex, Grok Build [+15](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | 12,151 | +326 | [#106](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | [Guide](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop#setup-heading) |
-| seo-content-writer | Google Antigravity | 2,438 | +44 | [#356](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) | [Guide](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills#setup-heading) |
-| copy-editing | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,279 | +2,054 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
-| newsletter-writer | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,671 | +19 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
-| finnish-humanizer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,588 | +189 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
-| citedy-content-writer | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,297 | +14 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| content-writer | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | 4,466 | +19 | [#223](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin) | [Guide](https://www.skillleaderboard.com/skill/nowork-studio-notfair-plugin#setup-heading) |
+| humanizer | Claude, Codex, Grok Build [+4](https://www.skillleaderboard.com/skill/blader-humanizer) | 86,421 | +2,017 | [#20](https://www.skillleaderboard.com/skill/blader-humanizer) | [Guide](https://www.skillleaderboard.com/skill/blader-humanizer#setup-heading) |
+| content-research-writer | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) | 82,606 | +364 | [#22](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/ComposioHQ-awesome-claude-skills#setup-heading) |
+| content-strategy | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,479 | +2,031 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
+| antislop-copywriting | Claude, Codex, Grok Build [+15](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | 12,174 | +295 | [#105](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | [Guide](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop#setup-heading) |
+| seo-content-writer | Google Antigravity | 2,445 | +43 | [#355](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills) | [Guide](https://www.skillleaderboard.com/skill/rmyndharis-antigravity-skills#setup-heading) |
+| copy-editing | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,479 | +2,031 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
+| newsletter-writer | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,674 | +16 | [#331](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
+| finnish-humanizer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,607 | +176 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
+| citedy-content-writer | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 
-[All 91 Writing repositories](writing.md)
+[All 92 Writing repositories](writing.md)
 
 [Skill Leaderboard](https://www.skillleaderboard.com) · [Methodology](https://www.skillleaderboard.com/methodology) · [MCP and JSON API](https://www.skillleaderboard.com/developers)
 
