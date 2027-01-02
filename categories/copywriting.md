@@ -2,7 +2,7 @@
 
 # Best AI agent skills for copywriting
 
-**January 1, 2027** · 10 matches from 47,690 indexed skill files
+**January 2, 2027** · 10 matches from 47,783 indexed skill files
 
 Write landing pages, product copy and ads for a specific audience. [Explore the Marketing leaderboard](https://www.skillleaderboard.com/category/marketing).
 
@@ -31,16 +31,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| copywriting | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,479 | +2,031 | [#24](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
-| taste-copywriting | Claude, Codex, Pi | 136,107 | +2,569 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) | [Guide](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill#setup-heading) |
-| ecommerce-copywriter | Claude, Codex, Grok Build [+10](https://www.skillleaderboard.com/skill/anbeime-skill) | 10,926 | +159 | [#116](https://www.skillleaderboard.com/skill/anbeime-skill) | [Guide](https://www.skillleaderboard.com/skill/anbeime-skill#setup-heading) |
-| afrexai-conversion-copywriting | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| ad-copy | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | 1,773 | +41 | [#432](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills#setup-heading) |
-| marketing-copywriting | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,674 | +16 | [#331](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
-| cs-copywriting | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| antislop-copywriting | Claude, Codex, Grok Build [+15](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | 12,174 | +295 | [#105](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | [Guide](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop#setup-heading) |
-| ecommerce-visual-copywriting | Claude, Codex | 1,993 | +51 | [#402](https://www.skillleaderboard.com/skill/feichanggege-ecommerce-visual-copywriting-skill) | [Guide](https://www.skillleaderboard.com/skill/feichanggege-ecommerce-visual-copywriting-skill#setup-heading) |
-| ad-copy-variant-generator | Claude, Grok Build, ChatGPT | 10,312 | +110 | [#124](https://www.skillleaderboard.com/skill/Ryze-AI-Adgent-marketing-engineering-skills) | [Guide](https://www.skillleaderboard.com/skill/Ryze-AI-Adgent-marketing-engineering-skills#setup-heading) |
+| copywriting | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | 70,686 | +2,132 | [#23](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills) | [Guide](https://www.skillleaderboard.com/skill/coreyhaines31-marketingskills#setup-heading) |
+| taste-copywriting | Claude, Codex, Pi | 136,463 | +2,721 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) | [Guide](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill#setup-heading) |
+| ecommerce-copywriter | Claude, Codex, Grok Build [+10](https://www.skillleaderboard.com/skill/anbeime-skill) | 10,943 | +159 | [#115](https://www.skillleaderboard.com/skill/anbeime-skill) | [Guide](https://www.skillleaderboard.com/skill/anbeime-skill#setup-heading) |
+| afrexai-conversion-copywriting | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +11 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| ad-copy | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | 1,779 | +47 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills#setup-heading) |
+| marketing-copywriting | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,676 | +18 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
+| cs-copywriting | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +11 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| antislop-copywriting | Claude, Codex, Grok Build [+15](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | 12,238 | +335 | [#103](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop) | [Guide](https://www.skillleaderboard.com/skill/miqdadbadjuber-anti-slop#setup-heading) |
+| ecommerce-visual-copywriting | Claude, Codex | 2,000 | +53 | [#400](https://www.skillleaderboard.com/skill/feichanggege-ecommerce-visual-copywriting-skill) | [Guide](https://www.skillleaderboard.com/skill/feichanggege-ecommerce-visual-copywriting-skill#setup-heading) |
+| ad-copy-variant-generator | Claude, Grok Build, ChatGPT | 10,318 | +106 | [#123](https://www.skillleaderboard.com/skill/Ryze-AI-Adgent-marketing-engineering-skills) | [Guide](https://www.skillleaderboard.com/skill/Ryze-AI-Adgent-marketing-engineering-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 

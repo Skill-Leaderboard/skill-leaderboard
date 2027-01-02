@@ -2,30 +2,28 @@
 
 # Agent skill repositories for Skill Authors
 
-**January 1, 2027** · 18 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/skill-authors)
+**January 2, 2027** · 16 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/skill-authors)
 
 Write SKILL.md instructions, package resources and evaluate skills. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn books and documents into reusable agent skills. | 41,458 | +550 | +1,951 | [#36](https://www.skillleaderboard.com/skill/virgiliojr94-book-to-skill) |
-| [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | Build applications and create documents and multimedia. | 14,037 | +6 | +95 | [#89](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) |
-| [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | Refine skill instructions against test cases. | 7,564 | +115 | +446 | [#152](https://www.skillleaderboard.com/skill/alchaincyf-darwin-skill) |
-| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | Create ex-partner personas from relationship memories. | 6,744 | +9 | +62 | [#172](https://www.skillleaderboard.com/skill/therealXiaomanChu-ex-skill) |
-| [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | Observe agent work and propose skill improvements. | 4,325 | +58 | +239 | [#226](https://www.skillleaderboard.com/skill/rebelytics-one-skill-to-rule-them-all) |
-| [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | Review code and skills, study concepts, and organize knowledge. | 4,019 | -1 | +16 | [#241](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) |
-| [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | Analyze financial news, market signals, and stock data. | 3,171 | +2 | +19 | [#295](https://www.skillleaderboard.com/skill/RKiding-Awesome-finance-skills) |
-| [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | Create, evaluate, and maintain reusable agent skills. | 2,751 | +7 | +8 | [#321](https://www.skillleaderboard.com/skill/yaojingang-yao-meta-skill) |
-| [perkfly/ex-skill](https://github.com/perkfly/ex-skill) | Create AI personas from past relationship records. | 2,717 | -1 | +26 | [#326](https://www.skillleaderboard.com/skill/perkfly-ex-skill) |
-| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) | Automate Unity Editor tasks and scene development. | 2,021 | +8 | +41 | [#397](https://www.skillleaderboard.com/skill/Besty0728-Unity-Skills) |
-| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | Turn a successful coding session into a reusable skill. | 1,716 | +48 | +595 | [#444](https://www.skillleaderboard.com/skill/sybil-solutions-skill-distill) |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn books and documents into reusable agent skills. | 41,505 | +554 | +1,888 | [#36](https://www.skillleaderboard.com/skill/virgiliojr94-book-to-skill) |
+| [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) | Build applications and create documents and multimedia. | 14,038 | +5 | +94 | [#89](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) |
+| [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | Refine skill instructions against test cases. | 7,593 | +137 | +466 | [#151](https://www.skillleaderboard.com/skill/alchaincyf-darwin-skill) |
+| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | Create ex-partner personas from relationship memories. | 6,746 | +11 | +60 | [#171](https://www.skillleaderboard.com/skill/therealXiaomanChu-ex-skill) |
+| [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | Observe agent work and propose skill improvements. | 4,334 | +59 | +236 | [#225](https://www.skillleaderboard.com/skill/rebelytics-one-skill-to-rule-them-all) |
+| [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | Review code and skills, study concepts, and organize knowledge. | 4,018 | -2 | +13 | [#242](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) |
+| [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | Analyze financial news, market signals, and stock data. | 3,174 | +4 | +23 | [#294](https://www.skillleaderboard.com/skill/RKiding-Awesome-finance-skills) |
+| [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | Create, evaluate, and maintain reusable agent skills. | 2,751 | +5 | +7 | [#322](https://www.skillleaderboard.com/skill/yaojingang-yao-meta-skill) |
+| [perkfly/ex-skill](https://github.com/perkfly/ex-skill) | Create AI personas from past relationship records. | 2,720 | +1 | +26 | [#327](https://www.skillleaderboard.com/skill/perkfly-ex-skill) |
+| [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) | Automate Unity Editor tasks and scene development. | 2,022 | +9 | +42 | [#397](https://www.skillleaderboard.com/skill/Besty0728-Unity-Skills) |
+| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | Turn a successful coding session into a reusable skill. | 1,723 | +53 | +585 | [#441](https://www.skillleaderboard.com/skill/sybil-solutions-skill-distill) |
 | [GBSOSS/skill-from-masters](https://github.com/GBSOSS/skill-from-masters) | Create agent skills from expert methods and examples. | 1,593 | -2 | -2 | [#461](https://www.skillleaderboard.com/skill/GBSOSS-skill-from-masters) |
-| [dzhng/skills](https://github.com/dzhng/skills) | Specify, build, review, and visually verify software. | 1,558 | +4 | +27 | [#468](https://www.skillleaderboard.com/skill/dzhng-skills) |
-| [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) | Plan coding changes and verify completion with evidence. | 1,482 | +9 | +22 | [#484](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis) |
-| [YangYuHou/github-skill-forge](https://github.com/YangYuHou/github-skill-forge) | Package repository documentation as a reusable agent skill. | 1,100 | +3 | +24 | [#611](https://www.skillleaderboard.com/skill/YangYuHou-github-skill-forge) |
-| [LearnPrompt/luban-skill](https://github.com/LearnPrompt/luban-skill) | Refine skill documentation, structure, and test plans. | 968 | +1 | 0 | [#635](https://www.skillleaderboard.com/skill/LearnPrompt-luban-skill) |
-| [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | Create, test, and maintain agent skills. | 921 | -2 | +2 | [#647](https://www.skillleaderboard.com/skill/tripleyak-SkillForge) |
-| [daixudk96-max/agent-skill-gate](https://github.com/daixudk96-max/agent-skill-gate) | Add review checkpoints to existing skill workflows. | 819 | 0 | -124 | [#679](https://www.skillleaderboard.com/skill/daixudk96-max-agent-skill-gate) |
+| [YangYuHou/github-skill-forge](https://github.com/YangYuHou/github-skill-forge) | Package repository documentation as a reusable agent skill. | 1,101 | +2 | +22 | [#612](https://www.skillleaderboard.com/skill/YangYuHou-github-skill-forge) |
+| [LearnPrompt/luban-skill](https://github.com/LearnPrompt/luban-skill) | Refine skill documentation, structure, and test plans. | 968 | +1 | 0 | [#636](https://www.skillleaderboard.com/skill/LearnPrompt-luban-skill) |
+| [tripleyak/SkillForge](https://github.com/tripleyak/SkillForge) | Create, test, and maintain agent skills. | 921 | -2 | +2 | [#649](https://www.skillleaderboard.com/skill/tripleyak-SkillForge) |
+| [daixudk96-max/agent-skill-gate](https://github.com/daixudk96-max/agent-skill-gate) | Add review checkpoints to existing skill workflows. | 819 | 0 | -124 | [#680](https://www.skillleaderboard.com/skill/daixudk96-max-agent-skill-gate) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

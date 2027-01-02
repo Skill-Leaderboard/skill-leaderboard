@@ -2,7 +2,7 @@
 
 # Best AI agent skills for web design
 
-**January 1, 2027** · 10 matches from 47,690 indexed skill files
+**January 2, 2027** · 10 matches from 47,783 indexed skill files
 
 Design a landing page, choose a visual system and review layouts for accessibility. [Explore the Frontend design leaderboard](https://www.skillleaderboard.com/best/frontend-design).
 
@@ -31,16 +31,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| web-design | Claude | 855 | +4 | [#668](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design) | [Guide](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design#setup-heading) |
-| design-system | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,674 | +16 | [#331](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
-| frontend-design | Claude | 214,170 | +1,962 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) | [Guide](https://www.skillleaderboard.com/skill/anthropics-skills#setup-heading) |
-| web-design-guidelines | Claude, Codex | 36,615 | +249 | [#40](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills#setup-heading) |
-| modern-web-design | Claude, Factory Droid | 1,618 | +34 | [#460](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills) | [Guide](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills#setup-heading) |
-| landing-page-design | Claude, Codex, Grok Build | 18,127 | +188 | [#70](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills) | [Guide](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills#setup-heading) |
-| gemini-frontend-design | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/google-gemini-demolab) | 12,371 | +2,288 | [#100](https://www.skillleaderboard.com/skill/google-gemini-demolab) | [Guide](https://www.skillleaderboard.com/skill/google-gemini-demolab#setup-heading) |
-| web-design-reviewer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,607 | +176 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
-| ui-design-system | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,827 | +197 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
-| frontend-design-review | Claude, Grok Build, Gemini CLI [+2](https://www.skillleaderboard.com/skill/microsoft-skills) | 3,401 | +26 | [#279](https://www.skillleaderboard.com/skill/microsoft-skills) | [Guide](https://www.skillleaderboard.com/skill/microsoft-skills#setup-heading) |
+| web-design | Claude | 858 | +6 | [#670](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design) | [Guide](https://www.skillleaderboard.com/skill/xiaopu-ai-web-design#setup-heading) |
+| design-system | Claude, Codex, Grok Build [+3](https://www.skillleaderboard.com/skill/cbrock84-headcount) | 2,676 | +18 | [#330](https://www.skillleaderboard.com/skill/cbrock84-headcount) | [Guide](https://www.skillleaderboard.com/skill/cbrock84-headcount#setup-heading) |
+| frontend-design | Claude | 214,429 | +2,046 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) | [Guide](https://www.skillleaderboard.com/skill/anthropics-skills#setup-heading) |
+| web-design-guidelines | Claude, Codex | 36,649 | +267 | [#39](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/vercel-labs-agent-skills#setup-heading) |
+| modern-web-design | Claude, Factory Droid | 1,624 | +40 | [#459](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills) | [Guide](https://www.skillleaderboard.com/skill/freshtechbro-claudedesignskills#setup-heading) |
+| landing-page-design | Claude, Codex, Grok Build | 18,142 | +181 | [#69](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills) | [Guide](https://www.skillleaderboard.com/skill/elayadesign-ai-design-skills#setup-heading) |
+| gemini-frontend-design | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/google-gemini-demolab) | 12,577 | +2,038 | [#98](https://www.skillleaderboard.com/skill/google-gemini-demolab) | [Guide](https://www.skillleaderboard.com/skill/google-gemini-demolab#setup-heading) |
+| web-design-reviewer | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,631 | +181 | [#33](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
+| ui-design-system | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,869 | +218 | [#48](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
+| frontend-design-review | Claude, Grok Build, Gemini CLI [+2](https://www.skillleaderboard.com/skill/microsoft-skills) | 3,403 | +26 | [#278](https://www.skillleaderboard.com/skill/microsoft-skills) | [Guide](https://www.skillleaderboard.com/skill/microsoft-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 

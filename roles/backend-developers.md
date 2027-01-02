@@ -2,45 +2,44 @@
 
 # Agent skill repositories for Backend Developers
 
-**January 1, 2027** · 33 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/backend-developers)
+**January 2, 2027** · 32 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/backend-developers)
 
 Design APIs, work with databases and test server-side changes. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 214,170 | +1,962 | +10,722 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
-| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,863 | +67 | +285 | [#96](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
-| [dotnet/skills](https://github.com/dotnet/skills) | Build, modernize, and troubleshoot .NET applications. | 6,671 | +39 | +234 | [#173](https://www.skillleaderboard.com/skill/dotnet-skills) |
-| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,512 | +23 | +59 | [#176](https://www.skillleaderboard.com/skill/browser-act-skills) |
-| [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) | Build, test, and optimize Go applications. | 4,228 | +24 | +201 | [#231](https://www.skillleaderboard.com/skill/samber-cc-skills-golang) |
-| [Dimillian/Skills](https://github.com/Dimillian/Skills) | Build Apple apps, review code, and plan refactors. | 4,087 | +9 | +38 | [#236](https://www.skillleaderboard.com/skill/Dimillian-Skills) |
-| [cloudflare/skills](https://github.com/cloudflare/skills) | Build and operate applications on Cloudflare. | 3,832 | +48 | +257 | [#257](https://www.skillleaderboard.com/skill/cloudflare-skills) |
-| [browserbase/skills](https://github.com/browserbase/skills) | Automate, trace, and test browser workflows with Browserbase. | 3,776 | +4 | +15 | [#262](https://www.skillleaderboard.com/skill/browserbase-skills) |
-| [ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) | Apply design and refactoring tips from coding books. | 3,599 | +29 | +190 | [#268](https://www.skillleaderboard.com/skill/ciembor-agent-rules-books) |
-| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase apps and optimize PostgreSQL. | 3,330 | +44 | +151 | [#286](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
-| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and record decisions. | 3,313 | +9 | +17 | [#288](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
-| [apify/agent-skills](https://github.com/apify/agent-skills) | Build web scrapers and automation with Apify. | 2,563 | +10 | +31 | [#338](https://www.skillleaderboard.com/skill/apify-agent-skills) |
-| [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices) | Design and audit reliable agent architectures. | 2,487 | +7 | +36 | [#349](https://www.skillleaderboard.com/skill/DenisSergeevitch-agents-best-practices) |
-| [Sahir619/fable-method](https://github.com/Sahir619/fable-method) | Guide agents to solve problems and verify results. | 2,337 | +5 | +8 | [#366](https://www.skillleaderboard.com/skill/Sahir619-fable-method) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 214,429 | +2,046 | +10,524 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Develop, test, and operate full-stack applications. | 12,865 | +63 | +269 | [#96](https://www.skillleaderboard.com/skill/Jeffallan-claude-skills) |
+| [dotnet/skills](https://github.com/dotnet/skills) | Build, modernize, and troubleshoot .NET applications. | 6,674 | +37 | +233 | [#172](https://www.skillleaderboard.com/skill/dotnet-skills) |
+| [browser-act/skills](https://github.com/browser-act/skills) | Automate browser workflows and extract website data. | 6,512 | +20 | +55 | [#175](https://www.skillleaderboard.com/skill/browser-act-skills) |
+| [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) | Build, test, and optimize Go applications. | 4,228 | +24 | +181 | [#231](https://www.skillleaderboard.com/skill/samber-cc-skills-golang) |
+| [Dimillian/Skills](https://github.com/Dimillian/Skills) | Build Apple apps, review code, and plan refactors. | 4,088 | +7 | +38 | [#236](https://www.skillleaderboard.com/skill/Dimillian-Skills) |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | Build and operate applications on Cloudflare. | 3,836 | +48 | +248 | [#257](https://www.skillleaderboard.com/skill/cloudflare-skills) |
+| [browserbase/skills](https://github.com/browserbase/skills) | Automate, trace, and test browser workflows with Browserbase. | 3,782 | +10 | +21 | [#261](https://www.skillleaderboard.com/skill/browserbase-skills) |
+| [ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) | Apply design and refactoring tips from coding books. | 3,607 | +34 | +189 | [#267](https://www.skillleaderboard.com/skill/ciembor-agent-rules-books) |
+| [supabase/agent-skills](https://github.com/supabase/agent-skills) | Build Supabase apps and optimize PostgreSQL. | 3,336 | +48 | +153 | [#284](https://www.skillleaderboard.com/skill/supabase-agent-skills) |
+| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and record decisions. | 3,313 | +9 | +17 | [#287](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
+| [apify/agent-skills](https://github.com/apify/agent-skills) | Build web scrapers and automation with Apify. | 2,563 | +10 | +30 | [#337](https://www.skillleaderboard.com/skill/apify-agent-skills) |
+| [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices) | Design and audit reliable agent architectures. | 2,489 | +9 | +37 | [#348](https://www.skillleaderboard.com/skill/DenisSergeevitch-agents-best-practices) |
+| [Sahir619/fable-method](https://github.com/Sahir619/fable-method) | Guide agents to solve problems and verify results. | 2,338 | +5 | +8 | [#367](https://www.skillleaderboard.com/skill/Sahir619-fable-method) |
 | [asuojun/claude-vision-skill](https://github.com/asuojun/claude-vision-skill) | Give text-only models image understanding through vision APIs. | 2,282 | -1 | -4 | [#371](https://www.skillleaderboard.com/skill/asuojun-claude-vision-skill) |
-| [xu-xiang/everything-claude-code-zh](https://github.com/xu-xiang/everything-claude-code-zh) | Browse localized development workflows for coding agents. | 2,076 | +11 | +24 | [#392](https://www.skillleaderboard.com/skill/xu-xiang-everything-claude-code-zh) |
-| [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) | Research products and optimize online store growth. | 2,015 | +118 | +421 | [#398](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) |
-| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,901 | +2 | +10 | [#414](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
-| [imxv/Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills) | Render Mermaid diagrams as images or terminal art. | 1,631 | +8 | +31 | [#458](https://www.skillleaderboard.com/skill/imxv-Pretty-mermaid-skills) |
-| [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) | Delegate code analysis and editing to Codex CLI. | 1,493 | 0 | +4 | [#479](https://www.skillleaderboard.com/skill/skills-directory-skill-codex) |
-| [WhiteNightShadow/hello&#95;js&#95;reverse&#95;skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Collect authorized API data and diagnose request failures. | 1,485 | +7 | +38 | [#482](https://www.skillleaderboard.com/skill/WhiteNightShadow-hello_js_reverse_skill) |
-| [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) | Write and audit web applications for security flaws. | 1,476 | +2 | +31 | [#486](https://www.skillleaderboard.com/skill/BehiSecc-VibeSec-Skill) |
-| [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | Build and troubleshoot Unity games and services. | 1,455 | +23 | +108 | [#492](https://www.skillleaderboard.com/skill/Unity-Technologies-skills) |
-| [CloudAI-X/claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2) | Design, build, and test software projects. | 1,431 | +4 | +9 | [#497](https://www.skillleaderboard.com/skill/CloudAI-X-claude-workflow-v2) |
-| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,415 | +17 | +115 | [#503](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
-| [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | Give AI agents phone numbers for calls and messages. | 1,305 | +144 | +1,294 | [#540](https://www.skillleaderboard.com/skill/AgentPhone-AI-skills) |
-| [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) | Coordinate coding agents and verify their work. | 1,285 | +3 | +21 | [#547](https://www.skillleaderboard.com/skill/modu-ai-moai-adk) |
-| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | Migrate Kotlin projects and improve build tooling. | 1,203 | +9 | +50 | [#583](https://www.skillleaderboard.com/skill/Kotlin-kotlin-agent-skills) |
+| [xu-xiang/everything-claude-code-zh](https://github.com/xu-xiang/everything-claude-code-zh) | Browse localized development workflows for coding agents. | 2,076 | +8 | +24 | [#392](https://www.skillleaderboard.com/skill/xu-xiang-everything-claude-code-zh) |
+| [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) | Research products and optimize online store growth. | 2,022 | +109 | +419 | [#396](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) |
+| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,902 | +2 | +10 | [#413](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
+| [imxv/Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills) | Render Mermaid diagrams as images or terminal art. | 1,632 | +6 | +31 | [#458](https://www.skillleaderboard.com/skill/imxv-Pretty-mermaid-skills) |
+| [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) | Delegate code analysis and editing to Codex CLI. | 1,495 | +2 | +7 | [#479](https://www.skillleaderboard.com/skill/skills-directory-skill-codex) |
+| [WhiteNightShadow/hello&#95;js&#95;reverse&#95;skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Collect authorized API data and diagnose request failures. | 1,487 | +9 | +37 | [#483](https://www.skillleaderboard.com/skill/WhiteNightShadow-hello_js_reverse_skill) |
+| [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) | Write and audit web applications for security flaws. | 1,476 | +2 | +30 | [#487](https://www.skillleaderboard.com/skill/BehiSecc-VibeSec-Skill) |
+| [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | Build and troubleshoot Unity games and services. | 1,462 | +28 | +114 | [#490](https://www.skillleaderboard.com/skill/Unity-Technologies-skills) |
+| [CloudAI-X/claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2) | Design, build, and test software projects. | 1,431 | +3 | +9 | [#498](https://www.skillleaderboard.com/skill/CloudAI-X-claude-workflow-v2) |
+| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,417 | +18 | +112 | [#504](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
+| [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | Give AI agents phone numbers for calls and messages. | 1,315 | +135 | +1,304 | [#538](https://www.skillleaderboard.com/skill/AgentPhone-AI-skills) |
+| [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) | Coordinate coding agents and verify their work. | 1,286 | +3 | +22 | [#549](https://www.skillleaderboard.com/skill/modu-ai-moai-adk) |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | Migrate Kotlin projects and improve build tooling. | 1,204 | +9 | +51 | [#585](https://www.skillleaderboard.com/skill/Kotlin-kotlin-agent-skills) |
 | [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | Design and troubleshoot infrastructure across AWS services. | 1,175 | -1 | -1 | [#591](https://www.skillleaderboard.com/skill/itsmostafa-aws-agent-skills) |
-| [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | Build websites, generate assets, and deploy services. | 1,168 | +7 | +34 | [#593](https://www.skillleaderboard.com/skill/jezweb-claude-skills) |
-| [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | Review code and document security findings. | 1,068 | +2 | +9 | [#614](https://www.skillleaderboard.com/skill/RuoJi6-audit-skills) |
-| [nashsu/autocli-skill](https://github.com/nashsu/autocli-skill) | Search, publish, and extract content across websites. | 939 | -1 | 0 | [#642](https://www.skillleaderboard.com/skill/nashsu-autocli-skill) |
-| [dmmulroy/cloudflare-skill](https://github.com/dmmulroy/cloudflare-skill) | Build and deploy applications on Cloudflare. | 726 | +1 | -1 | [#698](https://www.skillleaderboard.com/skill/dmmulroy-cloudflare-skill) |
+| [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | Build websites, generate assets, and deploy services. | 1,169 | +9 | +34 | [#593](https://www.skillleaderboard.com/skill/jezweb-claude-skills) |
+| [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | Review code and document security findings. | 1,068 | +2 | +9 | [#616](https://www.skillleaderboard.com/skill/RuoJi6-audit-skills) |
+| [nashsu/autocli-skill](https://github.com/nashsu/autocli-skill) | Search, publish, and extract content across websites. | 939 | -1 | 0 | [#645](https://www.skillleaderboard.com/skill/nashsu-autocli-skill) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

@@ -2,16 +2,16 @@
 
 # Healthcare skill repositories
 
-**January 1, 2027** · 4 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/healthcare)
+**January 2, 2027** · 4 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/healthcare)
 
 Includes primary and secondary Healthcare tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,344 | +621 | +3,086 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
-| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | Analyze biomedical data for clinical research. | 3,166 | +11 | +33 | [#296](https://www.skillleaderboard.com/skill/FreedomIntelligence-OpenClaw-Medical-Skills) |
-| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | Plan biomedical studies, analyze data, and draft papers. | 2,189 | +15 | +87 | [#380](https://www.skillleaderboard.com/skill/aipoch-medical-research-skills) |
-| [huang-sir1/radiology-skills](https://github.com/huang-sir1/radiology-skills) | Design, analyze, and review medical imaging research. | 1,922 | +1 | -66 | [#410](https://www.skillleaderboard.com/skill/huang-sir1-radiology-skills) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,430 | +640 | +3,010 | [#26](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
+| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | Analyze biomedical data for clinical research. | 3,166 | +11 | +34 | [#295](https://www.skillleaderboard.com/skill/FreedomIntelligence-OpenClaw-Medical-Skills) |
+| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | Plan biomedical studies, analyze data, and draft papers. | 2,192 | +18 | +89 | [#380](https://www.skillleaderboard.com/skill/aipoch-medical-research-skills) |
+| [huang-sir1/radiology-skills](https://github.com/huang-sir1/radiology-skills) | Design, analyze, and review medical imaging research. | 1,922 | +1 | -67 | [#410](https://www.skillleaderboard.com/skill/huang-sir1-radiology-skills) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

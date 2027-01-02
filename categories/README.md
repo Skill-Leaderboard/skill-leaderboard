@@ -2,7 +2,7 @@
 
 # Agent skills by task and category
 
-**January 1, 2027**
+**January 2, 2027**
 
 ## Individual skills by task
 
@@ -14,8 +14,8 @@ Counts include both primary and secondary categories. A repository can appear mo
 
 | Browse | Repositories | Live rankings |
 |:---|---:|:---|
-| [Agent Orchestration](agent-orchestration.md) | 46 | [Open](https://www.skillleaderboard.com/category/agent-orchestration) |
-| [Backend](backend.md) | 16 | [Open](https://www.skillleaderboard.com/category/backend) |
+| [Agent Orchestration](agent-orchestration.md) | 47 | [Open](https://www.skillleaderboard.com/category/agent-orchestration) |
+| [Backend](backend.md) | 15 | [Open](https://www.skillleaderboard.com/category/backend) |
 | [Blockchain](blockchain.md) | 6 | [Open](https://www.skillleaderboard.com/category/blockchain) |
 | [Browser Automation](browser-automation.md) | 15 | [Open](https://www.skillleaderboard.com/category/browser-automation) |
 | [Business](business.md) | 36 | [Open](https://www.skillleaderboard.com/category/business) |
@@ -23,10 +23,10 @@ Counts include both primary and secondary categories. A repository can appear mo
 | [Data](data.md) | 59 | [Open](https://www.skillleaderboard.com/category/data) |
 | [Databases](databases.md) | 10 | [Open](https://www.skillleaderboard.com/category/databases) |
 | [Design](design.md) | 135 | [Open](https://www.skillleaderboard.com/category/design) |
-| [DevOps](devops.md) | 31 | [Open](https://www.skillleaderboard.com/category/devops) |
+| [DevOps](devops.md) | 30 | [Open](https://www.skillleaderboard.com/category/devops) |
 | [Developer Tooling](developer-tooling.md) | 34 | [Open](https://www.skillleaderboard.com/category/developer-tooling) |
-| [Diagramming](diagramming.md) | 30 | [Open](https://www.skillleaderboard.com/category/diagramming) |
-| [Docs](docs.md) | 50 | [Open](https://www.skillleaderboard.com/category/docs) |
+| [Diagramming](diagramming.md) | 29 | [Open](https://www.skillleaderboard.com/category/diagramming) |
+| [Docs](docs.md) | 51 | [Open](https://www.skillleaderboard.com/category/docs) |
 | [Finance](finance.md) | 26 | [Open](https://www.skillleaderboard.com/category/finance) |
 | [Gaming](gaming.md) | 22 | [Open](https://www.skillleaderboard.com/category/gaming) |
 | [Healthcare](healthcare.md) | 4 | [Open](https://www.skillleaderboard.com/category/healthcare) |
@@ -35,7 +35,7 @@ Counts include both primary and secondary categories. A repository can appear mo
 | [Legal](legal.md) | 10 | [Open](https://www.skillleaderboard.com/category/legal) |
 | [Lifestyle](lifestyle.md) | 16 | [Open](https://www.skillleaderboard.com/category/lifestyle) |
 | [Marketing](marketing.md) | 100 | [Open](https://www.skillleaderboard.com/category/marketing) |
-| [Media](media.md) | 124 | [Open](https://www.skillleaderboard.com/category/media) |
+| [Media](media.md) | 125 | [Open](https://www.skillleaderboard.com/category/media) |
 | [Mobile](mobile.md) | 35 | [Open](https://www.skillleaderboard.com/category/mobile) |
 | [Presentations](presentations.md) | 32 | [Open](https://www.skillleaderboard.com/category/presentations) |
 | [Product](product.md) | 28 | [Open](https://www.skillleaderboard.com/category/product) |
@@ -43,11 +43,11 @@ Counts include both primary and secondary categories. A repository can appear mo
 | [Research](research.md) | 94 | [Open](https://www.skillleaderboard.com/category/research) |
 | [Sales](sales.md) | 15 | [Open](https://www.skillleaderboard.com/category/sales) |
 | [Science](science.md) | 29 | [Open](https://www.skillleaderboard.com/category/science) |
-| [Security](security.md) | 31 | [Open](https://www.skillleaderboard.com/category/security) |
+| [Security](security.md) | 30 | [Open](https://www.skillleaderboard.com/category/security) |
 | [Skill Creation](skill-creation.md) | 32 | [Open](https://www.skillleaderboard.com/category/skill-creation) |
 | [Skill Management](skill-management.md) | 9 | [Open](https://www.skillleaderboard.com/category/skill-management) |
 | [Software Engineering](software-engineering.md) | 149 | [Open](https://www.skillleaderboard.com/category/software-engineering) |
-| [Testing](testing.md) | 48 | [Open](https://www.skillleaderboard.com/category/testing) |
+| [Testing](testing.md) | 49 | [Open](https://www.skillleaderboard.com/category/testing) |
 | [Token Optimization](token-optimization.md) | 8 | [Open](https://www.skillleaderboard.com/category/token-optimization) |
 | [Writing](writing.md) | 92 | [Open](https://www.skillleaderboard.com/category/writing) |
 

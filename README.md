@@ -4,17 +4,17 @@
 
 Find AI agent skills for Claude Code, Codex, GitHub Copilot and more. Read the original SKILL.md and check setup requirements before installing.
 
-**47,690 skill files** across **700 repositories** · January 1, 2027
+**47,783 skill files** across **700 repositories** · January 2, 2027
 
 [Search Skill Leaderboard](https://www.skillleaderboard.com/) · [Browse by task or agent](https://www.skillleaderboard.com/best) · [See demos and examples](https://www.skillleaderboard.com/showroom)
 
 ## Gaining stars outside the top 50
 
-**8 of the 20** biggest seven-day gainers rank outside the top 50 by total stars. Here are the leaders from that group.
+**10 of the 20** biggest seven-day gainers rank outside the top 50 by total stars. Here are the leaders from that group.
 
-- **[0x0funky/agent-sprite-forge](https://www.skillleaderboard.com/skill/0x0funky-agent-sprite-forge)** (+9,044 stars) · Turn character images into animated game sprites.
-- **[DeadInternetStudios/wet-pixels](https://www.skillleaderboard.com/skill/DeadInternetStudios-wet-pixels)** (+4,648 stars) · Draw, inspect, animate and export pixel art for games.
-- **[Leonxlnx/cinetic](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic)** (+4,327 stars) · Create cinematic product launches and update videos.
+- **[0x0funky/agent-sprite-forge](https://www.skillleaderboard.com/skill/0x0funky-agent-sprite-forge)** (+9,256 stars) · Turn character images into animated game sprites.
+- **[DeadInternetStudios/wet-pixels](https://www.skillleaderboard.com/skill/DeadInternetStudios-wet-pixels)** (+5,728 stars) · Draw, inspect, animate and export pixel art for games.
+- **[Leonxlnx/cinetic](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic)** (+4,155 stars) · Create cinematic product launches and update videos.
 
 [Compare weekly gains](growth/weekly.md) · [See percentage growth](https://www.skillleaderboard.com/trending) · [Browse new repositories](https://www.skillleaderboard.com/new)
 
@@ -52,16 +52,16 @@ Stars measure interest in a repository. Open a global rank to see its individual
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 364,129 | +6,691 | +26,623 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [obra/superpowers](https://github.com/obra/superpowers) | Plan engineering work and coordinate parallel agents. | 346,751 | +3,070 | +15,779 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Clarify requirements and keep code changes focused. | 244,397 | +1,234 | +6,455 | [#3](https://www.skillleaderboard.com/skill/multica-ai-andrej-karpathy-skills) |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Audit repository quality and track technical debt. | 223,497 | +3,835 | +20,213 | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
-| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 214,170 | +1,962 | +10,722 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design interfaces and generate tailored design systems. | 177,669 | +6,106 | +20,407 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Map codebases into navigable knowledge graphs. | 167,796 | +2,873 | +11,731 | [#7](https://www.skillleaderboard.com/skill/Graphify-Labs-graphify) |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Plan, review, test, and ship software with specialist agents. | 146,749 | +956 | +3,520 | [#8](https://www.skillleaderboard.com/skill/garrytan-gstack) |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Build company websites with cohesive visual design. | 136,107 | +2,569 | +11,716 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Audit UX and refine frontend design. | 134,884 | +4,002 | +14,271 | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Design codebases and review implementations. | 365,581 | +7,789 | +27,263 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| [obra/superpowers](https://github.com/obra/superpowers) | Plan engineering work and coordinate parallel agents. | 347,197 | +3,269 | +15,270 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Clarify requirements and keep code changes focused. | 244,666 | +1,407 | +6,466 | [#3](https://www.skillleaderboard.com/skill/multica-ai-andrej-karpathy-skills) |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Audit repository quality and track technical debt. | 224,207 | +4,303 | +20,172 | [#4](https://www.skillleaderboard.com/skill/DietrichGebert-ponytail) |
+| [anthropics/skills](https://github.com/anthropics/skills) | Create docs, design UIs, and automate workflows. | 214,429 | +2,046 | +10,524 | [#5](https://www.skillleaderboard.com/skill/anthropics-skills) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design interfaces and generate tailored design systems. | 178,287 | +5,926 | +20,302 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Map codebases into navigable knowledge graphs. | 168,390 | +3,292 | +11,877 | [#7](https://www.skillleaderboard.com/skill/Graphify-Labs-graphify) |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Plan, review, test, and ship software with specialist agents. | 146,981 | +1,123 | +3,641 | [#8](https://www.skillleaderboard.com/skill/garrytan-gstack) |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Build company websites with cohesive visual design. | 136,463 | +2,721 | +11,460 | [#9](https://www.skillleaderboard.com/skill/Leonxlnx-taste-skill) |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Audit UX and refine frontend design. | 135,303 | +4,230 | +13,999 | [#10](https://www.skillleaderboard.com/skill/pbakaus-impeccable) |
 
 [Browse all 700 repositories by category](https://www.skillleaderboard.com/repositories)
 
@@ -69,11 +69,11 @@ Stars measure interest in a repository. Open a global rank to see its individual
 
 | Repository | Primary category | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Gaming | 16,387 | +9,044 | +10,079 | [#77](https://www.skillleaderboard.com/skill/0x0funky-agent-sprite-forge) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Software Engineering | 364,129 | +6,691 | +26,623 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design | 177,669 | +6,106 | +20,407 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Gaming | 4,648 | +4,648 | +4,648 | [#218](https://www.skillleaderboard.com/skill/DeadInternetStudios-wet-pixels) |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Media | 17,155 | +4,327 | +15,512 | [#75](https://www.skillleaderboard.com/skill/Leonxlnx-cinetic) |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Gaming | 16,961 | +9,256 | +10,622 | [#75](https://www.skillleaderboard.com/skill/0x0funky-agent-sprite-forge) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Software Engineering | 365,581 | +7,789 | +27,263 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design | 178,287 | +5,926 | +20,302 | [#6](https://www.skillleaderboard.com/skill/nextlevelbuilder-ui-ux-pro-max-skill) |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Gaming | 5,728 | +5,728 | +5,728 | [#191](https://www.skillleaderboard.com/skill/DeadInternetStudios-wet-pixels) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Media | 118,579 | +4,427 | +23,437 | [#13](https://www.skillleaderboard.com/skill/heygen-com-hyperframes) |
 
 [Weekly growth](growth/weekly.md) · [Monthly growth](growth/monthly.md) · [How rankings work](METHODOLOGY.md)
 

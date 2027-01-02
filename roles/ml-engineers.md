@@ -2,27 +2,27 @@
 
 # Agent skill repositories for ML Engineers
 
-**January 1, 2027** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/ml-engineers)
+**January 2, 2027** · 15 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/ml-engineers)
 
 Prepare datasets, run experiments and compare model performance. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,344 | +621 | +3,086 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Coordinate research, experiments, and paper writing. | 21,604 | +278 | +1,310 | [#64](https://www.skillleaderboard.com/skill/wanshuiyin-Auto-claude-code-research-in-sleep) |
-| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,598 | +16 | +126 | [#69](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Train, evaluate, and research machine learning models. | 15,570 | +119 | +595 | [#81](https://www.skillleaderboard.com/skill/Orchestra-Research-AI-Research-SKILLs) |
-| [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | Draft and refine research papers and supporting evidence. | 9,332 | +105 | +588 | [#131](https://www.skillleaderboard.com/skill/Master-cai-Research-Paper-Writing-Skills) |
-| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Optimize the serving speed of local LLMs. | 3,919 | +58 | +889 | [#252](https://www.skillleaderboard.com/skill/sybil-solutions-inference-optimisation-skill) |
-| [xstongxue/best-skills](https://github.com/xstongxue/best-skills) | Draft research papers and create project documentation. | 3,332 | +12 | +76 | [#285](https://www.skillleaderboard.com/skill/xstongxue-best-skills) |
-| [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills) | Build apps and automate document and media tasks. | 2,264 | +1 | +18 | [#373](https://www.skillleaderboard.com/skill/mrgoonie-claudekit-skills) |
-| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,901 | +2 | +10 | [#414](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
-| [PrathamLearnsToCode/paper2code](https://github.com/PrathamLearnsToCode/paper2code) | Turn research papers into Python code with citations. | 1,562 | +4 | +9 | [#467](https://www.skillleaderboard.com/skill/PrathamLearnsToCode-paper2code) |
-| [huangkiki/dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) | Find, review, and organize academic papers. | 1,423 | +6 | +38 | [#499](https://www.skillleaderboard.com/skill/huangkiki-dailypaper-skills) |
-| [pinchbench/skill](https://github.com/pinchbench/skill) | Benchmark agents on practical multi-step tasks. | 1,405 | +6 | +16 | [#506](https://www.skillleaderboard.com/skill/pinchbench-skill) |
-| [BBuf/AI-Infra-Auto-Driven-SKILLS](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) | Benchmark, profile, and troubleshoot LLM serving infrastructure. | 1,349 | +21 | +143 | [#521](https://www.skillleaderboard.com/skill/BBuf-AI-Infra-Auto-Driven-SKILLS) |
-| [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | Build applications with Gemma and fine-tune models. | 1,159 | +4 | +18 | [#598](https://www.skillleaderboard.com/skill/google-gemma-gemma-skills) |
-| [SynaLinks/synalinks-skills](https://github.com/SynaLinks/synalinks-skills) | Build neuro-symbolic AI agents with Synalinks. | 909 | 0 | -2 | [#653](https://www.skillleaderboard.com/skill/SynaLinks-synalinks-skills) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,430 | +640 | +3,010 | [#26](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Coordinate research, experiments, and paper writing. | 21,628 | +285 | +1,261 | [#63](https://www.skillleaderboard.com/skill/wanshuiyin-Auto-claude-code-research-in-sleep) |
+| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,603 | +19 | +123 | [#68](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | Train, evaluate, and research machine learning models. | 15,582 | +119 | +589 | [#80](https://www.skillleaderboard.com/skill/Orchestra-Research-AI-Research-SKILLs) |
+| [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | Draft and refine research papers and supporting evidence. | 9,345 | +109 | +568 | [#130](https://www.skillleaderboard.com/skill/Master-cai-Research-Paper-Writing-Skills) |
+| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Optimize the serving speed of local LLMs. | 3,925 | +57 | +750 | [#251](https://www.skillleaderboard.com/skill/sybil-solutions-inference-optimisation-skill) |
+| [xstongxue/best-skills](https://github.com/xstongxue/best-skills) | Draft research papers and create project documentation. | 3,334 | +14 | +70 | [#285](https://www.skillleaderboard.com/skill/xstongxue-best-skills) |
+| [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills) | Build apps and automate document and media tasks. | 2,264 | 0 | +19 | [#374](https://www.skillleaderboard.com/skill/mrgoonie-claudekit-skills) |
+| [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | Design and optimize PostgreSQL databases and queries. | 1,902 | +2 | +10 | [#413](https://www.skillleaderboard.com/skill/timescale-pg-aiguide) |
+| [PrathamLearnsToCode/paper2code](https://github.com/PrathamLearnsToCode/paper2code) | Turn research papers into Python code with citations. | 1,562 | +5 | +9 | [#467](https://www.skillleaderboard.com/skill/PrathamLearnsToCode-paper2code) |
+| [huangkiki/dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) | Find, review, and organize academic papers. | 1,423 | +6 | +37 | [#502](https://www.skillleaderboard.com/skill/huangkiki-dailypaper-skills) |
+| [pinchbench/skill](https://github.com/pinchbench/skill) | Benchmark agents on practical multi-step tasks. | 1,404 | +4 | +15 | [#507](https://www.skillleaderboard.com/skill/pinchbench-skill) |
+| [BBuf/AI-Infra-Auto-Driven-SKILLS](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) | Benchmark, profile, and troubleshoot LLM serving infrastructure. | 1,351 | +23 | +143 | [#521](https://www.skillleaderboard.com/skill/BBuf-AI-Infra-Auto-Driven-SKILLS) |
+| [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | Build applications with Gemma and fine-tune models. | 1,160 | +5 | +18 | [#598](https://www.skillleaderboard.com/skill/google-gemma-gemma-skills) |
+| [SynaLinks/synalinks-skills](https://github.com/SynaLinks/synalinks-skills) | Build neuro-symbolic AI agents with Synalinks. | 910 | +1 | -1 | [#656](https://www.skillleaderboard.com/skill/SynaLinks-synalinks-skills) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

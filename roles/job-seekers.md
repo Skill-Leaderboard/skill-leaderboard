@@ -2,25 +2,25 @@
 
 # Agent skill repositories for Job Seekers
 
-**January 1, 2027** · 13 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/job-seekers)
+**January 2, 2027** · 13 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/job-seekers)
 
 Tailor a résumé, prepare for interviews and track applications. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 92,124 | +1,504 | +6,073 | [#16](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
-| [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) | Turn books and talks into reusable agent workflows. | 14,106 | +148 | +600 | [#88](https://www.skillleaderboard.com/skill/kangarooking-cangjie-skill) |
-| [tw93/Kami](https://github.com/tw93/Kami) | Lay out documents, presentations, and social cards. | 13,381 | +487 | +691 | [#93](https://www.skillleaderboard.com/skill/tw93-Kami) |
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Plan and write LinkedIn content in your voice. | 9,860 | +3,026 | +3,510 | [#126](https://www.skillleaderboard.com/skill/sergebulaev-linkedin-skills) |
-| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,792 | +33 | +188 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
-| [Hisn00w/ASu-skills](https://github.com/Hisn00w/ASu-skills) | Track job applications and prepare for interviews. | 7,269 | +87 | +508 | [#156](https://www.skillleaderboard.com/skill/Hisn00w-ASu-skills) |
-| [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | Tailor resumes and prepare job applications and interviews. | 3,825 | +74 | +393 | [#259](https://www.skillleaderboard.com/skill/Paramchoudhary-ResumeSkills) |
-| [himself65/finance-skills](https://github.com/himself65/finance-skills) | Analyze companies, markets, and trading strategies. | 3,775 | +46 | +142 | [#263](https://www.skillleaderboard.com/skill/himself65-finance-skills) |
-| [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill) | Prepare job applications and practice interview answers. | 2,680 | +19 | +81 | [#330](https://www.skillleaderboard.com/skill/noamseg-interview-coach-skill) |
-| [Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode) | Turn system structures into animated, explorable diagrams. | 1,357 | +46 | +303 | [#519](https://www.skillleaderboard.com/skill/Aryanutkarsh-SeeCode) |
-| [varunr89/resume-tailoring-skill](https://github.com/varunr89/resume-tailoring-skill) | Tailor resumes to jobs without inventing experience. | 972 | +10 | +55 | [#633](https://www.skillleaderboard.com/skill/varunr89-resume-tailoring-skill) |
-| [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill) | Create and compile documents with LaTeX. | 883 | +1 | +27 | [#662](https://www.skillleaderboard.com/skill/ndpvt-web-latex-document-skill) |
-| [agentenatalie/get-job.skill](https://github.com/agentenatalie/get-job.skill) | Research roles, revise a résumé, and rehearse interviews. | 817 | +4 | +27 | [#680](https://www.skillleaderboard.com/skill/agentenatalie-get-job.skill) |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Evaluate job openings and tailor application materials. | 92,390 | +1,644 | +6,107 | [#15](https://www.skillleaderboard.com/skill/career-ops-hq-career-ops) |
+| [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) | Turn books and talks into reusable agent workflows. | 14,123 | +160 | +591 | [#88](https://www.skillleaderboard.com/skill/kangarooking-cangjie-skill) |
+| [tw93/Kami](https://github.com/tw93/Kami) | Lay out documents, presentations, and social cards. | 13,391 | +496 | +685 | [#93](https://www.skillleaderboard.com/skill/tw93-Kami) |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Plan and write LinkedIn content in your voice. | 10,045 | +3,120 | +3,667 | [#125](https://www.skillleaderboard.com/skill/sergebulaev-linkedin-skills) |
+| [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | Find and use Korean public and commercial services. | 8,790 | +28 | +179 | [#135](https://www.skillleaderboard.com/skill/NomaDamas-k-skill) |
+| [Hisn00w/ASu-skills](https://github.com/Hisn00w/ASu-skills) | Track job applications and prepare for interviews. | 7,275 | +84 | +494 | [#155](https://www.skillleaderboard.com/skill/Hisn00w-ASu-skills) |
+| [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | Tailor resumes and prepare job applications and interviews. | 3,843 | +84 | +394 | [#256](https://www.skillleaderboard.com/skill/Paramchoudhary-ResumeSkills) |
+| [himself65/finance-skills](https://github.com/himself65/finance-skills) | Analyze companies, markets, and trading strategies. | 3,780 | +50 | +143 | [#262](https://www.skillleaderboard.com/skill/himself65-finance-skills) |
+| [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill) | Prepare job applications and practice interview answers. | 2,684 | +21 | +78 | [#329](https://www.skillleaderboard.com/skill/noamseg-interview-coach-skill) |
+| [Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode) | Turn system structures into animated, explorable diagrams. | 1,358 | +44 | +299 | [#519](https://www.skillleaderboard.com/skill/Aryanutkarsh-SeeCode) |
+| [varunr89/resume-tailoring-skill](https://github.com/varunr89/resume-tailoring-skill) | Tailor resumes to jobs without inventing experience. | 976 | +14 | +58 | [#634](https://www.skillleaderboard.com/skill/varunr89-resume-tailoring-skill) |
+| [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill) | Create and compile documents with LaTeX. | 886 | +2 | +27 | [#663](https://www.skillleaderboard.com/skill/ndpvt-web-latex-document-skill) |
+| [agentenatalie/get-job.skill](https://github.com/agentenatalie/get-job.skill) | Research roles, revise a résumé, and rehearse interviews. | 817 | +3 | +25 | [#681](https://www.skillleaderboard.com/skill/agentenatalie-get-job.skill) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

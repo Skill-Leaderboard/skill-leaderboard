@@ -2,7 +2,7 @@
 
 # Best AI agent skills for code review
 
-**January 1, 2027** · 10 matches from 47,690 indexed skill files
+**January 2, 2027** · 10 matches from 47,783 indexed skill files
 
 Review a diff, find regressions and turn review comments into concrete changes. [Explore the Code and PR review leaderboard](https://www.skillleaderboard.com/best/code-review).
 
@@ -33,16 +33,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| code-review | Claude, Codex, Grok Build [+6](https://www.skillleaderboard.com/skill/mattpocock-skills) | 364,129 | +6,691 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) | [Guide](https://www.skillleaderboard.com/skill/mattpocock-skills#setup-heading) |
-| receiving-code-review | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/obra-superpowers) | 346,751 | +3,070 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) | [Guide](https://www.skillleaderboard.com/skill/obra-superpowers#setup-heading) |
-| requesting-code-review | Claude, Codex, Grok Build [+14](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis) | 1,482 | +9 | [#484](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis) | [Guide](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis#setup-heading) |
-| code-reviewer | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,827 | +197 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
-| code-review-and-quality | Claude, Codex, Grok Build [+7](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) | 127,770 | +1,025 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/addyosmani-agent-skills#setup-heading) |
-| sql-code-review | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,607 | +176 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
-| code-review-web | Claude, Codex, Pi | 1,237 | +18 | [#571](https://www.skillleaderboard.com/skill/rampstackco-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/rampstackco-claude-skills#setup-heading) |
-| gerrit-code-review | Claude, Codex, Gemini CLI [+4](https://www.skillleaderboard.com/skill/google-skills) | 28,053 | +398 | [#55](https://www.skillleaderboard.com/skill/google-skills) | [Guide](https://www.skillleaderboard.com/skill/google-skills#setup-heading) |
-| pr-review | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) | 14,037 | +6 | [#89](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) | [Guide](https://www.skillleaderboard.com/skill/MiniMax-AI-skills#setup-heading) |
-| code-review-expert | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) | 4,019 | -1 | [#241](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) | [Guide](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills#setup-heading) |
+| code-review | Claude, Codex, Grok Build [+6](https://www.skillleaderboard.com/skill/mattpocock-skills) | 365,581 | +7,789 | [#1](https://www.skillleaderboard.com/skill/mattpocock-skills) | [Guide](https://www.skillleaderboard.com/skill/mattpocock-skills#setup-heading) |
+| receiving-code-review | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/obra-superpowers) | 347,197 | +3,269 | [#2](https://www.skillleaderboard.com/skill/obra-superpowers) | [Guide](https://www.skillleaderboard.com/skill/obra-superpowers#setup-heading) |
+| requesting-code-review | Claude, Codex, Grok Build [+14](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis) | 1,490 | +16 | [#481](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis) | [Guide](https://www.skillleaderboard.com/skill/GanyuanRan-Aegis#setup-heading) |
+| code-reviewer | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,869 | +218 | [#48](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
+| code-review-and-quality | Claude, Codex, Grok Build [+7](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) | 128,002 | +1,184 | [#12](https://www.skillleaderboard.com/skill/addyosmani-agent-skills) | [Guide](https://www.skillleaderboard.com/skill/addyosmani-agent-skills#setup-heading) |
+| sql-code-review | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/github-awesome-copilot) | 42,631 | +181 | [#33](https://www.skillleaderboard.com/skill/github-awesome-copilot) | [Guide](https://www.skillleaderboard.com/skill/github-awesome-copilot#setup-heading) |
+| code-review-web | Claude, Codex, Pi | 1,238 | +16 | [#572](https://www.skillleaderboard.com/skill/rampstackco-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/rampstackco-claude-skills#setup-heading) |
+| gerrit-code-review | Claude, Codex, Gemini CLI [+4](https://www.skillleaderboard.com/skill/google-skills) | 28,088 | +393 | [#54](https://www.skillleaderboard.com/skill/google-skills) | [Guide](https://www.skillleaderboard.com/skill/google-skills#setup-heading) |
+| pr-review | Claude, Codex, Grok Build [+1](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) | 14,038 | +5 | [#89](https://www.skillleaderboard.com/skill/MiniMax-AI-skills) | [Guide](https://www.skillleaderboard.com/skill/MiniMax-AI-skills#setup-heading) |
+| code-review-expert | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) | 4,018 | -2 | [#242](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills) | [Guide](https://www.skillleaderboard.com/skill/sanyuan0704-sanyuan-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 

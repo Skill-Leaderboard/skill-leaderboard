@@ -2,7 +2,7 @@
 
 # Best AI agent skills for social media marketing
 
-**January 1, 2027** · 10 matches from 47,690 indexed skill files
+**January 2, 2027** · 10 matches from 47,783 indexed skill files
 
 Plan a content calendar, adapt posts for each platform and measure engagement. [Explore the YouTube and social media leaderboard](https://www.skillleaderboard.com/best/social-media).
 
@@ -31,16 +31,16 @@ Stars, weekly changes and agent support belong to the parent repository. Follow 
 
 | Skill | Documented agents | Stars | 7d | Global rank | Setup |
 |:---|:---|---:|---:|---:|:---|
-| social-content | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,827 | +197 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
-| linkedin-marketing | Claude, Codex, Grok Build [+10](https://www.skillleaderboard.com/skill/anbeime-skill) | 10,926 | +159 | [#116](https://www.skillleaderboard.com/skill/anbeime-skill) | [Guide](https://www.skillleaderboard.com/skill/anbeime-skill#setup-heading) |
-| instagram-carousel | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| social-publishing | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
-| social-media-monitor | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) | 2,015 | +118 | [#398](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) | [Guide](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills#setup-heading) |
-| social-media-audit | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | 1,773 | +41 | [#432](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills#setup-heading) |
-| linkedin-content-repurposer | Claude, Codex, Grok Build [+7](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) | 1,457 | +35 | [#491](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) | [Guide](https://www.skillleaderboard.com/skill/borghei-Claude-Skills#setup-heading) |
-| tiktok-post | Claude, Codex, Grok Build | 14,902 | +879 | [#83](https://www.skillleaderboard.com/skill/MengTo-Skills) | [Guide](https://www.skillleaderboard.com/skill/MengTo-Skills#setup-heading) |
-| market-social | Claude | 3,095 | +27 | [#299](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-marketing-claude) | [Guide](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-marketing-claude#setup-heading) |
-| social-media-scheduler | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +13 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| social-content | Claude, Codex, Grok Build [+11](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | 31,869 | +218 | [#48](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills#setup-heading) |
+| linkedin-marketing | Claude, Codex, Grok Build [+10](https://www.skillleaderboard.com/skill/anbeime-skill) | 10,943 | +159 | [#115](https://www.skillleaderboard.com/skill/anbeime-skill) | [Guide](https://www.skillleaderboard.com/skill/anbeime-skill#setup-heading) |
+| instagram-carousel | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +11 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| social-publishing | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +11 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
+| social-media-monitor | Claude, Codex, Grok Build [+2](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) | 2,022 | +109 | [#396](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills) | [Guide](https://www.skillleaderboard.com/skill/nexscope-ai-eCommerce-Skills#setup-heading) |
+| social-media-audit | Claude, Codex, Grok Build [+8](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | 1,779 | +47 | [#431](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills) | [Guide](https://www.skillleaderboard.com/skill/mohitagw15856-pm-claude-skills#setup-heading) |
+| linkedin-content-repurposer | Claude, Codex, Grok Build [+7](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) | 1,461 | +38 | [#492](https://www.skillleaderboard.com/skill/borghei-Claude-Skills) | [Guide](https://www.skillleaderboard.com/skill/borghei-Claude-Skills#setup-heading) |
+| tiktok-post | Claude, Codex, Grok Build | 15,060 | +945 | [#82](https://www.skillleaderboard.com/skill/MengTo-Skills) | [Guide](https://www.skillleaderboard.com/skill/MengTo-Skills#setup-heading) |
+| market-social | Claude | 3,102 | +31 | [#298](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-marketing-claude) | [Guide](https://www.skillleaderboard.com/skill/zubair-trabzada-ai-marketing-claude#setup-heading) |
+| social-media-scheduler | Claude, Codex, Grok Build [+16](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | 2,296 | +11 | [#370](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills) | [Guide](https://www.skillleaderboard.com/skill/LeoYeAI-agent-master-skills#setup-heading) |
 
 The [recommendation API](https://www.skillleaderboard.com/developers) searches the full eligible catalog. This page preserves its order with no agent or category filter. [How matches work](../METHODOLOGY.md) · [Install the finder](../README.md#install-the-skill-finder)
 

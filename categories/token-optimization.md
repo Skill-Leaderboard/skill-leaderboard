@@ -2,20 +2,20 @@
 
 # Token Optimization skill repositories
 
-**January 1, 2027** · 8 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/token-optimization)
+**January 2, 2027** · 8 repositories · [Live leaderboard](https://www.skillleaderboard.com/category/token-optimization)
 
 Includes primary and secondary Token Optimization tags. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Reduce agent verbosity and context consumption. | 129,823 | +1,089 | +5,480 | [#11](https://www.skillleaderboard.com/skill/JuliusBrussee-caveman) |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Make agent responses concise, structured, and action-first. | 68,377 | +619 | +4,918 | [#26](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
-| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,598 | +16 | +126 | [#69](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
-| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and record decisions. | 3,313 | +9 | +17 | [#288](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
-| [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices) | Write and validate well-structured agent skills. | 2,341 | +5 | +40 | [#364](https://www.skillleaderboard.com/skill/mgechev-skills-best-practices) |
-| [caldoai/skills](https://github.com/caldoai/skills) | Refactor codebases for easier agent navigation and changes. | 1,721 | +2 | +105 | [#443](https://www.skillleaderboard.com/skill/caldoai-skills) |
-| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,415 | +17 | +115 | [#503](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
-| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,414 | +4 | +39 | [#504](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Reduce agent verbosity and context consumption. | 129,995 | +1,172 | +5,402 | [#11](https://www.skillleaderboard.com/skill/JuliusBrussee-caveman) |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Make agent responses concise, structured, and action-first. | 68,446 | +629 | +4,607 | [#25](https://www.skillleaderboard.com/skill/ayghri-i-have-adhd) |
+| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Design agent context, memory, and evaluation workflows. | 18,603 | +19 | +123 | [#68](https://www.skillleaderboard.com/skill/muratcankoylan-Agent-Skills-for-Context-Engineering) |
+| [thananon/9arm-skills](https://github.com/thananon/9arm-skills) | Debug code, review changes, and record decisions. | 3,313 | +9 | +17 | [#287](https://www.skillleaderboard.com/skill/thananon-9arm-skills) |
+| [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices) | Write and validate well-structured agent skills. | 2,341 | +5 | +40 | [#366](https://www.skillleaderboard.com/skill/mgechev-skills-best-practices) |
+| [caldoai/skills](https://github.com/caldoai/skills) | Refactor codebases for easier agent navigation and changes. | 1,721 | -1 | +81 | [#443](https://www.skillleaderboard.com/skill/caldoai-skills) |
+| [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | Reduce token consumption in AI coding agents. | 1,417 | +18 | +112 | [#504](https://www.skillleaderboard.com/skill/JayPokale-Chisle) |
+| [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | Route agent decisions through TypeSafe's Jev model. | 1,415 | +5 | +39 | [#505](https://www.skillleaderboard.com/skill/kerpopule-hermes-jev-skills) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 

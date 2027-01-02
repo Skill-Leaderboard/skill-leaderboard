@@ -2,21 +2,21 @@
 
 # Agent skill repositories for Hardware Engineers
 
-**January 1, 2027** · 9 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/hardware-engineers)
+**January 2, 2027** · 9 repositories · [Live leaderboard](https://www.skillleaderboard.com/role/hardware-engineers)
 
 Review designs, compare components and document engineering decisions. Repository audiences come from the published role index. Repositories are ordered by GitHub stars. The 7d and 30d columns show net star changes. A dash means no measurement.
 
 | Repository | What the repository offers | Stars | 7d | 30d | Global rank |
 |:---|:---|---:|---:|---:|---:|
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,344 | +621 | +3,086 | [#27](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,607 | +176 | +846 | [#34](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,827 | +197 | +1,033 | [#49](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
-| [elvarofficial/teardown](https://github.com/elvarofficial/teardown) | Turn machines into interactive 3D simulators. | 5,670 | +213 | +1,094 | [#192](https://www.skillleaderboard.com/skill/elvarofficial-teardown) |
-| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Optimize the serving speed of local LLMs. | 3,919 | +58 | +889 | [#252](https://www.skillleaderboard.com/skill/sybil-solutions-inference-optimisation-skill) |
-| [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) | Review KiCad designs before manufacturing circuit boards. | 2,212 | +50 | +403 | [#378](https://www.skillleaderboard.com/skill/aklofas-kicad-happy) |
-| [matlab/simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit) | Build, simulate, and test Simulink models. | 1,551 | +21 | +112 | [#470](https://www.skillleaderboard.com/skill/matlab-simulink-agentic-toolkit) |
-| [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | Write, test, and debug MATLAB engineering workflows. | 1,508 | +19 | +108 | [#477](https://www.skillleaderboard.com/skill/matlab-matlab-agentic-toolkit) |
-| [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | Create interactive, physics-based 3D machine simulations. | 972 | +41 | +195 | [#632](https://www.skillleaderboard.com/skill/AirsupHQ-machine-skill) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Analyze scientific data and conduct research workflows. | 62,430 | +640 | +3,010 | [#26](https://www.skillleaderboard.com/skill/K-Dense-AI-scientific-agent-skills) |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Customize Copilot workflows for development tasks. | 42,631 | +181 | +824 | [#33](https://www.skillleaderboard.com/skill/github-awesome-copilot) |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Run engineering, product, marketing, and business workflows. | 31,869 | +218 | +1,011 | [#48](https://www.skillleaderboard.com/skill/alirezarezvani-claude-skills) |
+| [elvarofficial/teardown](https://github.com/elvarofficial/teardown) | Turn machines into interactive 3D simulators. | 5,685 | +213 | +1,070 | [#192](https://www.skillleaderboard.com/skill/elvarofficial-teardown) |
+| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Optimize the serving speed of local LLMs. | 3,925 | +57 | +750 | [#251](https://www.skillleaderboard.com/skill/sybil-solutions-inference-optimisation-skill) |
+| [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) | Review KiCad designs before manufacturing circuit boards. | 2,219 | +53 | +376 | [#377](https://www.skillleaderboard.com/skill/aklofas-kicad-happy) |
+| [matlab/simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit) | Build, simulate, and test Simulink models. | 1,552 | +21 | +111 | [#470](https://www.skillleaderboard.com/skill/matlab-simulink-agentic-toolkit) |
+| [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | Write, test, and debug MATLAB engineering workflows. | 1,508 | +16 | +103 | [#477](https://www.skillleaderboard.com/skill/matlab-matlab-agentic-toolkit) |
+| [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | Create interactive, physics-based 3D machine simulations. | 978 | +38 | +197 | [#633](https://www.skillleaderboard.com/skill/AirsupHQ-machine-skill) |
 
 Follow a global rank to see the repository’s skills, setup and history. [How rankings work](../METHODOLOGY.md)
 
